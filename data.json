@@ -2073,13 +2073,13 @@
         "lon": -45.6,
         "lat": -23.0,
         "itens": [
-          "Quinta (12/11): alerta amarelo do Inmet (perigo potencial) de tempestade para toda a RMVale, com 20 a 30 mm por hora ou até 50 mm no dia, rajadas de até 60 km/h e possível granizo; risco baixo de queda de galhos, alagamento pontual e falta de energia. A Defesa Civil SP prevê chuva moderada a forte com raios a partir da manhã.",
+          "Domingo (15/11) e segunda (16/11): aviso amarelo do Inmet (perigo potencial) de tempestade para todo o Vale, a capital e boa parte do país, com 20 a 30 mm por hora ou até 50 mm no dia, ventos de 40 a 60 km/h e possível granizo; risco baixo de queda de galhos, alagamento pontual e falta de energia. É o nível mais baixo de aviso. O aviso de domingo foi refeito às 9h23 e cobre cerca de 2.400 cidades em 11 estados; outro aviso, de chuvas intensas, cobre o Norte e o Nordeste (inclui Teresina e Palmas). Vídeo que circula com \"3.169 cidades, 57% do país\" tem a base certa, mas o número não bate com nenhum aviso oficial.",
           "Chuva acima da média em São Paulo de novembro a janeiro, com calor acima do normal.",
           "Risco maior de cheia na bacia do rio Paraíba do Sul, que cruza o Vale, sobretudo em janeiro.",
           "Água: Cantareira com 53,6% em 09/11, subindo, mas ainda na faixa de atenção; reservatórios do sistema elétrico com 65,9% (23/10), na faixa normal.",
           "Risco de fogo baixo no Sudeste neste trimestre."
         ],
-        "fonte": "Painel El Niño nº 5 (29/10/2026); Inmet e Defesa Civil de SP via CBN Vale (11/11/2026); Sabesp via imprensa (09/11/2026)"
+        "fonte": "Inmet, avisos 56412, 56413 e 56415 (15/11/2026); Painel El Niño nº 5 (29/10/2026); Sabesp via imprensa (09/11/2026)"
       }
     }
   ],
@@ -2089,7 +2089,7 @@
     "critico": "Ataque que interrompe serviço essencial (energia, água, saúde, alimento, transporte, telecomunicação ou pagamento)."
   },
   "regra_ciber": "Os ataques cibernéticos não mudam o nível do dia sozinhos. Sobem para AMARELO quando afetam energia, água, pagamento (PIX, bancos) ou abastecimento no Brasil, e para VERMELHO quando há ataque em larga escala a infraestrutura no Brasil ou serviço essencial fora do ar em SP ou no Vale do Paraíba.",
-  "ciber_resumo": "Semana com muitos ataques: o maior roubo de cripto já registrado (Binance, atribuído pelo FBI à Coreia do Norte) e geladeiras de supermercados aquecidas à distância em pelo menos 11 países da Europa, com a 1ª onda atribuída pela França ao IRGC iraniano. Seguem ataques a governos na Europa (Polônia e Lituânia em 10/11) e um grupo diz ter invadido cinco bancos nos EUA. No Brasil, o Porto de Santos segue sem sistemas de TI desde 06/11, mas opera normalmente; nada atingiu bancos, PIX, energia ou água.",
+  "ciber_resumo": "Semana com muitos ataques: o maior roubo de cripto já registrado (Binance, atribuído pelo FBI à Coreia do Norte) e geladeiras de supermercados aquecidas à distância em pelo menos 11 países da Europa, com a 1ª onda atribuída pela França ao IRGC iraniano. Seguem ataques a governos na Europa (Polônia e Lituânia em 10/11) e um grupo diz ter invadido cinco bancos nos EUA. No Brasil, o Porto de Santos segue sem sistemas de TI desde 06/11, mas opera normalmente, e em 12/11 a Caixa Vida e Previdência (subsidiária da Caixa, não o banco) revelou o vazamento de nome e CPF de 7,6 milhões de clientes. O PIX teve instabilidade no mesmo dia, sem ligação confirmada; nada derrubou bancos, PIX, energia ou água.",
   "ciber": [
     {
       "id": "geladeiras",
@@ -2664,6 +2664,38 @@
           "titulo": "Polícia Civil de SP investiga suposta venda de 22 mil credenciais",
           "url": "https://itforum.com.br",
           "fonte": "IT Forum e TecMundo",
+          "tipo": "imprensa",
+          "novo": true
+        }
+      ]
+    },
+    {
+      "id": "caixa-vp",
+      "nome": "Vazamento na Caixa Vida e Previdência",
+      "nivel": "grave",
+      "data": "2026-11-06",
+      "alvo": "Seguros e previdência (dados de clientes)",
+      "ator": "Desconhecido",
+      "atribuicao": "desconhecida",
+      "paises": [
+        "076"
+      ],
+      "resumo": "A Caixa Seguridade informou ao mercado em 12/11 um ataque à Caixa Vida e Previdência, sua subsidiária (não ao banco Caixa). Foram expostos nome e CPF de 7,6 milhões de clientes; parte dos registros também tinha endereço, telefone, e-mail e data de nascimento. Segundo a empresa, senhas e dados bancários não foram atingidos. O incidente foi detectado por volta de 06/11 e só divulgado agora.",
+      "impacto": "Não derrubou banco nem PIX. O risco prático é o aumento de golpes por telefone, WhatsApp e e-mail de gente se passando pela Caixa: não passe senha nem código para quem ligar. No mesmo dia o PIX ficou instável, sobretudo na Caixa (mais de mil queixas no Downdetector), com relatos no Banco do Brasil e no Mercado Pago; o Banco Central não confirmou queda geral e nenhuma fonte liga a instabilidade ao vazamento.",
+      "eventos": [
+        {
+          "data": "2026-11-12",
+          "titulo": "Ataque à subsidiária da Caixa expõe dados de 7,6 milhões de clientes",
+          "url": "https://www.metropoles.com/colunas/dinheiro-e-negocios/ataque-hacker-a-subsidiaria-da-caixa-expoe-dados-de-76-milhoes-de-clientes",
+          "fonte": "Metrópoles, Gazeta do Povo e ANSA",
+          "tipo": "imprensa",
+          "novo": true
+        },
+        {
+          "data": "2026-11-12",
+          "titulo": "PIX registra instabilidade em bancos nesta quinta-feira",
+          "url": "https://portalodia.com/noticias/economia/pix-registra-instabilidade-e-falhas-em-bancos-nesta-quinta-feira-12-600000905.html",
+          "fonte": "Portal O Dia e Mais Goiás",
           "tipo": "imprensa",
           "novo": true
         }
