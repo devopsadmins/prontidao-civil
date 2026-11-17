@@ -1,6 +1,6 @@
 {
-  "atualizado": "2026-11-11",
-  "hora": "10:11",
+  "atualizado": "2026-11-17",
+  "hora": "17:34",
   "criterios": {
     "verde": "Nada novo, ou só repercussão de orientações antigas.",
     "amarelo": "Orientação nova ou ampliada (país novo, prazo maior, lei aprovada), incidente relevante de infraestrutura, ou algo que afete abastecimento ou energia no Brasil.",
@@ -84,6 +84,15 @@
       "intensidade": "moderado",
       "motivo": "O Irã negou que esteja negociando com os EUA e disse que o Estreito de Ormuz só reabre quando sete condições forem cumpridas, entre elas o fim das sanções e do bloqueio naval. Em novembro já houve pelo menos 37 ataques a navios dentro e perto do estreito, o maior total mensal da guerra, e o Brent voltou a subir um pouco, para perto de US$ 93. O secretário de Estado dos EUA disse que não há necessidade de retomar o combate. No Vale do Paraíba, o Inmet pôs toda a região em alerta de tempestade para quinta-feira (12/11).",
       "brasil": "Nenhum reajuste novo confirmado da Petrobras (a notícia de alta \"a partir desta sexta\" saiu só numa rádio regional e não foi confirmada); isenção federal de gasolina e etanol até 09/12. Alerta amarelo do Inmet de tempestade para a RMVale em 12/11, com até 50 mm, rajadas de 60 km/h e possível granizo. Em São José dos Campos há polêmica sobre a qualidade da água; a Sabesp diz que é potável e não há falta de água. Os sistemas de TI do Porto de Santos seguem fora do ar, mas o porto opera normalmente.",
+      "guerra": "alta",
+      "ciber": "alta"
+    },
+    {
+      "data": "2026-11-17",
+      "nivel": "amarelo",
+      "intensidade": "moderado",
+      "motivo": "O Estreito de Ormuz segue fechado e a pressão sobre navios aumentou: em 17/11 o UKMTO confirmou um petroleiro atingido por projétil e em chamas, e a Marinha do Irã diz que mais quatro bateram em minas em 24 horas. Os EUA têm agora três porta-aviões na região e a negociação via Catar está parada. O Brent ficou perto de US$ 92. A norueguesa Equinor, maior fornecedora de gás da Europa, informou um ciberataque em curso contra parte dos seus sistemas de TI. No Vale do Paraíba, o Inmet tem aviso amarelo de tempestade com granizo para 18 e 19/11.",
+      "brasil": "Nenhum reajuste novo confirmado da Petrobras; isenção federal de gasolina e etanol até 09/12. O \"apagão mundial de 17/11\" não aconteceu: houve só falhas pontuais em serviços da Apple e de outras empresas, sem efeito em energia ou internet no Brasil. A Prefeitura de Belo Horizonte confirmou ataque ao sistema de guias de tributos e adiou vencimentos. No Vale do Paraíba, aviso amarelo do Inmet (perigo potencial) de tempestade em 18 e 19/11, com até 50 mm por dia, ventos de 40 a 60 km/h e granizo; baixo risco de corte de energia. A NOAA confirmou o El Niño entre os mais fortes já medidos.",
       "guerra": "alta",
       "ciber": "alta"
     }
@@ -409,8 +418,8 @@
     "EUA (FEMA, Ready.gov, FORTRESS): nada novo.",
     "Cabos submarinos e gasodutos: nenhum incidente grande novo encontrado.",
     "Índia x Paquistão e EUA x Venezuela: nenhum fato militar novo.",
-    "Brasil: nenhum reajuste confirmado da Petrobras, apagão ou racionamento; o \"apagão mundial de 17/11\" é boato; a orientação de kit de 72 horas da Defesa Civil Nacional não mudou.",
-    "El Niño: nenhum boletim oficial novo; a NOAA publica amanhã (12/11) e o Painel no fim de novembro."
+    "Brasil: nenhum reajuste confirmado da Petrobras, apagão ou racionamento; o \"apagão mundial de 17/11\" não aconteceu; a orientação de kit de 72 horas da Defesa Civil Nacional não mudou.",
+    "El Niño: o próximo Painel El Niño sai no fim de novembro; a próxima NOAA, em 10/12."
   ],
   "criterios_guerra": {
     "latente": "Disputa armada conhecida, sem confronto relevante encontrado nos últimos 6 meses.",
@@ -429,24 +438,30 @@
         "422"
       ],
       "desde": "2026-02-28",
-      "resumo": "Guerra iniciada em 28/02/2026. O Estreito de Ormuz, por onde passava cerca de 1/5 do petróleo e do gás do mundo, segue fechado, com cerca de 5% do tráfego de antes da guerra (petroleiros em 3%). Os EUA atacaram a ilha de Qeshm em 02/11 e alvos perto de Ormuz em 03/11. O Catar propõe um plano para reabrir Ormuz com medidas de confiança; o Irã exige fim do bloqueio e alívio de sanções antes. Trump ainda não decidiu entre novo ataque, acordo ou mais pressão; o vice Vance defende acordo. Em 08/11, dois mísseis balísticos dos houthis miraram o distrito financeiro de Riad e destroços atingiram uma torre da Aramco. Em 08/11, Trump disse que nova guerra é \"altamente improvável\" se o Irã fechar acordo nuclear e reabrir Ormuz; o premiê do Catar vai à Casa Branca em 09/11 e a janela da proposta iraniana fecha em 11/11. O CENTCOM criou a Força-Tarefa Iron Gate e um drone atingiu o campo de gás Khor Mor, no Iraque. Em 09/11, o oleoduto Leste-Oeste da Arábia Saudita, rota que desvia de Ormuz, foi atingido na região de Medina (incêndio limitado, operação mantida, segundo a imprensa estatal saudita), e há notícias de um possível acordo preliminar para reduzir o enriquecimento de urânio do Irã, ainda sem confirmação oficial. No mesmo dia, a França atribuiu ao IRGC iraniano a 1ª onda de ataques às geladeiras de supermercados. Em 10/11, depois de falar com o premiê do Catar, Trump disse que a guerra está \"efetivamente encerrada\" do ponto de vista militar e que novos ataques são altamente improváveis enquanto a negociação avança. Ormuz segue fechado: a Guarda Revolucionária diz que mais dois petroleiros pegaram fogo no estreito (a 3ª alegação em uma semana, sem confirmação dos EUA). O Irã anunciou o fim do limite de 2.000 km para seus mísseis, e os EUA tiraram aviões-tanque da base de RAF Mildenhall, no Reino Unido, por causa de uma ameaça iraniana. Em 11/11, o Irã negou que esteja negociando com os EUA e disse que Ormuz só reabre quando sete condições forem cumpridas (entre elas o fim das sanções e do bloqueio naval dos EUA e o fim dos combates em todas as frentes); o secretário de Estado Rubio disse que não há necessidade de retomar grandes operações de combate. A Guarda Revolucionária diz que três petroleiros pegaram fogo em 10/11 (o UKMTO confirmou dois incidentes), e novembro já soma pelo menos 37 ataques a navios na região, o maior total mensal da guerra.",
-      "impacto": "Petróleo acima de US$ 100 de março até o começo de novembro; em 10/11 o Brent caiu abaixo de US$ 90 e em 11/11 voltou para perto de US$ 93. Os EUA liberam 40 milhões de barris da reserva estratégica e a Agência Internacional de Energia coordena uma liberação de emergência. Enquanto Ormuz não reabrir, o risco no diesel continua. É o conflito que mais pesa no preço do combustível no Brasil; o governo prorrogou até 09/12 a isenção de impostos sobre gasolina e etanol.",
+      "resumo": "Guerra iniciada em 28/02/2026. O Estreito de Ormuz, por onde passava cerca de 1/5 do petróleo e do gás do mundo, segue fechado, com cerca de 5% do tráfego de antes da guerra (petroleiros em 3%). Os EUA atacaram a ilha de Qeshm em 02/11 e alvos perto de Ormuz em 03/11. O Catar propõe um plano para reabrir Ormuz com medidas de confiança; o Irã exige fim do bloqueio e alívio de sanções antes. Trump ainda não decidiu entre novo ataque, acordo ou mais pressão; o vice Vance defende acordo. Em 08/11, dois mísseis balísticos dos houthis miraram o distrito financeiro de Riad e destroços atingiram uma torre da Aramco. Em 08/11, Trump disse que nova guerra é \"altamente improvável\" se o Irã fechar acordo nuclear e reabrir Ormuz; o premiê do Catar vai à Casa Branca em 09/11 e a janela da proposta iraniana fecha em 11/11. O CENTCOM criou a Força-Tarefa Iron Gate e um drone atingiu o campo de gás Khor Mor, no Iraque. Em 09/11, o oleoduto Leste-Oeste da Arábia Saudita, rota que desvia de Ormuz, foi atingido na região de Medina (incêndio limitado, operação mantida, segundo a imprensa estatal saudita), e há notícias de um possível acordo preliminar para reduzir o enriquecimento de urânio do Irã, ainda sem confirmação oficial. No mesmo dia, a França atribuiu ao IRGC iraniano a 1ª onda de ataques às geladeiras de supermercados. Em 10/11, depois de falar com o premiê do Catar, Trump disse que a guerra está \"efetivamente encerrada\" do ponto de vista militar e que novos ataques são altamente improváveis enquanto a negociação avança. Ormuz segue fechado: a Guarda Revolucionária diz que mais dois petroleiros pegaram fogo no estreito (a 3ª alegação em uma semana, sem confirmação dos EUA). O Irã anunciou o fim do limite de 2.000 km para seus mísseis, e os EUA tiraram aviões-tanque da base de RAF Mildenhall, no Reino Unido, por causa de uma ameaça iraniana. Em 11/11, o Irã negou que esteja negociando com os EUA e disse que Ormuz só reabre quando sete condições forem cumpridas (entre elas o fim das sanções e do bloqueio naval dos EUA e o fim dos combates em todas as frentes); o secretário de Estado Rubio disse que não há necessidade de retomar grandes operações de combate. A Guarda Revolucionária diz que três petroleiros pegaram fogo em 10/11 (o UKMTO confirmou dois incidentes), e novembro já soma pelo menos 37 ataques a navios na região, o maior total mensal da guerra. Em 15/11, o porta-aviões Theodore Roosevelt chegou ao Golfo, o terceiro dos EUA na região, e o Irã disse ter lançado drones contra um radar dos EUA no Bahrein, que diz ter interceptado o ataque. O Irã chama a rota sul apoiada pelos EUA de \"campo minado de fogo\" e diz que Ormuz só reabre quando suas condições forem aceitas. Em 17/11, o UKMTO informou um petroleiro atingido por projétil não identificado e em chamas; a Marinha do Irã diz que quatro petroleiros bateram em minas no leste do estreito em 24 horas. A negociação indireta via Catar está parada: os EUA não aceitam suspender o bloqueio naval nem tirar sanções.",
+      "impacto": "Petróleo acima de US$ 100 de março até o começo de novembro; em 17/11 o Brent estava perto de US$ 92 (US$ 91,80 no pregão asiático). Os EUA liberaram 40 milhões de barris da reserva estratégica e a Agência Internacional de Energia coordena uma liberação de emergência. Enquanto Ormuz não reabrir, o risco no diesel continua. É o conflito que mais pesa no preço do combustível no Brasil; a isenção de impostos sobre gasolina e etanol vai até 09/12.",
       "eventos": [
+        {
+          "data": "2026-11-17",
+          "titulo": "Terceiro porta-aviões dos EUA chega ao Golfo e petroleiro é atingido em Ormuz",
+          "url": "https://www.cnbc.com/2026/11/17/iran-war-trump-hormuz-oil-.html",
+          "fonte": "CNBC, citando UKMTO e a Marinha do Irã",
+          "tipo": "imprensa",
+          "novo": true
+        },
         {
           "data": "2026-11-11",
           "titulo": "Irã nega conversa com os EUA e põe sete condições para reabrir Ormuz",
           "url": "https://www.aljazeera.com/news/2026/11/11/iran-denies-talks-with-us-says-hormuz-will-stay-shut-until-demands-are-met",
           "fonte": "Al Jazeera",
-          "tipo": "imprensa",
-          "novo": true
+          "tipo": "imprensa"
         },
         {
           "data": "2026-11-11",
           "titulo": "Rubio: não há necessidade de retomar grandes operações de combate",
           "url": "https://www.cbsnews.com",
           "fonte": "CBS News",
-          "tipo": "imprensa",
-          "novo": true
+          "tipo": "imprensa"
         },
         {
           "data": "2026-11-10",
@@ -543,16 +558,31 @@
         "804"
       ],
       "desde": "2022-02-24",
-      "resumo": "Guerra em curso. O cessar-fogo local de 6 dias em Kherson (Oleshky) terminou em 01/11/2026, depois da retirada de cerca de 800 civis. Em 02/11, um ataque russo a um ponto de ajuda em Komyshuvakha (Zaporíjia) matou mais de 40 pessoas. A Rússia segue atacando a rede de energia (9 regiões atingidas na noite de 05/11). Em 05/11, Trump recebeu o enviado de Putin, Kirill Dmitriev, e disse que um acordo está muito perto, sem dar termos. Conversas de paz em Abu Dhabi seguem previstas para 10 e 11/11. Em 07/11, mísseis balísticos russos danificaram a Ponte Norte de Kiev; a Rússia levará o vice-chanceler Ryabkov às conversas de Abu Dhabi (10-11/11) e a Alemanha disse que não tem mais Patriot para enviar por ora. Em 09/11, drones ucranianos atingiram a refinaria Kirishi, a 2ª maior da Rússia, e a usina nuclear de Zaporíjia ficou cerca de 10 horas sem energia externa (AIEA). UE, OTAN, Alemanha, França e Reino Unido vão participar das conversas de Abu Dhabi (10-11/11). Em 10/11 começaram dois dias de conversas entre EUA, Rússia e Ucrânia em Abu Dhabi; um funcionário dos EUA vê \"um pouco de flexibilidade\" sobre território. No mesmo dia, a Rússia atacou a energia em 8 regiões (cortes de emergência em Kiev) e drones ucranianos deixaram toda a Crimeia ocupada sem luz. Em 11/11, o 2º dia das conversas de Abu Dhabi terminou em menos de duas horas, sem avanço; drones ucranianos provocaram incêndio no porto de Ust-Luga, no Báltico, e dois mísseis de cruzeiro russos entraram no espaço aéreo da Moldávia durante um ataque à Ucrânia que deixou oito regiões com cortes de energia.",
+      "resumo": "Guerra em curso. O cessar-fogo local de 6 dias em Kherson (Oleshky) terminou em 01/11/2026, depois da retirada de cerca de 800 civis. Em 02/11, um ataque russo a um ponto de ajuda em Komyshuvakha (Zaporíjia) matou mais de 40 pessoas. A Rússia segue atacando a rede de energia (9 regiões atingidas na noite de 05/11). Em 05/11, Trump recebeu o enviado de Putin, Kirill Dmitriev, e disse que um acordo está muito perto, sem dar termos. Conversas de paz em Abu Dhabi seguem previstas para 10 e 11/11. Em 07/11, mísseis balísticos russos danificaram a Ponte Norte de Kiev; a Rússia levará o vice-chanceler Ryabkov às conversas de Abu Dhabi (10-11/11) e a Alemanha disse que não tem mais Patriot para enviar por ora. Em 09/11, drones ucranianos atingiram a refinaria Kirishi, a 2ª maior da Rússia, e a usina nuclear de Zaporíjia ficou cerca de 10 horas sem energia externa (AIEA). UE, OTAN, Alemanha, França e Reino Unido vão participar das conversas de Abu Dhabi (10-11/11). Em 10/11 começaram dois dias de conversas entre EUA, Rússia e Ucrânia em Abu Dhabi; um funcionário dos EUA vê \"um pouco de flexibilidade\" sobre território. No mesmo dia, a Rússia atacou a energia em 8 regiões (cortes de emergência em Kiev) e drones ucranianos deixaram toda a Crimeia ocupada sem luz. Em 11/11, o 2º dia das conversas de Abu Dhabi terminou em menos de duas horas, sem avanço; drones ucranianos provocaram incêndio no porto de Ust-Luga, no Báltico, e dois mísseis de cruzeiro russos entraram no espaço aéreo da Moldávia durante um ataque à Ucrânia que deixou oito regiões com cortes de energia. Em 16-17/11, depois de um ataque russo com mísseis balísticos que atingiu duas pontes de Kiev, a Ucrânia derrubou parte da ponte da Crimeia. Sete drones russos entraram no espaço aéreo da Moldávia, um deles sobre Chisinau. Trump diz que pode conversar com Putin em separado na China, e Zelensky anunciou conversas em Berlim com os EUA e aliados europeus.",
       "impacto": "Pressão sobre energia na Europa e risco de incidentes no flanco leste da OTAN.",
       "eventos": [
+        {
+          "data": "2026-11-17",
+          "titulo": "Ucrânia derruba parte da ponte da Crimeia depois de mísseis russos atingirem pontes de Kiev",
+          "url": "https://kyivindependent.com/ukrainian-forces-reportedly-strike-crimean-bridge-after-russian-missiles-hit-kyiv-bridges/",
+          "fonte": "Kyiv Independent",
+          "tipo": "imprensa",
+          "novo": true
+        },
+        {
+          "data": "2026-11-16",
+          "titulo": "Sete drones russos entram no espaço aéreo da Moldávia, um sobre Chisinau",
+          "url": "https://kyivindependent.com/7-drones-cross-into-moldovan-airspace-during-latest-russian-attack-against-ukraine-1-spotted-over-chisinau/",
+          "fonte": "Kyiv Independent",
+          "tipo": "imprensa",
+          "novo": true
+        },
         {
           "data": "2026-11-11",
           "titulo": "Abu Dhabi termina sem avanço; drones atingem Ust-Luga; mísseis russos entram na Moldávia",
           "url": "https://kyivindependent.com/",
           "fonte": "Kyiv Independent, Bloomberg e Ukrinform",
-          "tipo": "imprensa",
-          "novo": true
+          "tipo": "imprensa"
         },
         {
           "data": "2026-11-10",
@@ -657,8 +687,7 @@
           "titulo": "Alertas de drone nos Bálticos após ataque a Ust-Luga",
           "url": "https://www.aljazeera.com",
           "fonte": "Al Jazeera",
-          "tipo": "imprensa",
-          "novo": true
+          "tipo": "imprensa"
         },
         {
           "data": "2026-11-10",
@@ -854,10 +883,18 @@
       "nivel": "amarelo",
       "desde": "2026-06",
       "pico": "nov/2026 a jan/2027",
-      "indice": "Niño 3.4 em +2,1 °C (NOAA, 08/10/2026); setembro em +2,08 °C, o 2º maior desde 1950, atrás só de 1997 (Inmet). O Inpe dá 95% de chance de muito forte em out-nov-dez.",
-      "resumo": "El Niño confirmado em junho de 2026 e ainda se fortalecendo, com pico esperado em dezembro. O boletim oficial brasileiro de 29/10 prevê intensidade muito forte a partir de novembro, e a NOAA dá mais de 83% de chance de forte a muito forte até março de 2027. Sites especializados falam em índice semanal perto de +2,0 °C, perto do recorde de 1997-98, ainda sem boletim oficial novo. Próxima atualização da NOAA: 12/11; próximo Painel El Niño: fim de novembro.",
+      "indice": "Niño 3.4 em +2,5 °C (NOAA, 12/11/2026). Setembro ficou em +2,08 °C, o 2º maior desde 1950, atrás só de 1997 (Inmet).",
+      "resumo": "El Niño confirmado em junho de 2026 e ainda se fortalecendo. Na discussão de 12/11, a NOAA dá mais de 79% de chance de El Niño forte a muito forte até janeiro-março de 2027 e cerca de 60% de chance de um evento histórico (+2,5 °C ou mais) entre outubro e janeiro; o enfraquecimento deve começar no início de 2027. O boletim oficial brasileiro de 29/10 classifica a intensidade como muito forte. Próxima NOAA: 10/12; próximo Painel El Niño: fim de novembro.",
       "impacto": "Chuva acima da média no Sul (enchentes no RS e em SC, lavouras de trigo prejudicadas) e em partes do Sudeste e do Centro-Oeste; seca no Norte e em áreas do Nordeste, com risco de fogo; temperatura acima do normal em quase todo o país de novembro a janeiro. No Vale do Paraíba, chuva acima da média e risco maior de cheia no Paraíba do Sul em janeiro.",
       "eventos": [
+        {
+          "data": "2026-11-12",
+          "titulo": "Discussão ENSO: Niño 3.4 em +2,5 °C e ~60% de chance de evento histórico",
+          "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml",
+          "fonte": "NOAA Climate Prediction Center",
+          "tipo": "oficial",
+          "novo": true
+        },
         {
           "data": "2026-10-29",
           "titulo": "Painel El Niño, boletim nº 5: intensidade muito forte a partir de novembro",
@@ -870,13 +907,6 @@
           "titulo": "Painel El Niño nº 5 completo (PDF): previsão por estado, rios, reservatórios e fogo",
           "url": "https://portal.inmet.gov.br/uploads/notastecnicas/Painel-El-Ni%C3%B1o-5-edi%C3%A7%C3%A3o1.pdf",
           "fonte": "Inmet, Inpe, Cemaden, ANA, SGB, Censipam",
-          "tipo": "oficial"
-        },
-        {
-          "data": "2026-10-08",
-          "titulo": "Discussão ENSO: El Niño forte a muito forte até jan-mar/2027",
-          "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml",
-          "fonte": "NOAA Climate Prediction Center",
           "tipo": "oficial"
         },
         {
@@ -2089,7 +2119,7 @@
     "critico": "Ataque que interrompe serviço essencial (energia, água, saúde, alimento, transporte, telecomunicação ou pagamento)."
   },
   "regra_ciber": "Os ataques cibernéticos não mudam o nível do dia sozinhos. Sobem para AMARELO quando afetam energia, água, pagamento (PIX, bancos) ou abastecimento no Brasil, e para VERMELHO quando há ataque em larga escala a infraestrutura no Brasil ou serviço essencial fora do ar em SP ou no Vale do Paraíba.",
-  "ciber_resumo": "Semana com muitos ataques: o maior roubo de cripto já registrado (Binance, atribuído pelo FBI à Coreia do Norte) e geladeiras de supermercados aquecidas à distância em pelo menos 11 países da Europa, com a 1ª onda atribuída pela França ao IRGC iraniano. Seguem ataques a governos na Europa (Polônia e Lituânia em 10/11) e um grupo diz ter invadido cinco bancos nos EUA. No Brasil, o Porto de Santos segue sem sistemas de TI desde 06/11, mas opera normalmente, e em 12/11 a Caixa Vida e Previdência (subsidiária da Caixa, não o banco) revelou o vazamento de nome e CPF de 7,6 milhões de clientes. O PIX teve instabilidade no mesmo dia, sem ligação confirmada; nada derrubou bancos, PIX, energia ou água.",
+  "ciber_resumo": "Muitos ataques nas últimas semanas: o maior roubo de cripto já registrado (Binance, atribuído pelo FBI à Coreia do Norte) e geladeiras de supermercados aquecidas à distância em pelo menos 11 países da Europa, com a 1ª onda atribuída pela França ao IRGC iraniano. Em 17/11, a Equinor, maior fornecedora de gás da Europa, informou um ciberataque em curso contra parte dos seus sistemas de TI, sem efeito na produção segundo a imprensa. No Brasil, o Porto de Santos ficou sem sistemas de TI desde 06/11, mas operou normalmente, e a Caixa Vida e Previdência (subsidiária da Caixa, não o banco) revelou o vazamento de nome e CPF de 7,6 milhões de clientes. Nada derrubou bancos, PIX, energia ou água no Brasil.",
   "ciber": [
     {
       "id": "geladeiras",
@@ -2121,8 +2151,7 @@
           "titulo": "França não descarta nenhuma medida; Irã nega",
           "url": "https://abcnews.com",
           "fonte": "ABC News e imprensa europeia",
-          "tipo": "imprensa",
-          "novo": true
+          "tipo": "imprensa"
         },
         {
           "data": "2026-11-10",
@@ -2530,8 +2559,7 @@
           "titulo": "Servidores seguem fora do ar; queda de energia ajudou o ataque",
           "url": "https://convergenciadigital.com.br",
           "fonte": "ConvergênciaDigital e g1",
-          "tipo": "imprensa",
-          "novo": true
+          "tipo": "imprensa"
         },
         {
           "data": "2026-11-10",
@@ -2616,8 +2644,7 @@
           "titulo": "Ciberataque atinge a plataforma de serviços do governo polonês",
           "url": "https://tvpworld.com",
           "fonte": "TVP World e Hromadske",
-          "tipo": "imprensa",
-          "novo": true
+          "tipo": "imprensa"
         }
       ]
     },
@@ -2640,8 +2667,7 @@
           "titulo": "Grupo diz ter invadido 5 bancos e 1 cooperativa; 2 confirmam",
           "url": "https://www.americanbanker.com",
           "fonte": "American Banker",
-          "tipo": "imprensa",
-          "novo": true
+          "tipo": "imprensa"
         }
       ]
     },
@@ -2664,8 +2690,7 @@
           "titulo": "Polícia Civil de SP investiga suposta venda de 22 mil credenciais",
           "url": "https://itforum.com.br",
           "fonte": "IT Forum e TecMundo",
-          "tipo": "imprensa",
-          "novo": true
+          "tipo": "imprensa"
         }
       ]
     },
@@ -2688,15 +2713,37 @@
           "titulo": "Ataque à subsidiária da Caixa expõe dados de 7,6 milhões de clientes",
           "url": "https://www.metropoles.com/colunas/dinheiro-e-negocios/ataque-hacker-a-subsidiaria-da-caixa-expoe-dados-de-76-milhoes-de-clientes",
           "fonte": "Metrópoles, Gazeta do Povo e ANSA",
-          "tipo": "imprensa",
-          "novo": true
+          "tipo": "imprensa"
         },
         {
           "data": "2026-11-12",
           "titulo": "PIX registra instabilidade em bancos nesta quinta-feira",
           "url": "https://portalodia.com/noticias/economia/pix-registra-instabilidade-e-falhas-em-bancos-nesta-quinta-feira-12-600000905.html",
           "fonte": "Portal O Dia e Mais Goiás",
-          "tipo": "imprensa",
+          "tipo": "imprensa"
+        }
+      ]
+    },
+    {
+      "id": "equinor",
+      "nome": "Ciberataque à Equinor (Noruega)",
+      "nivel": "monitorar",
+      "data": "2026-11-17",
+      "alvo": "Energia (sistemas de TI de petróleo e gás)",
+      "ator": "Desconhecido",
+      "atribuicao": "desconhecida",
+      "paises": [
+        "578"
+      ],
+      "resumo": "A Equinor, estatal norueguesa que é a maior fornecedora de gás natural da Europa, informou em 17/11 que detectou um ciberataque em curso contra parte dos seus sistemas de TI. A empresa não disse quem está por trás.",
+      "impacto": "Segundo a imprensa, a produção de petróleo e gás não foi afetada. Fica em acompanhamento porque a Noruega fornece cerca de 30% do gás da União Europeia em pleno inverno.",
+      "eventos": [
+        {
+          "data": "2026-11-17",
+          "titulo": "Equinor detecta ciberataque em curso contra sistemas de TI",
+          "url": "https://www.equinor.com/news/20261711-equinor-detected-cyber-attack",
+          "fonte": "Equinor (comunicado)",
+          "tipo": "oficial",
           "novo": true
         }
       ]
