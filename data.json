@@ -1,6 +1,6 @@
 {
   "atualizado": "2026-11-23",
-  "hora": "09:35",
+  "hora": "17:32",
   "criterios": {
     "verde": "Nada novo, ou só repercussão de orientações antigas.",
     "amarelo": "Orientação nova ou ampliada (país novo, prazo maior, lei aprovada), incidente relevante de infraestrutura, ou algo que afete abastecimento ou energia no Brasil.",
@@ -119,7 +119,7 @@
       "nivel": "amarelo",
       "intensidade": "moderado",
       "motivo": "O Estreito de Ormuz segue fechado e a tensão subiu: em 22/11, Trump ameaçou afundar petroleiros iranianos que tentarem furar o bloqueio naval dos EUA, e em 23/11 o Irã disse que vai usar todos os meios contra o bloqueio, sem detalhar. A guerra da Ucrânia chegou à Líbia: drones navais ucranianos afundaram uma corveta russa em Benghazi. No Vale do Paraíba e no Litoral Norte, a chuva segue causando estragos, e a Defesa Civil de SP mantém alerta de chuva forte para todo o estado até 24/11.",
-      "brasil": "Na noite de 22/11, Ubatuba teve o maior volume de chuva do país em 24 horas. Houve alagamentos, três famílias desalojadas, queda de árvores na BR-101 e queda de barreira que interditou a Estrada da Fortaleza, com a rede elétrica atingida nesse trecho; não houve vítimas. Na capital, um homem caiu no Rio Tamanduateí e segue desaparecido, e 14 pessoas ficaram desalojadas na Penha. Em 23/11, até 5h40, a Defesa Civil de SP enviou 11 alertas, um deles para Taubaté, Ilhabela e São Sebastião. O alerta de chuva forte vale para todo o estado até terça, 24/11. Não há falta de água ou de energia generalizada confirmada no Vale. No ciber, nenhum ataque novo a bancos, Pix, energia ou água no Brasil. Nenhum reajuste novo confirmado da Petrobras; isenção de gasolina e etanol até 09/12. A orientação de kit de 72 horas da Defesa Civil Nacional não mudou.",
+      "brasil": "Na noite de 22/11, Ubatuba teve o maior volume de chuva do país em 24 horas. Houve alagamentos, três famílias desalojadas, queda de árvores na BR-101 e queda de barreira que interditou a Estrada da Fortaleza, com a rede elétrica atingida nesse trecho; não houve vítimas. Na capital, um homem caiu no Rio Tamanduateí e segue desaparecido, e 14 pessoas ficaram desalojadas na Penha. Em 23/11, até 5h40, a Defesa Civil de SP enviou 11 alertas, um deles para Taubaté, Ilhabela e São Sebastião. Por volta das 14h, a Defesa Civil de SP mandou alerta severo aos celulares de São José dos Campos e Jacareí, com raios, ventos fortes e risco de granizo, e o Inmet emitiu aviso laranja de chuva intensa. O alerta de chuva forte vale para todo o estado até terça, 24/11. Não há falta de água ou de energia generalizada confirmada no Vale. No ciber, nenhum ataque novo a bancos, Pix, energia ou água no Brasil. Nenhum reajuste novo confirmado da Petrobras; isenção de gasolina e etanol até 09/12. A orientação de kit de 72 horas da Defesa Civil Nacional não mudou.",
       "guerra": "alta",
       "ciber": "alta"
     }
