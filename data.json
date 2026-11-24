@@ -1,6 +1,6 @@
 {
   "atualizado": "2026-11-24",
-  "hora": "09:10",
+  "hora": "17:32",
   "criterios": {
     "verde": "Nada novo, ou só repercussão de orientações antigas.",
     "amarelo": "Orientação nova ou ampliada (país novo, prazo maior, lei aprovada), incidente relevante de infraestrutura, ou algo que afete abastecimento ou energia no Brasil.",
@@ -127,8 +127,8 @@
       "data": "2026-11-24",
       "nivel": "amarelo",
       "intensidade": "moderado",
-      "motivo": "O Estreito de Ormuz segue fechado. A Guarda Revolucionária do Irã diz que três petroleiros bateram em minas mesmo com escolta dos EUA, e os EUA ampliaram as sanções. Segundo o Wall Street Journal, os EUA investigam o Irã por ciberataques contra até 50 navios. No Vale do Paraíba, a Defesa Civil de SP mantém a região em alerta para chuva volumosa nesta terça, e o Inmet tem aviso laranja de tempestade.",
-      "brasil": "O temporal de segunda (23/11) em Ubatuba somou quase 172 mm em 3 horas. Uma mulher morreu levada pela correnteza do Rio Indaiá, e os bombeiros buscam uma segunda mulher que pode estar desaparecida. Em Paraibuna, a alça de acesso da Rodovia dos Tamoios no km 3 segue interditada por lama, sem vítimas. Para terça (24/11), a Defesa Civil de SP mantém o Vale do Paraíba em alerta, com risco de alagamentos e deslizamentos, e o Inmet emitiu aviso laranja de tempestade (até 100 mm no dia, ventos de até 100 km/h e granizo) que inclui São José dos Campos. Não há falta de água ou de energia generalizada confirmada no Vale. No ciber, nenhum ataque novo a bancos, Pix, energia ou água no Brasil. Isenção de gasolina e etanol até 09/12. A orientação de kit de 72 horas da Defesa Civil Nacional não mudou.",
+      "motivo": "O Estreito de Ormuz segue fechado. A Guarda Revolucionária do Irã diz que três petroleiros bateram em minas mesmo com escolta dos EUA, e os EUA ampliaram as sanções. Segundo o Wall Street Journal, os EUA investigam o Irã por ciberataques contra até 50 navios. No Vale do Paraíba, a Defesa Civil de SP manteve o alerta nesta terça e prevê chuva persistente na quarta e na quinta (25 e 26/11), com solo encharcado e risco de deslizamentos.",
+      "brasil": "O temporal de segunda (23/11) em Ubatuba somou quase 172 mm em 3 horas. Uma mulher morreu levada pela correnteza do Rio Indaiá, e na terça os bombeiros seguiam as buscas por uma segunda mulher desaparecida. Em Paraibuna, a alça de acesso da Rodovia dos Tamoios no km 3 segue interditada por lama, sem vítimas. Para terça (24/11), a Defesa Civil de SP mantém o Vale do Paraíba em alerta, com risco de alagamentos e deslizamentos, e o Inmet emitiu aviso laranja de tempestade (até 100 mm no dia, ventos de até 100 km/h e granizo) que inclui São José dos Campos. A Defesa Civil de SP prevê chuva persistente, de moderada a forte, na quarta e na quinta (25 e 26/11), sobretudo no litoral e na Serra da Mantiqueira, com risco de deslizamentos, enchentes e enxurradas porque o solo está encharcado. O estado enviou ajuda humanitária a Guaratinguetá e Aparecida. Não há falta de água ou de energia generalizada confirmada no Vale. No ciber, nenhum ataque novo a bancos, Pix, energia ou água no Brasil. Isenção de gasolina e etanol até 09/12. A orientação de kit de 72 horas da Defesa Civil Nacional não mudou.",
       "guerra": "alta",
       "ciber": "alta"
     }
@@ -377,6 +377,13 @@
       "dias_min": 3,
       "resumo": "Em 06/11/2026, a Defesa Civil Nacional passou a orientar a população a manter um kit de emergência para até 72 horas (2 litros de água por pessoa por dia, comida não perecível, remédios, lanterna, rádio e documentos). O órgão diz que a campanha é preventiva e não indica risco iminente. Sem apagão relevante nem falta de abastecimento em novembro de 2026. Alerta da Defesa Civil por SMS: envie o CEP para 40199.",
       "eventos": [
+        {
+          "data": "2026-11-24",
+          "titulo": "Defesa Civil de SP prevê chuva persistente no leste do estado em 25 e 26/11 e envia ajuda a Guaratinguetá e Aparecida",
+          "url": "https://www.agenciasp.sp.gov.br/defesa-civil/defesa-civil-de-sp-alerta-para-temporais-e-calor/",
+          "fonte": "Agência SP (Defesa Civil de SP)",
+          "tipo": "oficial"
+        },
         {
           "data": "2026-11-06",
           "titulo": "Defesa Civil Nacional orienta kit de emergência para até 72 horas",
