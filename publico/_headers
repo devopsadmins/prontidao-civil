@@ -3,3 +3,7 @@
   Cache-Control: public, max-age=300
 /data.json
   Access-Control-Allow-Origin: *
+/audio/boletim.json
+  Cache-Control: no-cache
+/audio/boletim.mp3
+  Cache-Control: public, max-age=300

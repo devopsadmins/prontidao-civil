@@ -19,6 +19,8 @@ self.addEventListener("fetch", ev => {
   const req = ev.request;
   if (req.method !== "GET") return;
   const url = new URL(req.url);
+  // Áudio do boletim: direto da rede (o player pede faixas parciais, que o cache não guarda).
+  if (url.origin === location.origin && url.pathname.includes("/audio/")) return;
   const fresco = req.mode === "navigate" || (url.origin === location.origin && url.pathname.endsWith("/data.json"));
   if (fresco) {
     ev.respondWith(fetch(req).then(r => {

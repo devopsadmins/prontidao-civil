@@ -3,3 +3,4 @@ dist/
 .claude/
 .cf-account
 __pycache__/
+audio/

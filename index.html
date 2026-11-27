@@ -177,6 +177,9 @@ section, #placard { scroll-margin-top: 64px; }
 .crit.critico { --c: var(--k-critico); } .crit.grave { --c: var(--k-grave); } .crit.monitorar { --c: var(--k-monitorar); }
 .card.ativa { --c: var(--g-ativa); } .card.elevada { --c: var(--g-elevada); } .card.latente { --c: var(--g-latente); }
 .crit.ativa { --c: var(--g-ativa); } .crit.elevada { --c: var(--g-elevada); } .crit.latente { --c: var(--g-latente); }
+.ouvir { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; padding-top: 14px; border-top: 1px dashed var(--line); }
+.ouvir audio { width: 100%; max-width: 420px; height: 40px; }
+.ouvir-sub { font-family: var(--font-mono); font-size: 12px; color: var(--muted); }
 .war-line { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; padding-top: 14px; border-top: 1px dashed var(--line); }
 .war-line strong { font-family: var(--font-display); font-stretch: 75%; font-size: 20px; text-transform: uppercase; letter-spacing: .02em; color: var(--g-ativa); }
 .war-line span { color: var(--muted); font-size: 14px; }
@@ -358,6 +361,7 @@ footer { padding-block: 28px 48px; border-top: 1px solid var(--line); color: var
       <div class="eyebrow">Por que este nível</div>
       <p class="lead" id="why">—</p>
       <p class="br"><strong>Brasil:</strong> <span id="why-br">—</span></p>
+      <div class="ouvir" id="ouvir" hidden><span class="eyebrow">Ouça o boletim do dia</span><audio id="ouvir-audio" controls preload="none"></audio><span class="ouvir-sub" id="ouvir-sub"></span></div>
       <div class="war-line"><span class="eyebrow">Pressão de guerra no mundo</span><strong id="war-word">—</strong><span id="war-sub">—</span></div>
       <div class="war-line clima-line" id="clima-line" hidden><span class="eyebrow">Clima</span><strong id="clima-word">—</strong><a href="#clima" id="clima-sub">—</a></div>
       <div class="war-line ciber-line" id="ciber-line" hidden><span class="eyebrow">Ataques cibernéticos</span><strong id="ciber-word">—</strong><a href="#ciber" id="ciber-sub">—</a></div>
@@ -597,6 +601,15 @@ footer { padding-block: 28px 48px; border-top: 1px solid var(--line); color: var
     sig.querySelectorAll(".scale span").forEach(s => s.classList.toggle("on", RANK[s.dataset.l] <= RANK[today.nivel]));
     document.getElementById("why").textContent = today.motivo;
     document.getElementById("why-br").textContent = today.brasil;
+    // Boletim falado: só aparece quando o áudio é da data do nível exibido.
+    fetch("audio/boletim.json", { cache: "no-store" }).then(r => r.ok ? r.json() : null).then(b => {
+      if (!b || b.data !== today.data) return;
+      const a = document.getElementById("ouvir-audio");
+      a.src = "audio/boletim.mp3?v=" + b.data + "-" + (b.hora || "").replace(":", "");
+      const m = Math.floor(b.segundos / 60), sg = String(b.segundos % 60).padStart(2, "0");
+      document.getElementById("ouvir-sub").textContent = `${m}min${sg} · gravado às ${b.hora} · voz sintética`;
+      document.getElementById("ouvir").hidden = false;
+    }).catch(() => {});
     const all = data.locais.concat(data.blocos.map(b => Object.assign({ id: "bloco-" + norm(b.nome).replace(/\W+/g, "-"), bloco: true }, b)));
     const tal = document.getElementById("tallies");
     ["vermelho", "amarelo", "verde"].forEach(l => {

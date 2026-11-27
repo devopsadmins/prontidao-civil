@@ -18,6 +18,8 @@ cp geo/countries-110m.json geo/brasil-uf.json dist/geo/
 python3 -I pwa/icons.py dist/icons
 cp pwa/manifest.webmanifest dist/
 cp publico/* dist/
+# Boletim falado (gerado por ../monitor/boletim_audio.py, fora do git): vai junto só se existir.
+if [[ -f audio/boletim.mp3 && -f audio/boletim.json ]]; then mkdir -p dist/audio && cp audio/boletim.mp3 audio/boletim.json dist/audio/; fi
 # Status curto para os outros apps da família (Boatos, Regeneração, Reserva da Casa) lerem sem baixar o data.json inteiro.
 python3 -I - <<'PY'
 import json, re
