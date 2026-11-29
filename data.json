@@ -1,6 +1,6 @@
 {
-  "atualizado": "2026-11-28",
-  "hora": "17:32",
+  "atualizado": "2026-11-29",
+  "hora": "08:56",
   "criterios": {
     "verde": "Nada novo, ou só repercussão de orientações antigas.",
     "amarelo": "Orientação nova ou ampliada (país novo, prazo maior, lei aprovada), incidente relevante de infraestrutura, ou algo que afete abastecimento ou energia no Brasil.",
@@ -165,6 +165,15 @@
       "intensidade": "moderado",
       "motivo": "Aparecida decretou situação de emergência na sexta (27/11) por causa das chuvas dos últimos dias, e o número de desalojados na cidade subiu para 44, segundo a Prefeitura. Neste sábado (28/11), a Defesa Civil de SP alerta para tempestades com chuva moderada a forte, raios, rajadas de vento e granizo isolado, com atenção maior no Litoral Norte, onde os acumulados podem ser mais altos. Para domingo (29/11), o Inmet emitiu aviso laranja de acumulado de chuva, de 50 a 100 mm, para o Vale e o Litoral Norte. Como o solo segue encharcado, o risco de alagamentos, enxurradas, cheia de rios e deslizamentos continua. Não há falta de água ou de energia generalizada no Vale. O Estreito de Ormuz segue fechado.",
       "brasil": "A Prefeitura de Aparecida publicou na sexta (27/11) o decreto que declara situação de emergência nas áreas atingidas pelas chuvas, válido por 180 dias. Em menos de uma semana, a cidade teve os maiores volumes de chuva do estado, com 103 mm em 20/11 e 96 mm em 25/11, e houve danos em casas, comércios, escolas, na rede de drenagem e na estrutura de abastecimento de água. Depois de novas vistorias no bairro Santa Luzia, os desalojados passaram de 27 para 44, e a Prefeitura segue dando assistência às famílias. Neste sábado (28/11), a Defesa Civil do Estado prevê que as instabilidades voltem a ganhar força, com pancadas de moderada a forte intensidade em várias regiões e acumulados mais expressivos no centro e no leste do estado, sobretudo no Litoral Norte; parte do mapa está em alerta. No fim da tarde, o Inmet subiu para laranja (perigo) o aviso de domingo (29/11) para o Vale e o Litoral Norte, incluindo São José dos Campos, Taubaté, Aparecida, Guaratinguetá, Campos do Jordão, Ubatuba e São Sebastião, com chuva de 50 a 100 mm no dia e risco de alagamentos, deslizamentos e transbordamento de rios; para segunda (30/11) há aviso amarelo de tempestade. A Defesa Civil de Ubatuba também prevê tempestades no domingo e na segunda. Em Ubatuba, os bombeiros seguem as buscas pela mulher desaparecida depois da enxurrada da semana passada. A Defesa Civil orienta não atravessar ruas alagadas nem trechos com correnteza, ficar longe de rios, encostas, árvores e postes e se abrigar em local fechado durante raios; alertas gratuitos pelo SMS 40199 com o CEP. No ciber, nenhum ataque novo a bancos, Pix, energia ou água no Brasil. A orientação de kit de 72 horas da Defesa Civil Nacional não mudou.",
+      "guerra": "alta",
+      "ciber": "alta"
+    },
+    {
+      "data": "2026-11-29",
+      "nivel": "amarelo",
+      "intensidade": "moderado",
+      "motivo": "Neste domingo (29/11) vale o aviso laranja (perigo) do Inmet de acumulado de chuva, de 50 a 100 mm no dia, para o Vale do Paraíba e o Litoral Norte, com risco de alagamentos, deslizamentos e transbordamento de rios. O solo segue encharcado depois das chuvas da semana, e Aparecida continua em situação de emergência, com 44 desalojados. Para segunda (30/11), há aviso amarelo de tempestade em todo o Vale. Não há falta de água ou de energia generalizada no Vale. O Estreito de Ormuz segue fechado.",
+      "brasil": "O aviso laranja do Inmet para este domingo (29/11) inclui São José dos Campos, Taubaté, Aparecida, Guaratinguetá, Campos do Jordão, Ubatuba e São Sebastião, com chuva de 50 a 100 mm no dia; Jacareí e Caraguatatuba estão em aviso amarelo de chuvas intensas. Para segunda (30/11), o Inmet mantém aviso amarelo de tempestade em todo o Vale. Aparecida segue em situação de emergência, decretada na sexta (27/11) por 180 dias, com 44 desalojados recebendo assistência da Prefeitura. Até a manhã deste domingo, não havia boletim novo da Defesa Civil do Estado com ocorrências no Vale. A Defesa Civil orienta não atravessar ruas alagadas nem trechos com correnteza, ficar longe de rios, encostas, árvores e postes e se abrigar em local fechado durante raios; alertas gratuitos pelo SMS 40199 com o CEP. No ciber, nenhum ataque novo a bancos, Pix, energia ou água no Brasil. A orientação de kit de 72 horas da Defesa Civil Nacional não mudou.",
       "guerra": "alta",
       "ciber": "alta"
     }
