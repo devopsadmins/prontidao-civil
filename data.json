@@ -1,6 +1,6 @@
 {
-  "atualizado": "2026-11-29",
-  "hora": "17:32",
+  "atualizado": "2026-11-30",
+  "hora": "09:38",
   "criterios": {
     "verde": "Nada novo, ou só repercussão de orientações antigas.",
     "amarelo": "Orientação nova ou ampliada (país novo, prazo maior, lei aprovada), incidente relevante de infraestrutura, ou algo que afete abastecimento ou energia no Brasil.",
@@ -174,6 +174,15 @@
       "intensidade": "moderado",
       "motivo": "Na tarde deste domingo (29/11), o Inmet revisou os avisos de chuva: o aviso laranja (perigo) de acumulado de 50 a 100 mm ficou só para São Sebastião, até as 9h de segunda, e o resto do Vale do Paraíba e do Litoral Norte passou para aviso amarelo de chuvas intensas. O solo segue encharcado depois das chuvas da semana, e Aparecida continua em situação de emergência, com 44 desalojados. Há novos avisos amarelos para segunda (30/11) e para terça (01/12), este de tempestade com risco de granizo. Não há falta de água ou de energia generalizada no Vale. O Estreito de Ormuz segue fechado.",
       "brasil": "Na revisão da tarde deste domingo (29/11), o Inmet manteve o aviso laranja de acumulado de chuva, de 50 a 100 mm no dia, só para São Sebastião, válido até as 9h de segunda. São José dos Campos, Taubaté, Jacareí, Aparecida, Guaratinguetá, Pindamonhangaba, Lorena, Cunha, Campos do Jordão, Ubatuba e Caraguatatuba ficaram em aviso amarelo de chuvas intensas, com até 50 mm no dia e ventos de 40 a 60 km/h. Para segunda (30/11), o Inmet tem aviso amarelo de chuvas intensas em todo o Vale e no Litoral Norte, e para terça (01/12), aviso amarelo de tempestade, com chance de granizo. Por causa do alerta, o último dia de uma festa de rodeio em Taubaté foi cancelado. Aparecida segue em situação de emergência, decretada na sexta (27/11) por 180 dias, com 44 desalojados recebendo assistência da Prefeitura. A Defesa Civil orienta não atravessar ruas alagadas nem trechos com correnteza, ficar longe de rios, encostas, árvores e postes e se abrigar em local fechado durante raios; alertas gratuitos pelo SMS 40199 com o CEP. No ciber, nenhum ataque novo a bancos, Pix, energia ou água no Brasil. A orientação de kit de 72 horas da Defesa Civil Nacional não mudou.",
+      "guerra": "alta",
+      "ciber": "alta"
+    },
+    {
+      "data": "2026-11-30",
+      "nivel": "amarelo",
+      "intensidade": "moderado",
+      "motivo": "O aviso laranja do Inmet para São Sebastião terminou às 9h desta segunda (30/11) e não há aviso laranja ou vermelho no Vale do Paraíba. Para hoje vale um aviso amarelo de tempestade em todo o Vale e no Litoral Norte, e o Inmet já tem novos avisos amarelos de tempestade para terça (01/12) e quarta (02/12), com risco de granizo. O nível segue amarelo porque o solo continua encharcado e Aparecida segue em situação de emergência, com 44 desalojados. Não há falta de água ou de energia generalizada no Vale. O Estreito de Ormuz segue fechado.",
+      "brasil": "Nesta segunda (30/11), o Inmet mantém aviso amarelo de tempestade para São José dos Campos, Taubaté, Jacareí, Aparecida, Guaratinguetá, Pindamonhangaba, Lorena, Cunha, Campos do Jordão e o Litoral Norte, com chuva de até 50 mm no dia, ventos de 40 a 60 km/h e baixo risco de queda de energia, de galhos e de alagamentos. O aviso laranja de acumulado de chuva em São Sebastião terminou às 9h. Há novos avisos amarelos de tempestade para terça (01/12) e quarta (02/12), com chance de granizo. Aparecida segue em situação de emergência, decretada em 27/11 por 180 dias, com 44 desalojados. Fora do Vale, a chuva forte atinge Juiz de Fora (MG) e o Rio Grande do Sul. A Defesa Civil orienta não atravessar ruas alagadas, ficar longe de rios, encostas, árvores e postes e se abrigar em local fechado durante raios; alertas gratuitos pelo SMS 40199 com o CEP. No ciber, nenhum ataque novo a bancos, Pix, energia ou água no Brasil. A orientação de kit de 72 horas da Defesa Civil Nacional não mudou.",
       "guerra": "alta",
       "ciber": "alta"
     }
