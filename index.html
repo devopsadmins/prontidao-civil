@@ -87,7 +87,8 @@
 body { background: var(--paper); color: var(--ink); font-family: var(--font-body); font-size: 15px; line-height: 1.55; }
 a { color: var(--accent); text-underline-offset: 2px; }
 a:focus-visible, button:focus-visible, input:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
-.wrap { max-width: 1180px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+/* Usa a tela toda: o miolo cresce com o monitor (até 2400 px em telas ultralargas) e a margem acompanha. */
+.wrap { max-width: 2400px; margin: 0 auto; padding-left: max(clamp(16px, 3vw, 56px), env(safe-area-inset-left, 0px)); padding-right: max(clamp(16px, 3vw, 56px), env(safe-area-inset-right, 0px)); }
 .mono { font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
 .eyebrow { font-family: var(--font-mono); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
 h1, h2, h3 { font-family: var(--font-display); font-stretch: 75%; text-wrap: balance; margin: 0; line-height: 1.05; }
@@ -151,17 +152,30 @@ section, #placard { scroll-margin-top: 64px; }
 .brand-mark i:nth-child(3) { background: var(--verde); }
 
 /* Placa do dia */
-.placard { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 0; border: 1px solid var(--line); background: var(--panel); margin-block: 8px 40px; }
-.signal { padding: 28px; display: flex; flex-direction: column; gap: 14px; justify-content: space-between; background: var(--lvl); color: var(--lvl-on); position: relative; overflow: hidden; }
+/* Nível do dia: faixa horizontal de até 350 px, com o "Por que este nível" logo abaixo. */
+.placard { display: grid; grid-template-columns: minmax(0, 1fr); gap: 0; border: 1px solid var(--line); background: var(--panel); margin-block: 8px 40px; }
+.signal { padding: clamp(18px, 2.2vw, 32px) clamp(18px, 3vw, 40px); display: grid; grid-template-columns: minmax(0, 1fr) minmax(140px, 340px); grid-template-rows: auto 1fr; gap: 10px 24px; align-items: end; height: clamp(190px, 24vw, 350px); background: var(--lvl); color: var(--lvl-on); position: relative; overflow: hidden; }
+.signal > .eyebrow { grid-column: 1 / -1; align-self: start; }
+.signal .scale { align-self: end; margin-bottom: 6px; }
+@media (max-width: 600px) {
+  .signal { grid-template-columns: minmax(0, 1fr); height: auto; min-height: 0; gap: 12px; }
+  .signal .scale { margin-bottom: 0; }
+}
 .signal::after { content: ""; position: absolute; inset: 0; background: repeating-linear-gradient(-45deg, transparent 0 18px, rgba(0,0,0,.06) 18px 36px); pointer-events: none; }
 .signal > * { position: relative; z-index: 1; }
 .signal .eyebrow { color: inherit; opacity: .8; }
-.signal-word { font-family: var(--font-display); font-stretch: 62%; font-weight: 800; font-size: clamp(64px, 11vw, 132px); line-height: .85; letter-spacing: -.01em; text-transform: uppercase; }
+.signal-word { font-family: var(--font-display); font-stretch: 62%; font-weight: 800; font-size: clamp(56px, 10.5vw, 210px); line-height: .85; letter-spacing: -.01em; text-transform: uppercase; }
 .signal-sub { font-family: var(--font-mono); font-size: 13px; }
 .scale { display: flex; gap: 6px; }
 .scale span { flex: 1; height: 10px; border: 1.5px solid currentColor; opacity: .45; }
 .scale span.on { background: currentColor; opacity: 1; }
-.why { padding: 28px; display: flex; flex-direction: column; gap: 16px; min-width: 0; }
+.why { padding: clamp(18px, 2.2vw, 32px) clamp(18px, 3vw, 40px); display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 16px clamp(24px, 3vw, 56px); min-width: 0; }
+.why-main, .why-side { display: flex; flex-direction: column; gap: 16px; min-width: 0; }
+.why-side > .war-line:first-child { border-top: 0; padding-top: 0; }
+@media (max-width: 1000px) {
+  .why { grid-template-columns: minmax(0, 1fr); }
+  .why-side > .war-line:first-child { border-top: 1px dashed var(--line); padding-top: 14px; }
+}
 .why p { margin: 0; max-width: 62ch; }
 .why .lead { font-size: 18px; line-height: 1.5; }
 .why .br { padding-top: 14px; border-top: 1px dashed var(--line); color: var(--muted); }
@@ -275,7 +289,8 @@ section, #placard { scroll-margin-top: 64px; }
 .card.verde { --c: var(--verde); } .card.amarelo { --c: var(--amarelo); } .card.vermelho { --c: var(--vermelho); }
 .card:hover { border-color: var(--ink); }
 .card:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
-.card .row { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; }
+.card .row { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 6px 10px; min-width: 0; }
+.card .row .tag { white-space: normal; overflow-wrap: anywhere; max-width: 100%; }
 .card .nm { font-family: var(--font-display); font-stretch: 80%; font-weight: 700; font-size: 19px; }
 .card .d { font-family: var(--font-mono); font-size: 12px; color: var(--muted); white-space: nowrap; }
 .card p { margin: 0; font-size: 13.5px; color: var(--muted); display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
@@ -376,14 +391,18 @@ footer { padding-block: 28px 48px; border-top: 1px solid var(--line); color: var
       <div class="scale" aria-hidden="true"><span data-l="verde"></span><span data-l="amarelo"></span><span data-l="vermelho"></span></div>
     </div>
     <div class="why">
+     <div class="why-main">
       <div class="eyebrow">Por que este nível</div>
       <p class="lead" id="why">—</p>
       <p class="br"><strong>Brasil:</strong> <span id="why-br">—</span></p>
       <div class="ouvir" id="ouvir" hidden><span class="eyebrow">Ouça o boletim do dia</span><audio id="ouvir-audio" controls preload="none"></audio><span class="ouvir-sub" id="ouvir-sub"></span></div>
+     </div>
+     <div class="why-side">
       <div class="war-line"><span class="eyebrow">Pressão de guerra no mundo</span><strong id="war-word">—</strong><span id="war-sub">—</span></div>
       <div class="war-line clima-line" id="clima-line" hidden><span class="eyebrow">Clima</span><strong id="clima-word">—</strong><a href="#clima" id="clima-sub">—</a></div>
       <div class="war-line ciber-line" id="ciber-line" hidden><span class="eyebrow">Ataques cibernéticos</span><strong id="ciber-word">—</strong><a href="#ciber" id="ciber-sub">—</a></div>
       <div class="tallies" id="tallies"></div>
+     </div>
     </div>
   </div>
 
