@@ -1,20 +1,29 @@
-// Avisos meteorológicos do Inmet em vigor ou previstos para o Vale do Paraíba Paulista (com o Litoral Norte).
-// Lê a API pública do Inmet (conteúdo de domínio público, citar a fonte), filtra pelos códigos IBGE
-// dos 39 municípios da mesorregião 3513 e devolve só o que o site mostra. Não guarda nada de quem visita.
+// Avisos meteorológicos do Inmet em vigor ou previstos, filtrados por região.
+// ?local=vale (padrão): Vale do Paraíba Paulista com o Litoral Norte (39 municípios da mesorregião IBGE 3513).
+// ?local=SP, MG, RJ...: um estado.  ?local=BR: o país inteiro.
+// Lê a API pública do Inmet (conteúdo de domínio público, citar a fonte) e devolve só o que o site mostra.
+// Não guarda nada de quem visita.
 const FONTE = "https://apiprevmet3.inmet.gov.br/avisos/ativos";
-const VALE = {
-  3502507: "Aparecida", 3503158: "Arapeí", 3503505: "Areias", 3504909: "Bananal", 3508504: "Caçapava",
-  3508603: "Cachoeira Paulista", 3509700: "Campos do Jordão", 3509957: "Canas", 3510500: "Caraguatatuba",
-  3513405: "Cruzeiro", 3513603: "Cunha", 3518404: "Guaratinguetá", 3520202: "Igaratá", 3520400: "Ilhabela",
-  3524402: "Jacareí", 3524907: "Jambeiro", 3526308: "Lagoinha", 3526605: "Lavrinhas", 3527207: "Lorena",
-  3531704: "Monteiro Lobato", 3532306: "Natividade da Serra", 3535606: "Paraibuna", 3538006: "Pindamonhangaba",
-  3538501: "Piquete", 3540754: "Potim", 3541901: "Queluz", 3542305: "Redenção da Serra", 3544301: "Roseira",
-  3546009: "Santa Branca", 3548203: "Santo Antônio do Pinhal", 3548609: "São Bento do Sapucaí",
-  3549607: "São José do Barreiro", 3549904: "São José dos Campos", 3550001: "São Luiz do Paraitinga",
-  3550704: "São Sebastião", 3552007: "Silveiras", 3554102: "Taubaté", 3554805: "Tremembé", 3555406: "Ubatuba",
+const VALE = new Set([
+  3502507, 3503158, 3503505, 3504909, 3508504, 3508603, 3509700, 3509957, 3510500, 3513405, 3513603, 3518404, 3520202,
+  3520400, 3524402, 3524907, 3526308, 3526605, 3527207, 3531704, 3532306, 3535606, 3538006, 3538501, 3540754, 3541901,
+  3542305, 3544301, 3546009, 3548203, 3548609, 3549607, 3549904, 3550001, 3550704, 3552007, 3554102, 3554805, 3555406,
+].map(String));
+const UFS = {
+  AC: "Acre", AL: "Alagoas", AP: "Amapá", AM: "Amazonas", BA: "Bahia", CE: "Ceará", DF: "Distrito Federal",
+  ES: "Espírito Santo", GO: "Goiás", MA: "Maranhão", MT: "Mato Grosso", MS: "Mato Grosso do Sul", MG: "Minas Gerais",
+  PA: "Pará", PB: "Paraíba", PR: "Paraná", PE: "Pernambuco", PI: "Piauí", RJ: "Rio de Janeiro", RN: "Rio Grande do Norte",
+  RS: "Rio Grande do Sul", RO: "Rondônia", RR: "Roraima", SC: "Santa Catarina", SP: "São Paulo", SE: "Sergipe", TO: "Tocantins",
 };
-const TOTAL = Object.keys(VALE).length;
+// Número de municípios de cada estado (IBGE), para dizer "446 de 497 cidades".
+const MUN_UF = {
+  AC: 22, AL: 102, AP: 16, AM: 62, BA: 417, CE: 184, DF: 1, ES: 78, GO: 246, MA: 217, MT: 142, MS: 79, MG: 853, PA: 144,
+  PB: 223, PR: 399, PE: 185, PI: 224, RJ: 92, RN: 167, RS: 497, RO: 52, RR: 15, SC: 295, SP: 645, SE: 75, TO: 139,
+};
 const NIVEL = { "Perigo Potencial": "amarelo", "Perigo": "laranja", "Grande Perigo": "vermelho" };
+const PESO = { vermelho: 3, laranja: 2, amarelo: 1 };
+const MUN = /([^,]+?) - ([A-Z]{2}) \((\d{7})\)/g;
+const MAX_NOMES = 8;
 
 function json(corpo, status = 200, maxAge = 300) {
   return new Response(JSON.stringify(corpo), {
@@ -32,7 +41,17 @@ function agoraBrasilia() {
   return new Date(Date.now() - 3 * 3600e3).toISOString().slice(0, 16).replace("T", " ");
 }
 
-export async function onRequestGet() {
+function municipios(a) {
+  const lista = [];
+  for (const m of String(a.municipios || "").matchAll(MUN)) lista.push({ nome: m[1].trim(), uf: m[2], cod: m[3] });
+  return lista;
+}
+
+export async function onRequestGet({ request }) {
+  const pedido = (new URL(request.url).searchParams.get("local") || "vale").trim();
+  const local = pedido.toLowerCase() === "vale" ? "vale" : pedido.toUpperCase();
+  if (local !== "vale" && local !== "BR" && !UFS[local]) return json({ ok: false, erro: "Local inválido. Use vale, BR ou a sigla de um estado." }, 400, 3600);
+
   let dados;
   try {
     const r = await fetch(FONTE, {
@@ -47,36 +66,47 @@ export async function onRequestGet() {
 
   const agora = agoraBrasilia();
   const avisos = [];
+  const porUf = {};          // estado -> avisos válidos que o atingem (para o seletor mostrar quantos)
+  let valeAvisos = 0, brAvisos = 0;
   for (const a of [...(dados.hoje || []), ...(dados.futuro || [])]) {
     if (a.encerrado || !a.inicio || !a.fim || a.fim < agora) continue;
-    const cidades = String(a.geocodes || "").split(",").map(g => VALE[g.trim()]).filter(Boolean);
-    if (!cidades.length) continue;
-    const cor = /^#[0-9a-f]{6}$/i.test(a.aviso_cor || "") ? a.aviso_cor : null;
+    const todos = municipios(a);
+    if (todos.length) brAvisos++;
+    const ufsDoAviso = new Set(todos.map(m => m.uf));
+    ufsDoAviso.forEach(u => { porUf[u] = (porUf[u] || 0) + 1; });
+    if (todos.some(m => VALE.has(m.cod))) valeAvisos++;
+
+    const dentro = local === "vale" ? todos.filter(m => VALE.has(m.cod)) : local === "BR" ? todos : todos.filter(m => m.uf === local);
+    if (!dentro.length) continue;
+    const nivel = NIVEL[a.severidade] || "amarelo";
+    const ufs = [...new Set(dentro.map(m => m.uf))].sort();
     avisos.push({
       id: a.id_aviso,
       tipo: String(a.descricao || "Aviso"),
       severidade: String(a.severidade || ""),
-      nivel: NIVEL[a.severidade] || "amarelo",
-      cor,
+      nivel,
       inicio: a.inicio,
       fim: a.fim,
       em_vigor: a.inicio <= agora,
-      cidades: cidades.sort((x, y) => x.localeCompare(y, "pt-BR")),
+      total_cidades: dentro.length,
+      // No Vale vão todos os nomes (são no máximo 39); no estado ou no país, só uma amostra.
+      cidades: dentro.map(m => m.nome).sort((x, y) => x.localeCompare(y, "pt-BR")).slice(0, local === "vale" ? 39 : MAX_NOMES),
+      ufs,
       riscos: (a.riscos || []).map(String).slice(0, 2),
-      instrucoes: (a.instrucoes || []).map(s => String(s).trim()).filter(Boolean).slice(0, 3),
     });
   }
-  // Primeiro o que está valendo, depois pelo início; entre iguais, o mais grave antes.
-  const peso = { vermelho: 3, laranja: 2, amarelo: 1 };
-  avisos.sort((x, y) => (y.em_vigor - x.em_vigor) || x.inicio.localeCompare(y.inicio) || (peso[y.nivel] - peso[x.nivel]));
+  // Primeiro o que está valendo; depois o mais grave; depois pelo início.
+  avisos.sort((x, y) => (y.em_vigor - x.em_vigor) || (PESO[y.nivel] - PESO[x.nivel]) || x.inicio.localeCompare(y.inicio));
 
   return json({
     ok: true,
     consultado: agora,
-    regiao: "Vale do Paraíba e Litoral Norte (SP)",
-    total_municipios: TOTAL,
+    local,
+    nome: local === "vale" ? "Vale do Paraíba e Litoral Norte (SP)" : local === "BR" ? "Brasil" : UFS[local],
+    total_municipios: local === "vale" ? VALE.size : local === "BR" ? null : MUN_UF[local],
     fonte: "Inmet",
     link: "https://avisos.inmet.gov.br",
+    contagem: { vale: valeAvisos, BR: brAvisos, ...porUf },
     avisos,
   });
 }
