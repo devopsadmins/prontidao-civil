@@ -15,6 +15,7 @@
     "porque": "não guarda dado pessoal, credencial, pagamento nem dado de cliente"
   },
   "avaliacao": "registrada ao incluir o cartão da ZCAS (30/11/2026), com terras_standards_classify_profile e terras_standards_gate_blockg",
+  "funcao_avisos": "functions/api/avisos.js (30/11/2026): lê a API pública do Inmet (domínio público, fonte citada), devolve só os avisos dos 39 municípios do Vale do Paraíba, guarda 5 minutos na borda e não registra nada de quem visita; Bloco G continua aprovado",
   "pendencias": [
     "o bastidor (monitor/estado.md e relatórios) fica no repositório privado e nunca vai para dist/"
   ]

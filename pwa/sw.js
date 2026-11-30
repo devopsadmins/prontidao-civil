@@ -21,6 +21,8 @@ self.addEventListener("fetch", ev => {
   const url = new URL(req.url);
   // Áudio do boletim: direto da rede (o player pede faixas parciais, que o cache não guarda).
   if (url.origin === location.origin && url.pathname.includes("/audio/")) return;
+  // Avisos do Inmet ao vivo: sempre da rede (a função já guarda 5 minutos na borda).
+  if (url.origin === location.origin && url.pathname.includes("/api/")) return;
   const fresco = req.mode === "navigate" || (url.origin === location.origin && url.pathname.endsWith("/data.json"));
   if (fresco) {
     ev.respondWith(fetch(req).then(r => {

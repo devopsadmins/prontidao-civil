@@ -96,6 +96,19 @@ h3 { font-size: 20px; font-weight: 700; font-stretch: 85%; }
 section { padding-block: 40px; border-top: 1px solid var(--line); }
 section, #placard { scroll-margin-top: 64px; }
 /* Ponte para o app Reserva da Casa (cores do próprio app, para se ver que é outro lugar). */
+.inmet { border: 1px solid var(--line); background: var(--panel); margin: -24px 0 24px; padding: 14px 16px; display: grid; gap: 10px; }
+.inmet-topo { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 12px; }
+.inmet-topo strong { font-family: var(--font-mono); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; }
+.inmet-topo .ao-vivo::before { content: ""; display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--vermelho); margin-right: 6px; vertical-align: 1px; animation: pisca 2s infinite; }
+@keyframes pisca { 50% { opacity: .25; } }
+@media (prefers-reduced-motion: reduce) { .inmet-topo .ao-vivo::before { animation: none; } }
+.inmet-topo span { font-family: var(--font-mono); font-size: 12px; color: var(--muted); }
+.inmet-lista { display: grid; gap: 8px; }
+.inmet-av { border-left: 5px solid var(--cor, var(--amarelo)); padding: 4px 0 4px 10px; display: grid; gap: 3px; min-width: 0; }
+.inmet-av .t { font-weight: 700; } .inmet-av .t small { font-family: var(--font-mono); font-size: 11px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); font-weight: 400; margin-left: 6px; }
+.inmet-av p { margin: 0; font-size: 13.5px; color: var(--muted); overflow-wrap: anywhere; }
+.inmet-nota { margin: 0; font-size: 12.5px; color: var(--muted); }
+.inmet-nota a { color: var(--muted); }
 .ponte { display: flex; align-items: center; gap: 14px; margin: 18px 0 6px; padding: 14px 16px; border-radius: 14px; background: #0f2a1e; color: #eef3ee; text-decoration: none; }
 .ponte:hover { background: #153526; }
 .ponte:focus-visible { outline: 3px solid #6fd3b8; outline-offset: 2px; }
@@ -368,6 +381,12 @@ footer { padding-block: 28px 48px; border-top: 1px solid var(--line); color: var
       <div class="tallies" id="tallies"></div>
     </div>
   </div>
+
+  <section class="inmet" id="inmet" aria-labelledby="inmet-h" hidden>
+    <div class="inmet-topo"><strong class="ao-vivo" id="inmet-h">Avisos do Inmet no Vale do Paraíba</strong><span id="inmet-hora"></span></div>
+    <div class="inmet-lista" id="inmet-lista" aria-live="polite"></div>
+    <p class="inmet-nota">Direto do <a href="https://avisos.inmet.gov.br" target="_blank" rel="noopener">Inmet</a>, atualizado a cada 5 minutos. Os avisos não mudam o nível do dia sozinhos: ele é revisto duas vezes por dia com os critérios do método.</p>
+  </section>
 
   <a class="ponte" href="https://reservas.coderstudio.club/" target="_blank" rel="noopener">
     <img src="reserva-da-casa.svg" alt="" width="44" height="44" loading="lazy">
@@ -1465,5 +1484,47 @@ footer { padding-block: 28px 48px; border-top: 1px solid var(--line); color: var
     document.getElementById("why").textContent = "Não foi possível carregar os dados do monitor. Recarregue a página; se continuar, os arquivos data.json ou geo/countries-110m.json não foram publicados junto.";
     console.error(err);
   });
+})();
+</script>
+<script>
+// Faixa ao vivo com os avisos do Inmet para o Vale do Paraíba (functions/api/avisos.js). Some sem barulho se a API falhar.
+(function () {
+  const box = document.getElementById("inmet"), lista = document.getElementById("inmet-lista"), hora = document.getElementById("inmet-hora");
+  const COR = { amarelo: "var(--amarelo)", laranja: "#e8731c", vermelho: "var(--vermelho)" };
+  const SEV = { amarelo: "perigo potencial", laranja: "perigo", vermelho: "grande perigo" };
+  const DIAS = ["domingo", "segunda", "terça", "quarta", "quinta", "sexta", "sábado"];
+  const mk = (tag, cls, txt) => { const e = document.createElement(tag); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; };
+  const hm = s => s.slice(11, 13) + "h" + s.slice(14, 16);
+  function quando(a, agora) {
+    const hoje = agora.slice(0, 10), dIni = a.inicio.slice(0, 10), dFim = a.fim.slice(0, 10);
+    const dia = s => { if (s === hoje) return "hoje"; const d = new Date(s + "T12:00"); return DIAS[d.getDay()] + " (" + s.slice(8) + "/" + s.slice(5, 7) + ")"; };
+    if (a.em_vigor) return "em vigor até " + (dFim === hoje ? hm(a.fim) : dia(dFim) + " às " + hm(a.fim));
+    return dia(dIni) + ", das " + hm(a.inicio) + " às " + (dFim === dIni ? hm(a.fim) : dia(dFim) + " " + hm(a.fim));
+  }
+  function cidades(a, total) {
+    const n = a.cidades.length;
+    if (n >= total) return "todas as " + total + " cidades do Vale e do Litoral Norte";
+    if (n <= 5) return a.cidades.join(", ");
+    return n + " de " + total + " cidades, entre elas " + a.cidades.slice(0, 3).join(", ");
+  }
+  function carregar() {
+    fetch("api/avisos", { cache: "no-store" }).then(r => r.ok ? r.json() : Promise.reject(r.status)).then(d => {
+      if (!d.ok) throw 0;
+      lista.replaceChildren();
+      hora.textContent = "consultado às " + hm(d.consultado);
+      const vistos = new Set();
+      if (!d.avisos.length) lista.append(mk("p", "inmet-nota", "Nenhum aviso do Inmet em vigor ou previsto para o Vale do Paraíba agora."));
+      d.avisos.forEach(a => {
+        const av = mk("div", "inmet-av"); av.style.setProperty("--cor", COR[a.nivel] || COR.amarelo);
+        const t = mk("div", "t", a.tipo); t.append(mk("small", null, SEV[a.nivel] || a.severidade));
+        av.append(t, mk("p", null, quando(a, d.consultado) + " · " + cidades(a, d.total_municipios)));
+        if (a.riscos[0] && !vistos.has(a.riscos[0])) { vistos.add(a.riscos[0]); av.append(mk("p", null, a.riscos[0])); }
+        lista.append(av);
+      });
+      box.hidden = false;
+    }).catch(() => { box.hidden = true; });
+  }
+  carregar();
+  setInterval(() => { if (!document.hidden) carregar(); }, 5 * 60e3);
 })();
 </script>
