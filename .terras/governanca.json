@@ -1,0 +1,21 @@
+{
+  "projeto": "Monitor de Prontidão Civil (prontidao.coderstudio.club)",
+  "data": "2026-11-30",
+  "perfil": "Core (sem IA em runtime): site estático público, sem login, formulário ou banco; conteúdo só com avisos oficiais e notícias públicas, com link da fonte",
+  "bloco_g": {
+    "veredito": "approved",
+    "G1_conflito_legal": "não: resume avisos oficiais e notícias públicas e diz que não é alerta oficial",
+    "G2_segredo_exposto": "não: nenhum token no repositório; deploy pela sessão do wrangler; chave do ElevenLabs fora do git",
+    "G3_dado_pessoal_sem_base_legal": "não: check.py barra dado pessoal do dono; o site não coleta nada dos visitantes",
+    "G4_transferencia_internacional": "hospedagem no Cloudflare Pages; o roteiro público do boletim vai à API do ElevenLabs (EUA), sem dado de terceiros",
+    "G5_acao_irreversivel_sem_humano": "publicação automática só do site, autorizada pelo dono em 17/11/2026, reversível por novo deploy"
+  },
+  "iso27001": {
+    "aplica": "não",
+    "porque": "não guarda dado pessoal, credencial, pagamento nem dado de cliente"
+  },
+  "avaliacao": "registrada ao incluir o cartão da ZCAS (30/11/2026), com terras_standards_classify_profile e terras_standards_gate_blockg",
+  "pendencias": [
+    "o bastidor (monitor/estado.md e relatórios) fica no repositório privado e nunca vai para dist/"
+  ]
+}

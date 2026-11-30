@@ -77,6 +77,21 @@ for b in d.get("boatos", []):
         erros.append(f"boato {b.get('id')}: sem fonte do desmentido")
     eventos(f"boato {b.get('id')}", b.get("eventos", []))
 
+z = d.get("zcas")
+if z is not None:
+    if z.get("situacao") not in {"sem ZCAS", "prevista", "ativa", "encerrada"}:
+        erros.append(f"ZCAS: situação inválida {z.get('situacao')!r}")
+    if z.get("nivel") not in NIVEIS:
+        erros.append(f"ZCAS: nível inválido {z.get('nivel')!r}")
+    for campo in ("inicio", "fim_previsto"):
+        if z.get(campo) and not re.fullmatch(r"\d{4}-\d{2}-\d{2}", z[campo]):
+            erros.append(f"ZCAS: {campo} fora do formato AAAA-MM-DD")
+    if not z.get("resumo") or not z.get("impacto"):
+        erros.append("ZCAS: falta resumo ou impacto")
+    if set(d.get("criterios_zcas", {})) != {"sem ZCAS", "prevista", "ativa", "encerrada"} or not d.get("regra_zcas"):
+        erros.append("ZCAS: faltam criterios_zcas (sem ZCAS, prevista, ativa, encerrada) ou regra_zcas")
+    eventos("ZCAS", z.get("eventos", []))
+
 for c in d.get("clima", []):
     if c.get("nivel") not in NIVEIS:
         erros.append(f"{c.get('nome')}: nível inválido {c.get('nivel')!r}")

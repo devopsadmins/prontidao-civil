@@ -338,7 +338,7 @@ footer { padding-block: 28px 48px; border-top: 1px solid var(--line); color: var
       <li><a href="#guerra">Guerra</a></li>
       <li><a href="#ciber">Ciber</a></li>
       <li><a href="#boatos">Boatos</a></li>
-      <li><a href="#clima">El Niño</a></li>
+      <li><a href="#clima">Clima</a></li>
       <li><a href="#brasil" data-br>Brasil</a></li>
       <li><a href="#graficos">Números</a></li>
       <li><a href="#calmo">Sem novidade</a></li>
@@ -454,10 +454,15 @@ footer { padding-block: 28px 48px; border-top: 1px solid var(--line); color: var
 
   <section id="clima" aria-labelledby="h-clima">
     <div class="sec-head">
-      <h2 id="h-clima">Clima: El Niño</h2>
+      <h2 id="h-clima">Clima: El Niño e ZCAS</h2>
       <p>Fenômenos climáticos que podem trazer enchente, seca ou calor extremo ao Brasil, com a classificação oficial de intensidade.</p>
     </div>
     <div class="cards" id="clima-cards"></div>
+    <div id="zcas-box" hidden style="margin-top:20px">
+      <div class="cards" id="zcas-card"></div>
+      <div class="method" id="crit-z" style="margin-top:12px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))"></div>
+      <p class="rule" id="zcas-rule">—</p>
+    </div>
     <button class="go-uf" id="open-br" type="button" style="margin-top:20px;width:100%"><span>Abrir o Brasil por estado no mapa: previsão e notícias de cada estado</span><span class="mono">→</span></button>
     <div class="method" id="crit-c" style="margin-top:16px"></div>
     <p class="rule" id="clima-rule">—</p>
@@ -626,7 +631,9 @@ footer { padding-block: 28px 48px; border-top: 1px solid var(--line); color: var
     if (c0) {
       document.getElementById("clima-line").hidden = false;
       document.getElementById("clima-word").textContent = c0.nome.replace(/ \d{4}.*$/, "") + " " + c0.classificacao;
-      document.getElementById("clima-sub").textContent = (c0.pico ? "pico " + c0.pico + " · " : "") + "ver efeitos no Brasil";
+      const z0 = data.zcas;
+      const zTxt = z0 && (z0.situacao === "prevista" || z0.situacao === "ativa") ? "ZCAS " + z0.situacao + (z0.sobre_vale ? " sobre o Vale" : "") + " · " : "";
+      document.getElementById("clima-sub").textContent = zTxt + (c0.pico ? "pico " + c0.pico + " · " : "") + "ver efeitos no Brasil";
     }
     if (ciberes.length) {
       document.getElementById("ciber-line").hidden = false;
@@ -1091,6 +1098,35 @@ footer { padding-block: 28px 48px; border-top: 1px solid var(--line); color: var
       const c = el("div", "crit"); c.append(el("span", "pill semdado", k), el("p", null, v)); critC.append(c);
     });
     document.getElementById("clima-rule").textContent = data.regra_clima || "";
+
+    // Cartão da ZCAS: a cor é o efeito esperado no Vale do Paraíba e em SP; a situação segue criterios_zcas.
+    const zc = data.zcas;
+    if (zc) {
+      const fmtD = s => /^\d{4}-\d{2}-\d{2}$/.test(s || "") ? s.slice(8) + "/" + s.slice(5, 7) : "";
+      const b = el("div", "card " + zc.nivel); b.style.cursor = "default"; b.style.gridColumn = "1 / -1";
+      const periodo = zc.inicio ? fmtD(zc.inicio) + (zc.fim_previsto ? " a " + fmtD(zc.fim_previsto) : "") : "";
+      const r = el("div", "row"); r.append(el("span", "nm", zc.nome), el("span", "d", periodo ? (zc.situacao === "encerrada" ? "foi de " : "previsto de ") + periodo : ""));
+      const r2 = el("div", "row"); r2.style.flexWrap = "wrap"; r2.style.justifyContent = "flex-start"; r2.style.gap = "6px";
+      r2.append(pill(zc.nivel), el("span", "tag", zc.situacao));
+      if (zc.situacao === "ativa" && zc.inicio) {
+        const ini = new Date(zc.inicio + "T00:00"), hj = new Date(); hj.setHours(0, 0, 0, 0);
+        const n = Math.round((hj - ini) / 864e5) + 1; if (n >= 1) r2.append(el("span", "tag", "dia " + n + " do episódio"));
+      }
+      if (zc.sobre_vale) r2.append(el("span", "tag", "passa pelo Vale"));
+      if (zc.eventos.some(e => e.novo)) r2.append(el("span", "tag novo", "novo hoje"));
+      const p = el("p", null, zc.resumo); p.style.webkitLineClamp = "unset";
+      b.append(r, r2, p);
+      if (zc.episodio) b.append(el("span", "eyebrow", zc.episodio + (zc.acumulado ? " · " + zc.acumulado : "")));
+      else if (zc.acumulado) b.append(el("span", "eyebrow", zc.acumulado));
+      b.append(el("div", "impact", "No Vale do Paraíba: " + zc.impacto), eventos(zc.eventos));
+      document.getElementById("zcas-card").append(b);
+      const critZ = document.getElementById("crit-z");
+      Object.entries(data.criterios_zcas || {}).forEach(([k, v]) => {
+        const c = el("div", "crit"); c.append(el("span", "pill semdado", k), el("p", null, v)); critZ.append(c);
+      });
+      document.getElementById("zcas-rule").textContent = data.regra_zcas || "";
+      document.getElementById("zcas-box").hidden = false;
+    }
     if (!climas.length) document.getElementById("clima").hidden = true;
 
     // Brasil por estado, dentro do mapa principal: clicar no Brasil troca o globo pelo mapa dos estados.

@@ -2291,6 +2291,49 @@
       }
     }
   ],
+  "zcas": {
+    "nome": "ZCAS (Zona de Convergência do Atlântico Sul)",
+    "situacao": "prevista",
+    "nivel": "amarelo",
+    "episodio": "1º episódio do período chuvoso 2026-2027",
+    "inicio": "2026-11-29",
+    "fim_previsto": "2026-12-05",
+    "sobre_vale": true,
+    "resumo": "É a faixa de nuvens carregadas que fica parada por vários dias sobre o Sudeste e o Centro-Oeste e traz chuva quase sem parar. A Climatempo prevê o primeiro episódio de ZCAS do período chuvoso entre 29/11 e 05/12, com o eixo da chuva mais forte entre Mato Grosso do Sul, o interior de São Paulo, o Sul de Minas e o Rio de Janeiro (MetSul, 30/11). Inmet e CPTEC ainda não declararam o episódio; por enquanto o Inmet emite avisos de tempestade dia a dia. Sob El Niño a ZCAS tende a ser menos frequente e a ficar mais perto do litoral, mas a MetSul ressalta que isso não impede vários dias seguidos de chuva no Sudeste.",
+    "acumulado": "150 a 200 mm no Vale do Paraíba e no Litoral Norte entre 29/11 e 05/12; 200 a 300 mm no Sul de Minas e na Serra do RJ (Climatempo, estimativa que pode mudar).",
+    "impacto": "Vários dias de chuva sobre um solo que já está encharcado no Vale do Paraíba. O risco maior é o acumulado: deslizamento em encosta, alagamento e cheia de rios e córregos, mais do que um temporal isolado. Em Aparecida, que já está em situação de emergência, a chuva extra pesa mais.",
+    "eventos": [
+      {
+        "data": "2026-11-30",
+        "titulo": "Primeira ZCAS tem data para chegar com muita chuva; como o El Niño impacta?",
+        "url": "https://metsul.com/2026-11-30-zcas-el-nino-chuva/",
+        "fonte": "MetSul Meteorologia",
+        "tipo": "imprensa",
+        "novo": true
+      },
+      {
+        "data": "2026-11-27",
+        "titulo": "SP entra em alerta para chuva forte; volume pode superar 200 mm em áreas do Sudeste",
+        "url": "https://www.infomoney.com.br/brasil/sp-entra-em-alerta-para-chuva-forte-volume-pode-superar-200-mm-em-areas-do-sudeste/",
+        "fonte": "InfoMoney (Estadão Conteúdo)",
+        "tipo": "imprensa"
+      },
+      {
+        "data": "2026-11-26",
+        "titulo": "Primeira ZCAS do período chuvoso 2026/2027 se forma no início de dezembro",
+        "url": "https://www.climatempo.com.br/noticia/temporal/primeira-zcas-do-periodo-chuvoso-2026-2027-se-forma-no-inicio-de-dezembro",
+        "fonte": "Climatempo",
+        "tipo": "imprensa"
+      }
+    ]
+  },
+  "criterios_zcas": {
+    "sem ZCAS": "Nenhum episódio em curso nem previsto para os próximos dias.",
+    "prevista": "Inmet, CPTEC ou pelo menos duas empresas de meteorologia (Climatempo, MetSul e similares) preveem um episódio nos próximos dias.",
+    "ativa": "Inmet ou CPTEC dizem que a ZCAS está configurada, ou duas empresas de meteorologia confirmam a faixa de chuva parada por 4 dias ou mais.",
+    "encerrada": "O episódio terminou. O cartão mostra o fim por 7 dias e depois volta para sem ZCAS."
+  },
+  "regra_zcas": "A ZCAS não muda o nível do dia sozinha. A cor do cartão é o efeito esperado no Vale do Paraíba e em SP: verde quando a faixa de chuva passa longe, amarelo quando passa pelo Vale ou por SP com acumulado previsto, vermelho quando há aviso laranja ou vermelho de acumulado de chuva da Defesa Civil ou do Inmet no Vale. A situação (prevista, ativa, encerrada) segue o critério acima.",
   "criterios_ciber": {
     "monitorar": "Alerta de agência, campanha de espionagem ou falha sendo explorada, sem dano confirmado a serviço.",
     "grave": "Grande roubo, vazamento de dados em massa ou serviço público fora do ar, sem dano a serviço essencial.",
