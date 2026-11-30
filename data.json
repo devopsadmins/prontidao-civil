@@ -1,6 +1,6 @@
 {
   "atualizado": "2026-11-30",
-  "hora": "09:38",
+  "hora": "14:40",
   "criterios": {
     "verde": "Nada novo, ou só repercussão de orientações antigas.",
     "amarelo": "Orientação nova ou ampliada (país novo, prazo maior, lei aprovada), incidente relevante de infraestrutura, ou algo que afete abastecimento ou energia no Brasil.",
@@ -181,8 +181,8 @@
       "data": "2026-11-30",
       "nivel": "amarelo",
       "intensidade": "moderado",
-      "motivo": "O aviso laranja do Inmet para São Sebastião terminou às 9h desta segunda (30/11) e não há aviso laranja ou vermelho no Vale do Paraíba. Para hoje vale um aviso amarelo de tempestade em todo o Vale e no Litoral Norte, e o Inmet já tem novos avisos amarelos de tempestade para terça (01/12) e quarta (02/12), com risco de granizo. O nível segue amarelo porque o solo continua encharcado e Aparecida segue em situação de emergência, com 44 desalojados. Não há falta de água ou de energia generalizada no Vale. O Estreito de Ormuz segue fechado.",
-      "brasil": "Nesta segunda (30/11), o Inmet mantém aviso amarelo de tempestade para São José dos Campos, Taubaté, Jacareí, Aparecida, Guaratinguetá, Pindamonhangaba, Lorena, Cunha, Campos do Jordão e o Litoral Norte, com chuva de até 50 mm no dia, ventos de 40 a 60 km/h e baixo risco de queda de energia, de galhos e de alagamentos. O aviso laranja de acumulado de chuva em São Sebastião terminou às 9h. Há novos avisos amarelos de tempestade para terça (01/12) e quarta (02/12), com chance de granizo. Aparecida segue em situação de emergência, decretada em 27/11 por 180 dias, com 44 desalojados. Fora do Vale, a chuva forte atinge Juiz de Fora (MG) e o Rio Grande do Sul. A Defesa Civil orienta não atravessar ruas alagadas, ficar longe de rios, encostas, árvores e postes e se abrigar em local fechado durante raios; alertas gratuitos pelo SMS 40199 com o CEP. No ciber, nenhum ataque novo a bancos, Pix, energia ou água no Brasil. A orientação de kit de 72 horas da Defesa Civil Nacional não mudou.",
+      "motivo": "O aviso laranja do Inmet para São Sebastião terminou às 9h desta segunda (30/11) e não há aviso laranja ou vermelho no Vale do Paraíba. Para hoje vale um aviso amarelo de tempestade em todo o Vale e no Litoral Norte, e o Inmet já tem novos avisos amarelos de tempestade para terça (01/12) e quarta (02/12), com risco de granizo. O nível segue amarelo porque o solo continua encharcado e Aparecida segue em situação de emergência, com 44 desalojados. Ao meio-dia, a Defesa Civil de SP renovou o alerta de chuva persistente até terça (01/12), com destaque para o Vale do Paraíba, o Litoral Norte e a Serra da Mantiqueira, e lembrou que no solo saturado até chuva fraca pode causar deslizamento. Não há falta de água ou de energia generalizada no Vale. O Estreito de Ormuz segue fechado.",
+      "brasil": "Nesta segunda (30/11), o Inmet mantém aviso amarelo de tempestade para São José dos Campos, Taubaté, Jacareí, Aparecida, Guaratinguetá, Pindamonhangaba, Lorena, Cunha, Campos do Jordão e o Litoral Norte, com chuva de até 50 mm no dia, ventos de 40 a 60 km/h e baixo risco de queda de energia, de galhos e de alagamentos. O aviso laranja de acumulado de chuva em São Sebastião terminou às 9h. Há novos avisos amarelos de tempestade para terça (01/12) e quarta (02/12), com chance de granizo. A Defesa Civil de SP renovou ao meio-dia o alerta de chuva persistente em todo o estado até terça (01/12), a qualquer hora e inclusive de madrugada, com acumulados maiores no Vale do Paraíba, no Litoral Norte e na Serra da Mantiqueira, e mantém o Gabinete do El Niño ativado de forma remota desde domingo (29/11). Aparecida segue em situação de emergência, decretada em 27/11 por 180 dias, com 44 desalojados. Fora do Vale, a chuva forte atinge Juiz de Fora (MG) e o Rio Grande do Sul. A Defesa Civil orienta não atravessar ruas alagadas, ficar longe de rios, encostas, árvores e postes e se abrigar em local fechado durante raios; alertas gratuitos pelo SMS 40199 com o CEP. No ciber, nenhum ataque novo a bancos, Pix, energia ou água no Brasil; fora daqui, Gana limitou saques em bancos e carteiras de celular depois de ataques ao sistema financeiro. A orientação de kit de 72 horas da Defesa Civil Nacional não mudou.",
       "guerra": "alta",
       "ciber": "alta"
     }
@@ -2299,17 +2299,24 @@
     "inicio": "2026-11-29",
     "fim_previsto": "2026-12-05",
     "sobre_vale": true,
-    "resumo": "É a faixa de nuvens carregadas que fica parada por vários dias sobre o Sudeste e o Centro-Oeste e traz chuva quase sem parar. A Climatempo prevê o primeiro episódio de ZCAS do período chuvoso entre 29/11 e 05/12, com o eixo da chuva mais forte entre Mato Grosso do Sul, o interior de São Paulo, o Sul de Minas e o Rio de Janeiro (MetSul, 30/11). Inmet e CPTEC ainda não declararam o episódio; por enquanto o Inmet emite avisos de tempestade dia a dia. Sob El Niño a ZCAS tende a ser menos frequente e a ficar mais perto do litoral, mas a MetSul ressalta que isso não impede vários dias seguidos de chuva no Sudeste.",
+    "resumo": "É a faixa de nuvens carregadas que fica parada por vários dias sobre o Sudeste e o Centro-Oeste e traz chuva quase sem parar. A Climatempo prevê o primeiro episódio de ZCAS do período chuvoso entre 29/11 e 05/12, com o eixo da chuva mais forte entre Mato Grosso do Sul, o interior de São Paulo, o Sul de Minas e o Rio de Janeiro (MetSul, 30/11). Inmet e CPTEC ainda não declararam o episódio; por enquanto o Inmet emite avisos de tempestade dia a dia, e a Defesa Civil de SP fala em um corredor de umidade vindo da Amazônia sobre o estado, com chuva persistente até 01/12 (30/11). Sob El Niño a ZCAS tende a ser menos frequente e a ficar mais perto do litoral, mas a MetSul ressalta que isso não impede vários dias seguidos de chuva no Sudeste.",
     "acumulado": "150 a 200 mm no Vale do Paraíba e no Litoral Norte entre 29/11 e 05/12; 200 a 300 mm no Sul de Minas e na Serra do RJ (Climatempo, estimativa que pode mudar).",
     "impacto": "Vários dias de chuva sobre um solo que já está encharcado no Vale do Paraíba. O risco maior é o acumulado: deslizamento em encosta, alagamento e cheia de rios e córregos, mais do que um temporal isolado. Em Aparecida, que já está em situação de emergência, a chuva extra pesa mais.",
     "eventos": [
       {
         "data": "2026-11-30",
+        "titulo": "Defesa Civil renova alerta para chuvas persistentes em todo o Estado de São Paulo até terça-feira (1º)",
+        "url": "https://www.agenciasp.sp.gov.br/defesa-civil/defesa-civil-alerta-chuvas/",
+        "fonte": "Defesa Civil do Estado de São Paulo (Agência SP)",
+        "tipo": "oficial",
+        "novo": true
+      },
+      {
+        "data": "2026-11-30",
         "titulo": "Primeira ZCAS tem data para chegar com muita chuva; como o El Niño impacta?",
         "url": "https://metsul.com/2026-11-30-zcas-el-nino-chuva/",
         "fonte": "MetSul Meteorologia",
-        "tipo": "imprensa",
-        "novo": true
+        "tipo": "imprensa"
       },
       {
         "data": "2026-11-27",
@@ -2340,8 +2347,80 @@
     "critico": "Ataque que interrompe serviço essencial (energia, água, saúde, alimento, transporte, telecomunicação ou pagamento)."
   },
   "regra_ciber": "Os ataques cibernéticos não mudam o nível do dia sozinhos. Sobem para AMARELO quando afetam energia, água, pagamento (PIX, bancos) ou abastecimento no Brasil, e para VERMELHO quando há ataque em larga escala a infraestrutura no Brasil ou serviço essencial fora do ar em SP ou no Vale do Paraíba.",
-  "ciber_resumo": "Muitos ataques nas últimas semanas: o maior roubo de cripto já registrado (Binance, atribuído pelo FBI à Coreia do Norte) e geladeiras de supermercados aquecidas à distância em pelo menos 11 países da Europa, com a 1ª onda atribuída pela França ao IRGC iraniano. Em 17/11, a Equinor, maior fornecedora de gás da Europa, informou um ciberataque em curso contra parte dos seus sistemas de TI, sem efeito na produção segundo a imprensa. No Brasil, o Porto de Santos ficou sem sistemas de TI desde 06/11, mas operou normalmente, e a Caixa Vida e Previdência (subsidiária da Caixa, não o banco) revelou o vazamento de nome e CPF de 7,6 milhões de clientes. Em 19/11, a Comissão Europeia informou um ciberataque que deixou sistemas fora do ar por quase dez dias, e o iFood confirmou uma invasão que expôs dados de clientes e entregadores; nos EUA, o FBI investiga uma suspeita de invasão na sua base nacional criminal. Nada derrubou bancos, PIX, energia ou água no Brasil. Em 23/11, o Wall Street Journal revelou que os EUA investigam o Irã por ciberataques contra até 50 navios de energia e carga perigosa.",
+  "ciber_resumo": "Muitos ataques nas últimas semanas: o maior roubo de cripto já registrado (Binance, atribuído pelo FBI à Coreia do Norte) e geladeiras de supermercados aquecidas à distância em pelo menos 11 países da Europa, com a 1ª onda atribuída pela França ao IRGC iraniano. Em 17/11, a Equinor, maior fornecedora de gás da Europa, informou um ciberataque em curso contra parte dos seus sistemas de TI, sem efeito na produção segundo a imprensa. No Brasil, o Porto de Santos ficou sem sistemas de TI desde 06/11, mas operou normalmente, e a Caixa Vida e Previdência (subsidiária da Caixa, não o banco) revelou o vazamento de nome e CPF de 7,6 milhões de clientes. Em 19/11, a Comissão Europeia informou um ciberataque que deixou sistemas fora do ar por quase dez dias, e o iFood confirmou uma invasão que expôs dados de clientes e entregadores; nos EUA, o FBI investiga uma suspeita de invasão na sua base nacional criminal. Nada derrubou bancos, PIX, energia ou água no Brasil. Em 23/11, o Wall Street Journal revelou que os EUA investigam o Irã por ciberataques contra até 50 navios de energia e carga perigosa. Em 30/11, o banco central de Gana limitou saques em bancos e carteiras de celular depois de ataques ao sistema financeiro; no Japão, a geradora JERA confirmou uma invasão sem efeito conhecido no fornecimento, e a Tchéquia tirou do ar portais do governo.",
   "ciber": [
+    {
+      "id": "gana-bancos",
+      "nome": "Ataques ao sistema financeiro de Gana",
+      "nivel": "critico",
+      "data": "2026-11-30",
+      "alvo": "Bancos e carteiras de dinheiro no celular (mobile money)",
+      "ator": "Desconhecido",
+      "atribuicao": "desconhecida",
+      "paises": [
+        "288"
+      ],
+      "resumo": "Depois de dias de pagamentos digitais fora do ar e clientes sem acesso às contas, o banco central de Gana limitou temporariamente os saques em bancos e em carteiras de celular. O banco central diz que nenhum dinheiro de cliente foi mexido e mandou os bancos ampliarem o horário e ativarem já ferramentas de bloqueio de fraude. Alguns bancos tinham dito aos clientes que era manutenção.",
+      "impacto": "Pagamento interrompido num país inteiro e limite de saque, o tipo de efeito que um ataque ao Pix teria aqui. Mostra por que vale ter algum dinheiro em espécie em casa. Nenhum caso no Brasil.",
+      "eventos": [
+        {
+          "data": "2026-11-30",
+          "titulo": "Ghana limits bank withdrawals over cyber-attack targeting financial system",
+          "url": "https://www.bbc.co.uk/news/articles/ckj05e7gzq6go",
+          "fonte": "BBC News",
+          "tipo": "imprensa",
+          "novo": true
+        }
+      ]
+    },
+    {
+      "id": "jera",
+      "nome": "Invasão na JERA, maior geradora de energia do Japão",
+      "nivel": "grave",
+      "data": "2026-11-29",
+      "alvo": "Sistemas de TI da JERA (geração de energia)",
+      "ator": "Desconhecido",
+      "atribuicao": "desconhecida",
+      "paises": [
+        "392"
+      ],
+      "resumo": "A JERA informou que um invasor acessou 428 itens dos seus sistemas, talvez com e-mails e dados de parceiros. A empresa diz que ainda não confirmou acesso a nada que afete o fornecimento de energia ou as usinas. Ninguém reivindicou.",
+      "impacto": "Sem efeito conhecido no fornecimento de energia. Soma-se a uma série de invasões no Japão em novembro. Nenhum caso no Brasil.",
+      "eventos": [
+        {
+          "data": "2026-11-30",
+          "titulo": "Japan’s JERA power company says it was hacked",
+          "url": "https://therecord.media/japan-jera-cyberattack-energy",
+          "fonte": "The Record",
+          "tipo": "imprensa",
+          "novo": true
+        }
+      ]
+    },
+    {
+      "id": "tchequia-gov",
+      "nome": "Portais do governo da Tchéquia fora do ar",
+      "nivel": "grave",
+      "data": "2026-11-28",
+      "alvo": "Portal do Cidadão, Portal da Administração Pública e app de identidade digital eDoklady",
+      "ator": "Mensagem assinada 'Gothic Panda', nome ligado a um grupo de espionagem chinês, sem atribuição oficial",
+      "atribuicao": "desconhecida",
+      "paises": [
+        "203"
+      ],
+      "resumo": "Depois de uma tentativa de ataque no sábado (28/11), a Tchéquia tirou do ar por precaução três serviços digitais do governo, incluindo a identidade no celular. Na segunda (30/11) seguiam fora do ar. A investigação inicial não achou vazamento de dados. A mesma assinatura apareceu em outros ataques a órgãos públicos na Europa.",
+      "impacto": "Serviço público digital fora do ar, sem dano a serviço essencial. Nenhum caso no Brasil.",
+      "eventos": [
+        {
+          "data": "2026-11-30",
+          "titulo": "Czechia takes government portals offline after attempted cyberattack",
+          "url": "https://therecord.media/czechia-cyberattack-europe-hackers",
+          "fonte": "The Record",
+          "tipo": "imprensa",
+          "novo": true
+        }
+      ]
+    },
     {
       "id": "geladeiras",
       "nome": "Geladeiras de supermercados e bancos de sangue na Europa (11 países)",
@@ -3056,8 +3135,7 @@
           "titulo": "EUA investigam o Irã por ciberataques contra até 50 navios (WSJ)",
           "url": "https://gcaptain.com/u-s-probes-suspected-iranian-cyberattacks-on-up-to-50-ships-wsj-reports/",
           "fonte": "gCaptain, com Reuters",
-          "tipo": "imprensa",
-          "novo": true
+          "tipo": "imprensa"
         }
       ]
     },
@@ -3080,8 +3158,7 @@
           "titulo": "ANSSI investiga ransomware que suspendeu tratamentos de câncer em Guadalupe",
           "url": "https://therecord.media/guadeloupe-ransomware-hospital-cyber",
           "fonte": "The Record",
-          "tipo": "imprensa",
-          "novo": true
+          "tipo": "imprensa"
         }
       ]
     }
