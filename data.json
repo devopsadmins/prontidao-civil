@@ -1,6 +1,6 @@
 {
   "atualizado": "2026-11-30",
-  "hora": "23:20",
+  "hora": "23:34",
   "criterios": {
     "verde": "Nada novo, ou só repercussão de orientações antigas.",
     "amarelo": "Orientação nova ou ampliada (país novo, prazo maior, lei aprovada), incidente relevante de infraestrutura, ou algo que afete abastecimento ou energia no Brasil.",
@@ -2362,8 +2362,39 @@
     "critico": "Ataque que interrompe serviço essencial (energia, água, saúde, alimento, transporte, telecomunicação ou pagamento)."
   },
   "regra_ciber": "Os ataques cibernéticos não mudam o nível do dia sozinhos. Sobem para AMARELO quando afetam energia, água, pagamento (PIX, bancos) ou abastecimento no Brasil, e para VERMELHO quando há ataque em larga escala a infraestrutura no Brasil ou serviço essencial fora do ar em SP ou no Vale do Paraíba.",
-  "ciber_resumo": "Muitos ataques nas últimas semanas: o maior roubo de cripto já registrado (Binance, atribuído pelo FBI à Coreia do Norte) e geladeiras de supermercados aquecidas à distância em pelo menos 11 países da Europa, com a 1ª onda atribuída pela França ao IRGC iraniano. Em 17/11, a Equinor, maior fornecedora de gás da Europa, informou um ciberataque em curso contra parte dos seus sistemas de TI, sem efeito na produção segundo a imprensa. No Brasil, o Porto de Santos ficou sem sistemas de TI desde 06/11, mas operou normalmente, e a Caixa Vida e Previdência (subsidiária da Caixa, não o banco) revelou o vazamento de nome e CPF de 7,6 milhões de clientes. Em 19/11, a Comissão Europeia informou um ciberataque que deixou sistemas fora do ar por quase dez dias, e o iFood confirmou uma invasão que expôs dados de clientes e entregadores; nos EUA, o FBI investiga uma suspeita de invasão na sua base nacional criminal. Nada derrubou bancos, PIX, energia ou água no Brasil. Em 23/11, o Wall Street Journal revelou que os EUA investigam o Irã por ciberataques contra até 50 navios de energia e carga perigosa. Em 30/11, o banco central de Gana limitou saques em bancos e carteiras de celular depois de ataques ao sistema financeiro; no Japão, a geradora JERA confirmou uma invasão sem efeito conhecido no fornecimento, e a Tchéquia tirou do ar portais do governo.",
+  "ciber_resumo": "Muitos ataques nas últimas semanas: o maior roubo de cripto já registrado (Binance, atribuído pelo FBI à Coreia do Norte) e geladeiras de supermercados aquecidas à distância em pelo menos 11 países da Europa, com a 1ª onda atribuída pela França ao IRGC iraniano. Em 17/11, a Equinor, maior fornecedora de gás da Europa, informou um ciberataque em curso contra parte dos seus sistemas de TI, sem efeito na produção segundo a imprensa. No Brasil, o Porto de Santos ficou sem sistemas de TI desde 06/11, mas operou normalmente, e a Caixa Vida e Previdência (subsidiária da Caixa, não o banco) revelou o vazamento de nome e CPF de 7,6 milhões de clientes. Em 19/11, a Comissão Europeia informou um ciberataque que deixou sistemas fora do ar por quase dez dias, e o iFood confirmou uma invasão que expôs dados de clientes e entregadores; nos EUA, o FBI investiga uma suspeita de invasão na sua base nacional criminal. Nada derrubou bancos, PIX, energia ou água no Brasil. Em 23/11, o Wall Street Journal revelou que os EUA investigam o Irã por ciberataques contra até 50 navios de energia e carga perigosa. Em 30/11, o banco central de Gana limitou saques em bancos e carteiras de celular depois de ataques ao sistema financeiro; no Japão, a geradora JERA confirmou uma invasão sem efeito conhecido no fornecimento, e a Tchéquia tirou do ar portais do governo. À noite, o governo do Canadá disse que detectou invasão nas suas redes, aparentemente feita com ferramentas de inteligência artificial, e que pode tirar alguns serviços online do ar por precaução.",
   "ciber": [
+    {
+      "id": "canada-gov",
+      "nome": "Redes do governo do Canadá",
+      "nivel": "monitorar",
+      "data": "2026-11-30",
+      "alvo": "Redes e serviços online do governo federal",
+      "ator": "Desconhecido",
+      "atribuicao": "desconhecida",
+      "paises": [
+        "124"
+      ],
+      "resumo": "Em 30/11, o governo do Canadá informou que detectou, ao longo das últimas semanas, atividade não autorizada nas suas redes, que parece vir de atacantes usando ferramentas de inteligência artificial. O governo ainda investiga, não diz quem atacou nem quais órgãos foram atingidos, e não informou roubo de dados.",
+      "impacto": "Algumas páginas e serviços públicos podem sair do ar por algum tempo, por precaução, enquanto as correções de segurança são instaladas. Nenhum serviço essencial afetado até agora. Nenhum efeito no Brasil.",
+      "eventos": [
+        {
+          "data": "2026-11-30",
+          "titulo": "Nota do Escritório do Diretor de Informação do Governo do Canadá sobre atividade de ameaça cibernética",
+          "url": "https://www.canada.ca/en/treasury-board-secretariat/news/2026/11/statement-from-the-office-of-the-chief-information-officer-of-the-government-of-canada-on-cyber-threat-activity.html",
+          "fonte": "Governo do Canadá (Secretaria do Conselho do Tesouro)",
+          "tipo": "oficial",
+          "novo": true
+        },
+        {
+          "data": "2026-11-30",
+          "titulo": "Canada detects a suspected AI-assisted cyberattack and warns some services may be taken offline",
+          "url": "https://wtop.com/world/2026/11/canada-detects-a-suspected-ai-assisted-cyberattack-on-its-networks-and-warns-some-online-services-may-be-taken-offline",
+          "fonte": "AP, via WTOP",
+          "tipo": "imprensa"
+        }
+      ]
+    },
     {
       "id": "gana-bancos",
       "nome": "Ataques ao sistema financeiro de Gana",
