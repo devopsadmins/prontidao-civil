@@ -10,7 +10,7 @@ rm -rf dist && mkdir -p dist/geo
   printf '<!doctype html>\n<html lang="pt-BR">\n<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">\n'
   printf '<style>html{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}img{max-width:100%%}</style>\n'
   cat index.html
-  printf '\n</html>\n'
+  printf '\n</body>\n</html>\n'  # </body> explícito: a Cloudflare insere o Web Analytics antes dele
 } > dist/index.html
 cp data.json dist/
 cp geo/countries-110m.json geo/brasil-uf.json dist/geo/
