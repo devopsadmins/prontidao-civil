@@ -126,13 +126,44 @@ section, #placard { scroll-margin-top: 64px; }
 .ponte .ponte-cta { margin-left: auto; flex: none; font-weight: 800; font-size: 14px; color: #1a0e05; background: #ff8a3d; border-radius: 10px; padding: 8px 12px; white-space: nowrap; }
 @media (max-width: 520px) { .ponte { flex-wrap: wrap; } .ponte .ponte-cta { margin-left: 0; width: 100%; text-align: center; } }
 .nav { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 30; background: color-mix(in srgb, var(--paper) 94%, transparent); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); border-bottom: 1px solid var(--line); margin-inline: calc(-1 * max(16px, env(safe-area-inset-left, 0px))); padding-inline: max(16px, env(safe-area-inset-left, 0px)); }
-.nav ul { list-style: none; margin: 0; padding: 0; display: flex; gap: 2px; overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
-.nav ul::-webkit-scrollbar { display: none; }
-.nav a { display: block; padding: 12px 10px 10px; font-family: var(--font-mono); font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); text-decoration: none; white-space: nowrap; border-bottom: 2px solid transparent; }
+.nav-bar { display: flex; align-items: stretch; gap: 4px; min-height: 44px; }
+.nav ul { list-style: none; margin: 0; padding: 0; }
+.nav-prim { display: flex; gap: 2px; flex: 1; min-width: 0; }
+.nav a { color: var(--muted); text-decoration: none; }
+.nav-prim a, .nav-atual { display: flex; align-items: center; height: 100%; padding: 12px 10px 10px; font-family: var(--font-mono); font-size: 12px; letter-spacing: .06em; text-transform: uppercase; white-space: nowrap; border-bottom: 2px solid transparent; box-sizing: border-box; }
 .nav a:hover { color: var(--ink); }
-.nav a[aria-current="true"] { color: var(--ink); border-bottom-color: var(--accent); }
-.nav a:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
-.nav .dot { display: inline-block; width: 7px; height: 7px; margin-right: 6px; background: var(--c, var(--land)); vertical-align: 1px; }
+.nav-prim a[aria-current="true"] { color: var(--ink); border-bottom-color: var(--accent); }
+.nav a:focus-visible, .nav-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+.nav .dot { display: inline-block; flex: none; width: 7px; height: 7px; margin-right: 6px; background: var(--c, var(--land)); }
+.nav-atual { display: none; color: var(--ink) !important; border-bottom-color: var(--accent); flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+.nav-btn { all: unset; box-sizing: border-box; cursor: pointer; display: inline-flex; align-items: center; gap: 8px; padding: 0 12px; min-height: 44px; font-family: var(--font-mono); font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: var(--ink); border-left: 1px solid var(--line); }
+.nav-btn:hover { color: var(--accent); }
+.nav-btn svg { fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; }
+.nav-btn .i-fecha, .nav-btn[aria-expanded="true"] .i-abre { display: none; }
+.nav-btn[aria-expanded="true"] .i-fecha { display: inline; }
+.nav-btn[aria-expanded="true"] { background: var(--ink); color: var(--paper); }
+.nav-casa { display: inline-flex; align-items: center; padding: 0 12px; margin-block: 7px; font-weight: 700; font-size: 13px; white-space: nowrap; color: #1a0e05 !important; background: #ff8a3d; border-radius: 8px; }
+.nav-casa:hover { background: #ffa364; }
+.nav-painel { position: absolute; right: max(16px, env(safe-area-inset-right, 0px)); top: 100%; width: min(900px, calc(100vw - 32px)); display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px 24px; padding: 20px 22px 22px; background: var(--panel); border: 1px solid var(--line); box-shadow: 0 18px 40px rgba(0,0,0,.28); }
+.nav-painel[hidden] { display: none; }
+.nav-grupo { display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+.nav-grupo ul { display: flex; flex-direction: column; }
+.nav-grupo a { display: flex; align-items: center; gap: 2px; min-height: 40px; padding: 6px 0; font-size: 15px; color: var(--ink); border-bottom: 1px solid var(--line); }
+.nav-grupo li:last-child a { border-bottom: 0; }
+.nav-grupo a:hover { color: var(--accent); }
+.nav-grupo a[aria-current="true"] { color: var(--accent); font-weight: 700; box-shadow: inset 3px 0 0 var(--accent); padding-left: 10px; }
+.nav-cont { margin-left: 8px; font-family: var(--font-mono); font-size: 11px; padding: 1px 6px; background: var(--c, var(--land)); color: var(--on-c, var(--ink)); }
+.nav-cont:empty { display: none; }
+@media (max-width: 1100px) { .nav-prim a { padding-inline: 8px; } }
+@media (max-width: 900px) {
+  .nav-prim, .nav-casa { display: none; }
+  .nav-atual { display: flex; }
+  .nav-btn { padding: 0 14px; }
+  .nav-painel { position: fixed; left: 0; right: 0; top: var(--nav-fundo, 45px); width: auto; max-height: calc(100dvh - var(--nav-fundo, 45px)); overflow-y: auto; overscroll-behavior: contain; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px 20px; padding: 18px max(16px, env(safe-area-inset-left, 0px)) calc(28px + env(safe-area-inset-bottom, 0px)); border-inline: 0; box-shadow: 0 24px 48px rgba(0,0,0,.45); }
+  .nav-grupo a { min-height: 46px; font-size: 16px; }
+  html.menu-aberto { overflow: hidden; }
+}
+@media (max-width: 560px) { .nav-painel { grid-template-columns: minmax(0, 1fr); } }
 .go-uf { all: unset; box-sizing: border-box; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 12px 14px; background: var(--ink); color: var(--paper); font-weight: 600; font-size: 14px; }
 .go-uf:hover { background: var(--accent); }
 .go-uf:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
@@ -219,6 +250,25 @@ section, #placard { scroll-margin-top: 64px; }
 .clima-line a { color: var(--muted); font-size: 14px; }
 .ciber-line strong { color: var(--k-grave); }
 .ciber-line a { color: var(--muted); font-size: 14px; }
+.ind-line strong { color: var(--ink); }
+.ind-line a { color: var(--muted); font-size: 14px; }
+.ind-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+@media (max-width: 960px) { .ind-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 600px) { .ind-grid { grid-template-columns: minmax(0, 1fr); } }
+.ind { background: var(--panel); border: 1px solid var(--line); border-top: 5px solid var(--c, var(--land)); padding: 14px 16px 16px; display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+.ind.verde { --c: var(--verde); } .ind.amarelo { --c: var(--amarelo); } .ind.vermelho { --c: var(--vermelho); }
+.ind .row { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.ind .nm { font-family: var(--font-display); font-stretch: 80%; font-weight: 700; font-size: 19px; }
+.ind .pg { margin: -4px 0 0; font-size: 13px; color: var(--muted); }
+.ind .val { margin: 0; font-family: var(--font-mono); font-size: 13px; line-height: 1.45; color: var(--ink); padding: 8px 10px; background: var(--sea); }
+.ind .rs { margin: 0; font-size: 14px; line-height: 1.5; }
+.ind .casa { margin: 0; font-size: 13.5px; padding-top: 8px; border-top: 1px dashed var(--line); }
+.ind .fts { display: flex; flex-wrap: wrap; gap: 4px 12px; margin-top: auto; font-size: 12.5px; }
+.ind .fts a { color: var(--accent); }
+.ind .fts .d { font-family: var(--font-mono); color: var(--muted); }
+.ind-regua { margin-top: 16px; }
+.ind-regua summary { cursor: pointer; font-family: var(--font-mono); font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); padding: 8px 0; }
+.ind-regua summary:hover { color: var(--ink); }
 .ciber-meta { display: flex; flex-wrap: wrap; gap: 4px 12px; font-size: 13px; color: var(--muted); }
 .layers { display: inline-flex; border: 1px solid var(--ink); }
 .layers button { font: inherit; font-size: 13px; padding: 8px 12px; border: 0; background: var(--panel); color: var(--ink); cursor: pointer; }
@@ -340,7 +390,6 @@ footer { padding-block: 28px 48px; border-top: 1px solid var(--line); color: var
   .placard { grid-template-columns: minmax(0, 1fr); }
   .top { padding-block: 12px; }
   #uf-legend, #legend { position: static; background: none; padding: 8px 10px; }
-  .nav a { padding: 11px 9px 9px; font-size: 11.5px; }
   .mapbox { grid-template-columns: minmax(0, 1fr); }
   .detail { border-left: 0; border-top: 1px solid var(--line); max-height: none; }
   .detail.sheet { position: fixed; left: 0; right: 0; bottom: 0; max-height: 52vh; z-index: 40; background: var(--panel); border-top: 1px solid var(--line); box-shadow: 0 -14px 40px rgba(0,0,0,.4); padding-bottom: calc(24px + env(safe-area-inset-bottom, 0px)); animation: sheet .32s ease-out; }
@@ -364,21 +413,60 @@ footer { padding-block: 28px 48px; border-top: 1px solid var(--line); color: var
     <p class="ios-hint" id="ios-hint" hidden>Para instalar no iPhone: toque em Compartilhar e depois em “Adicionar à Tela de Início”.</p>
   </header>
   <nav class="nav" aria-label="Seções">
-    <ul id="nav">
-      <li><a href="#placard"><span class="dot" id="nav-dot"></span>Hoje</a></li>
-      <li><a href="#mapa">Mapa</a></li>
-      <li><a href="#locais">Locais</a></li>
-      <li><a href="#guerra">Guerra</a></li>
-      <li><a href="#ciber">Ciber</a></li>
-      <li><a href="#boatos">Boatos</a></li>
-      <li><a href="#clima">Clima</a></li>
-      <li><a href="#brasil" data-br>Brasil</a></li>
-      <li><a href="#graficos">Números</a></li>
-      <li><a href="#calmo">Sem novidade</a></li>
-      <li><a href="#metodo">Método</a></li>
-      <li><a href="#fontes">Fontes</a></li>
-      <li><a href="https://reservas.coderstudio.club/" target="_blank" rel="noopener">Minha casa ↗</a></li>
-    </ul>
+    <div class="nav-bar">
+      <a class="nav-atual" id="nav-atual" href="#placard" aria-label="Seção atual"><span class="dot dot-hoje"></span><span id="nav-atual-t">Hoje</span></a>
+      <ul class="nav-prim" id="nav">
+        <li><a href="#placard"><span class="dot dot-hoje"></span>Hoje</a></li>
+        <li><a href="#indicadores">Indicadores</a></li>
+        <li><a href="#mapa">Mapa</a></li>
+        <li><a href="#guerra">Guerra</a></li>
+        <li><a href="#ciber">Ciber</a></li>
+        <li><a href="#clima">Clima</a></li>
+        <li><a href="#boatos">Boatos</a></li>
+      </ul>
+      <button class="nav-btn" id="nav-btn" type="button" aria-expanded="false" aria-controls="nav-painel">
+        <span class="nav-btn-t">Menu</span>
+        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path class="i-abre" d="M4 7h16M4 12h16M4 17h16"/><path class="i-fecha" d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+      <a class="nav-casa" href="https://reservas.coderstudio.club/" target="_blank" rel="noopener">Minha casa ↗</a>
+    </div>
+    <div class="nav-painel" id="nav-painel" hidden>
+      <div class="nav-grupo">
+        <span class="eyebrow">Agora</span>
+        <ul>
+          <li><a href="#placard" data-curto="Hoje"><span class="dot dot-hoje"></span>Nível do dia</a></li>
+          <li><a href="#indicadores" data-curto="Indicadores">Indicadores<span class="nav-cont" id="nav-ind"></span></a></li>
+          <li><a href="#mapa" data-curto="Mapa">Mapa do mundo</a></li>
+          <li><a href="#brasil" data-br data-curto="Brasil">Brasil por estado</a></li>
+          <li><a href="#locais" data-curto="Locais">Locais acompanhados</a></li>
+        </ul>
+      </div>
+      <div class="nav-grupo">
+        <span class="eyebrow">Riscos</span>
+        <ul>
+          <li><a href="#guerra" data-curto="Guerra">Pressão de guerra</a></li>
+          <li><a href="#ciber" data-curto="Ciber">Ataques cibernéticos</a></li>
+          <li><a href="#clima" data-curto="Clima">Clima: El Niño e ZCAS</a></li>
+          <li><a href="#boatos" data-curto="Boatos">Boatos desmentidos</a></li>
+        </ul>
+      </div>
+      <div class="nav-grupo">
+        <span class="eyebrow">Dados e método</span>
+        <ul>
+          <li><a href="#graficos" data-curto="Números">Números</a></li>
+          <li><a href="#calmo" data-curto="Sem novidade">Verificado, sem novidade</a></li>
+          <li><a href="#metodo" data-curto="Método">Como o nível é decidido</a></li>
+          <li><a href="#fontes" data-curto="Fontes">Todas as fontes</a></li>
+        </ul>
+      </div>
+      <div class="nav-grupo">
+        <span class="eyebrow">Para a sua casa</span>
+        <ul>
+          <li><a href="https://reservas.coderstudio.club/" target="_blank" rel="noopener">Reserva da Casa ↗</a></li>
+          <li><a href="https://boatos.coderstudio.club/" target="_blank" rel="noopener">Monitor de Boatos ↗</a></li>
+        </ul>
+      </div>
+    </div>
   </nav>
 
   <div class="placard" id="placard">
@@ -401,6 +489,7 @@ footer { padding-block: 28px 48px; border-top: 1px solid var(--line); color: var
       <div class="war-line"><span class="eyebrow">Pressão de guerra no mundo</span><strong id="war-word">—</strong><span id="war-sub">—</span></div>
       <div class="war-line clima-line" id="clima-line" hidden><span class="eyebrow">Clima</span><strong id="clima-word">—</strong><a href="#clima" id="clima-sub">—</a></div>
       <div class="war-line ciber-line" id="ciber-line" hidden><span class="eyebrow">Ataques cibernéticos</span><strong id="ciber-word">—</strong><a href="#ciber" id="ciber-sub">—</a></div>
+      <div class="war-line ind-line" id="ind-line" hidden><span class="eyebrow">Indicadores</span><strong id="ind-word">—</strong><a href="#indicadores" id="ind-sub">—</a></div>
       <div class="tallies" id="tallies"></div>
      </div>
     </div>
@@ -411,6 +500,19 @@ footer { padding-block: 28px 48px; border-top: 1px solid var(--line); color: var
     <div class="inmet-filtro"><label for="inmet-local">Ver avisos de</label><select id="inmet-local"><option value="vale">Vale do Paraíba (principal)</option></select></div>
     <div class="inmet-lista" id="inmet-lista" aria-live="polite"></div>
     <p class="inmet-nota">Direto do <a href="https://avisos.inmet.gov.br" target="_blank" rel="noopener">Inmet</a>, atualizado a cada 5 minutos. Os avisos não mudam o nível do dia sozinhos: ele olha o Vale do Paraíba e é revisto duas vezes por dia com os critérios do método.</p>
+  </section>
+
+  <section id="indicadores" aria-labelledby="h-ind" hidden>
+    <div class="sec-head">
+      <h2 id="h-ind">Indicadores</h2>
+      <p>Seis números de fonte aberta que mostram se algo já mexe na rotina do Vale do Paraíba. Cada um tem cor própria e não muda o nível do dia sozinho.</p>
+    </div>
+    <div class="ind-grid" id="ind-grid"></div>
+    <details class="ind-regua">
+      <summary>Como cada indicador ganha cor</summary>
+      <div class="method" id="crit-i" style="margin-top:12px"></div>
+      <p class="rule" id="ind-rule">—</p>
+    </details>
   </section>
 
   <a class="ponte" href="https://reservas.coderstudio.club/" target="_blank" rel="noopener">
@@ -687,6 +789,37 @@ footer { padding-block: 28px 48px; border-top: 1px solid var(--line); color: var
     }
     const sf = el("span"); sf.append(el("b", null, String(nf)), " fontes citadas"); tal.append(sf);
 
+    // Indicadores: seis números com cor própria; a placa resume quantos saíram do verde.
+    const inds = data.indicadores || [];
+    if (inds.length) {
+      const fora = inds.filter(i => i.nivel !== "verde").sort((a, b) => RANK[b.nivel] - RANK[a.nivel]);
+      const pior = fora.length ? fora[0].nivel : "verde";
+      document.getElementById("ind-line").hidden = false;
+      document.getElementById("ind-word").textContent = fora.length ? `${fora.length} de ${inds.length} fora do verde` : `${inds.length} no verde`;
+      document.getElementById("ind-sub").textContent = fora.length ? fora.map(i => i.nome + " (" + NOME[i.nivel].toLowerCase() + ")").join(" · ") : "ver os números";
+      const cont = document.getElementById("nav-ind");
+      if (fora.length) { cont.textContent = String(fora.length); cont.style.setProperty("--c", lvlVar(pior)); cont.style.setProperty("--on-c", pior === "amarelo" ? "var(--on-amarelo)" : "var(--on-sinal)"); cont.title = fora.length + " fora do verde"; }
+      const grid = document.getElementById("ind-grid");
+      inds.forEach(i => {
+        const c = el("article", "ind " + i.nivel);
+        const r = el("div", "row"); r.append(el("span", "nm", i.nome), pill(i.nivel));
+        c.append(r);
+        if (i.pergunta) c.append(el("p", "pg", i.pergunta));
+        c.append(el("p", "val", i.valor), el("p", "rs", i.resumo));
+        if (i.casa) { const k = el("p", "casa"); k.append(el("strong", null, "Na casa: "), i.casa); c.append(k); }
+        const f = el("div", "fts");
+        (i.eventos || []).forEach(e => { const a = el("a", null, e.fonte + " ↗"); a.href = e.url; a.target = "_blank"; a.rel = "noopener"; a.title = e.titulo; f.append(a); });
+        f.append(el("span", "d", "atualizado " + fmt(i.atualizado)));
+        c.append(f); grid.append(c);
+      });
+      const critI = document.getElementById("crit-i");
+      Object.entries(data.criterios_indicadores || {}).forEach(([k, v]) => {
+        const c = el("div", "crit " + k); c.append(pill(k), el("p", null, v)); critI.append(c);
+      });
+      document.getElementById("ind-rule").textContent = data.regra_indicadores || "";
+      document.getElementById("indicadores").hidden = false;
+    }
+
     // App instalável: registra o service worker e oferece o botão quando o navegador permitir.
     if ("serviceWorker" in navigator && location.protocol === "https:") navigator.serviceWorker.register("sw.js").catch(() => {});
     document.documentElement.classList.remove("carregando");
@@ -701,25 +834,44 @@ footer { padding-block: 28px 48px; border-top: 1px solid var(--line); color: var
     const marcaRede = () => { offl.hidden = navigator.onLine; };
     window.addEventListener("online", marcaRede); window.addEventListener("offline", marcaRede); marcaRede();
 
-    // Menu ancorado: destaca a seção visível e mantém o link ativo à vista no celular.
-    document.getElementById("nav-dot").style.setProperty("--c", lvlVar(today.nivel));
-    const navLinks = [...document.querySelectorAll('#nav a[href^="#"]')];
-    const alvos = navLinks.map(a => document.querySelector(a.getAttribute("href"))).filter(Boolean);
+    // Menu: links principais no desktop, painel agrupado (Mais no desktop, Menu no celular) e a seção atual sempre marcada.
+    document.querySelectorAll(".nav .dot-hoje").forEach(d => d.style.setProperty("--c", lvlVar(today.nivel)));
+    const navEl = document.querySelector(".nav"), navBtn = document.getElementById("nav-btn"), navPainel = document.getElementById("nav-painel");
+    const navAtualT = document.getElementById("nav-atual-t"), navAtual = document.getElementById("nav-atual");
+    const navLinks = [...document.querySelectorAll('.nav a[href^="#"]')];
+    const painelLinks = [...navPainel.querySelectorAll('a[href^="#"]')];
+    const alvos = [...new Set(painelLinks.map(a => a.getAttribute("href")))].map(h => document.querySelector(h)).filter(Boolean);
+    const navCel = window.matchMedia("(max-width: 900px)");
+    const rotuloBtn = () => { navBtn.querySelector(".nav-btn-t").textContent = navCel.matches ? (navBtn.getAttribute("aria-expanded") === "true" ? "Fechar" : "Menu") : "Mais"; };
+    function abrirMenu() {
+      document.documentElement.style.setProperty("--nav-fundo", Math.round(navEl.getBoundingClientRect().bottom) + "px");
+      navPainel.hidden = false; navBtn.setAttribute("aria-expanded", "true"); rotuloBtn();
+      if (navCel.matches) document.documentElement.classList.add("menu-aberto");
+      (navPainel.querySelector('a[aria-current="true"]') || navPainel.querySelector("a")).focus({ preventScroll: true });
+    }
+    function fecharMenu(devolverFoco) {
+      if (navPainel.hidden) return;
+      navPainel.hidden = true; navBtn.setAttribute("aria-expanded", "false"); rotuloBtn();
+      document.documentElement.classList.remove("menu-aberto");
+      if (devolverFoco) navBtn.focus();
+    }
+    navBtn.addEventListener("click", () => navPainel.hidden ? abrirMenu() : fecharMenu(false));
+    navPainel.addEventListener("click", ev => { if (ev.target.closest("a")) fecharMenu(false); });
+    navAtual.addEventListener("click", ev => { if (navCel.matches) { ev.preventDefault(); abrirMenu(); } });
+    document.addEventListener("keydown", ev => { if (ev.key === "Escape" && !navPainel.hidden) fecharMenu(true); });
+    document.addEventListener("click", ev => { if (!navPainel.hidden && !navEl.contains(ev.target)) fecharMenu(false); });
+    navCel.addEventListener("change", () => { fecharMenu(false); rotuloBtn(); });
+    rotuloBtn();
     function ativo() {
-      const y = 80;
+      const y = navEl.getBoundingClientRect().bottom + 24;
       let atual = alvos[0];
       let melhor = -Infinity;
       alvos.forEach(t => { const top = t.getBoundingClientRect().top; if (!t.closest("[hidden]") && top <= y && top > melhor) { melhor = top; atual = t; } });
       if (window.innerHeight + scrollY >= document.documentElement.scrollHeight - 4) atual = alvos[alvos.length - 1];
       const alvo = atual.id === "mapa" && modoBr ? "#brasil" : "#" + atual.id;
-      navLinks.forEach(a => {
-        const on = a.getAttribute("href") === alvo;
-        if (on && a.getAttribute("aria-current") !== "true") {
-          const ul = a.closest("ul");
-          ul.scrollTo({ left: a.offsetLeft - ul.clientWidth / 2 + a.clientWidth / 2, behavior: reduce ? "auto" : "smooth" });
-        }
-        a.setAttribute("aria-current", String(on));
-      });
+      navLinks.forEach(a => a.setAttribute("aria-current", String(a !== navAtual && a.getAttribute("href") === alvo)));
+      const pl = painelLinks.find(a => a.getAttribute("href") === alvo);
+      if (pl) { navAtualT.textContent = pl.dataset.curto || pl.textContent; navAtual.setAttribute("href", alvo); }
     }
     window.addEventListener("scroll", ativo, { passive: true });
     ativo();
@@ -1217,9 +1369,9 @@ footer { padding-block: 28px 48px; border-top: 1px solid var(--line); color: var
       document.getElementById("mapa").scrollIntoView({ block: "start" });
       entrarBrasil(); ativo();
     }
-    document.querySelector("#nav a[data-br]").addEventListener("click", irBrasil);
+    document.querySelectorAll(".nav a[data-br]").forEach(a => a.addEventListener("click", irBrasil));
     document.getElementById("open-br").addEventListener("click", irBrasil);
-    if (!temBrasil()) { document.getElementById("open-br").hidden = true; document.querySelector("#nav a[data-br]").parentNode.hidden = true; }
+    if (!temBrasil()) { document.getElementById("open-br").hidden = true; document.querySelectorAll(".nav a[data-br]").forEach(a => { a.parentNode.hidden = true; }); }
     if (location.hash === "#brasil" || location.hash === "#h-uf") setTimeout(irBrasil, 300);
     window.addEventListener("hashchange", () => { if (location.hash === "#brasil") irBrasil(); });
 

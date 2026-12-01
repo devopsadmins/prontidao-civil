@@ -3251,5 +3251,141 @@
         }
       ]
     }
+  ],
+  "criterios_indicadores": {
+    "verde": "O número está dentro do normal e não há aviso oficial novo para o Vale do Paraíba ou para São Paulo.",
+    "amarelo": "O número saiu do normal ou há aviso oficial de atenção: dengue com transmissão sustentada numa cidade do Vale, alerta moderado do Cemaden, reservatórios abaixo de 35%, tempestade solar forte (Kp 7), reajuste forte ou greve convocada no combustível, Pix ou bancos fora do ar por horas.",
+    "vermelho": "Há efeito direto na rotina: epidemia declarada no Vale, alerta alto do Cemaden, falta de combustível nos postos, reservatórios abaixo de 20% ou racionamento, tempestade solar severa (Kp 8 ou mais), Pix fora do ar por mais de um dia ou limite de saque."
+  },
+  "regra_indicadores": "Os indicadores não mudam o nível do dia sozinhos, como o El Niño e a ZCAS. Cada um tem cor própria pela régua acima, medida com número de fonte aberta quando ela existe (InfoDengue, Cemaden, ONS e NOAA) e com notícia confirmada quando não existe. Indicador em vermelho com efeito no Vale do Paraíba entra no motivo do dia. O boletim falado só cita o indicador que saiu do verde.",
+  "indicadores": [
+    {
+      "id": "saude",
+      "nome": "Saúde e epidemias",
+      "pergunta": "Dengue, chikungunya e surtos no Vale e no mundo",
+      "nivel": "verde",
+      "valor": "Dengue em nível 1 de 4 em 8 das 9 cidades acompanhadas; Caraguatatuba em nível 2 (clima favorável ao mosquito).",
+      "resumo": "Sem epidemia no Vale do Paraíba nem no Litoral Norte. O calor e a chuva do El Niño favorecem o mosquito, e os casos costumam subir a partir de dezembro. Fora do Brasil, a imprensa registra casos humanos isolados de gripe aviária nos Estados Unidos, sem transmissão entre pessoas.",
+      "casa": "Repelente, soro de reidratação oral e um olhar semanal em pratos de vaso e calhas.",
+      "atualizado": "2026-12-01",
+      "eventos": [
+        {
+          "data": "2026-12-01",
+          "titulo": "InfoDengue: nível de alerta por município (semana epidemiológica 46)",
+          "url": "https://info.dengue.mat.br/",
+          "fonte": "InfoDengue (Fiocruz e FGV)",
+          "tipo": "oficial"
+        }
+      ]
+    },
+    {
+      "id": "combustivel",
+      "nome": "Combustível e abastecimento",
+      "pergunta": "Diesel, gasolina, greves e a Via Dutra",
+      "nivel": "verde",
+      "valor": "Sem falta nos postos nem greve convocada. Com o Estreito de Ormuz fechado, o preço segue pressionado.",
+      "resumo": "Os combustíveis seguem mais caros e pressionam a inflação, mas não há notícia de falta nos postos do Vale nem de greve de caminhoneiros ou petroleiros marcada. A Via Dutra funciona normalmente.",
+      "casa": "Manter o tanque acima da metade enquanto Ormuz estiver fechado.",
+      "atualizado": "2026-12-01",
+      "eventos": [
+        {
+          "data": "2026-12-01",
+          "titulo": "Preços e defesa da concorrência (levantamento semanal de preços)",
+          "url": "https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia",
+          "fonte": "ANP",
+          "tipo": "oficial"
+        }
+      ]
+    },
+    {
+      "id": "deslizamento",
+      "nome": "Deslizamento e cheia",
+      "pergunta": "Alertas do Cemaden e o rio Paraíba do Sul",
+      "nivel": "amarelo",
+      "valor": "1 alerta do Cemaden no Vale e Litoral Norte: risco moderado de deslizamento em Caraguatatuba desde 30/11.",
+      "resumo": "Com o solo encharcado, o Cemaden mantém alerta moderado de movimento de massa em Caraguatatuba. No Vale não há alerta de cheia do rio Paraíba do Sul; a cheia que aparece no noticiário é no trecho fluminense, em Itaocara e São Fidélis.",
+      "casa": "Quem mora em encosta ou beira de córrego: mochila pronta e o alerta por SMS ativo (CEP para 40199).",
+      "atualizado": "2026-12-01",
+      "eventos": [
+        {
+          "data": "2026-12-01",
+          "titulo": "Painel de alertas de risco geo-hidrológico em vigor",
+          "url": "https://painelalertas.cemaden.gov.br/",
+          "fonte": "Cemaden",
+          "tipo": "oficial"
+        }
+      ]
+    },
+    {
+      "id": "energia",
+      "nome": "Energia",
+      "pergunta": "Reservatórios, bandeira tarifária e apagões",
+      "nivel": "verde",
+      "valor": "Reservatórios do Sudeste e Centro-Oeste em 57,2% (29/11), subindo 1,8 ponto em 7 dias. Bandeira verde em dezembro.",
+      "resumo": "As hidrelétricas do Sudeste estão enchendo com a chuva e não há risco de racionamento. A bandeira tarifária de dezembro é verde, sem cobrança extra na conta de luz.",
+      "casa": "Lanterna e carregador portátil carregados para queda de luz por temporal.",
+      "atualizado": "2026-12-01",
+      "eventos": [
+        {
+          "data": "2026-12-01",
+          "titulo": "Energia armazenada nos reservatórios por subsistema",
+          "url": "https://www.ons.org.br/paginas/energia-agora/reservatorios",
+          "fonte": "ONS",
+          "tipo": "oficial"
+        },
+        {
+          "data": "2026-12-01",
+          "titulo": "Bandeiras tarifárias",
+          "url": "https://www.gov.br/aneel/pt-br/assuntos/tarifas/bandeiras-tarifarias",
+          "fonte": "Aneel",
+          "tipo": "oficial"
+        }
+      ]
+    },
+    {
+      "id": "espaco_nuclear",
+      "nome": "Clima espacial e nuclear",
+      "pergunta": "Tempestade solar e usinas em zona de guerra",
+      "nivel": "verde",
+      "valor": "Índice Kp máximo de 1,7 nas últimas 24 horas (tempestade forte começa em 7).",
+      "resumo": "Sem tempestade geomagnética, que é o que pode afetar GPS, rádio e rede elétrica. Nenhuma notícia nova de incidente na usina nuclear de Zaporizhzhia, na Ucrânia, nas últimas 48 horas.",
+      "casa": "Nada a fazer além do kit de sempre.",
+      "atualizado": "2026-12-01",
+      "eventos": [
+        {
+          "data": "2026-12-01",
+          "titulo": "Planetary K-index",
+          "url": "https://www.swpc.noaa.gov/products/planetary-k-index",
+          "fonte": "NOAA Space Weather Prediction Center",
+          "tipo": "oficial"
+        },
+        {
+          "data": "2026-12-01",
+          "titulo": "Update on developments in Ukraine",
+          "url": "https://www.iaea.org/newscenter/focus/ukraine",
+          "fonte": "AIEA",
+          "tipo": "oficial"
+        }
+      ]
+    },
+    {
+      "id": "ordem_dinheiro",
+      "nome": "Ordem pública e dinheiro",
+      "pergunta": "Pix, bancos, remédios e segurança em SP",
+      "nivel": "verde",
+      "valor": "Pix e bancos funcionando; sem ataques coordenados em SP; sem falta de remédio comum.",
+      "resumo": "Nenhuma notícia de Pix ou bancos fora do ar, de ataques coordenados em São Paulo ou de falta de remédio de uso contínuo nas últimas 48 horas.",
+      "casa": "Um pouco de dinheiro em espécie e 30 dias de remédio de uso contínuo.",
+      "atualizado": "2026-12-01",
+      "eventos": [
+        {
+          "data": "2026-12-01",
+          "titulo": "Estatísticas e disponibilidade do Pix",
+          "url": "https://www.bcb.gov.br/estabilidadefinanceira/pix",
+          "fonte": "Banco Central do Brasil",
+          "tipo": "oficial"
+        }
+      ]
+    }
   ]
 }

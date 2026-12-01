@@ -92,6 +92,26 @@ if z is not None:
         erros.append("ZCAS: faltam criterios_zcas (sem ZCAS, prevista, ativa, encerrada) ou regra_zcas")
     eventos("ZCAS", z.get("eventos", []))
 
+INDICADORES = {"saude", "combustivel", "deslizamento", "energia", "espaco_nuclear", "ordem_dinheiro"}
+ind = d.get("indicadores")
+if ind is not None:
+    ids = [i.get("id") for i in ind]
+    if set(ids) != INDICADORES or len(ids) != len(INDICADORES):
+        erros.append(f"indicadores: precisam ser exatamente {sorted(INDICADORES)}, vieram {ids}")
+    if set(d.get("criterios_indicadores", {})) != NIVEIS or not d.get("regra_indicadores"):
+        erros.append("indicadores: faltam criterios_indicadores (verde, amarelo, vermelho) ou regra_indicadores")
+    for i in ind:
+        if i.get("nivel") not in NIVEIS:
+            erros.append(f"indicador {i.get('id')}: nível inválido {i.get('nivel')!r}")
+        for campo in ("nome", "valor", "resumo"):
+            if not i.get(campo):
+                erros.append(f"indicador {i.get('id')}: falta {campo}")
+        if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", i.get("atualizado", "")):
+            erros.append(f"indicador {i.get('id')}: data 'atualizado' inválida")
+        if not i.get("eventos"):
+            erros.append(f"indicador {i.get('id')}: sem fonte")
+        eventos(f"indicador {i.get('id')}", i.get("eventos", []))
+
 for c in d.get("clima", []):
     if c.get("nivel") not in NIVEIS:
         erros.append(f"{c.get('nome')}: nível inválido {c.get('nivel')!r}")
