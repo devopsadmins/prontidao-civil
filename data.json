@@ -1,6 +1,6 @@
 {
-  "atualizado": "2026-11-30",
-  "hora": "23:34",
+  "atualizado": "2026-12-01",
+  "hora": "06:31",
   "criterios": {
     "verde": "Nada novo, ou só repercussão de orientações antigas.",
     "amarelo": "Orientação nova ou ampliada (país novo, prazo maior, lei aprovada), incidente relevante de infraestrutura, ou algo que afete abastecimento ou energia no Brasil.",
@@ -183,6 +183,15 @@
       "intensidade": "moderado",
       "motivo": "O aviso laranja do Inmet para São Sebastião terminou às 9h desta segunda (30/11) e não há aviso laranja ou vermelho no Vale do Paraíba. Para hoje vale um aviso amarelo de tempestade em todo o Vale e no Litoral Norte, e o Inmet já tem novos avisos amarelos de tempestade para terça (01/12) e quarta (02/12), com risco de granizo. O nível segue amarelo porque o solo continua encharcado e Aparecida segue em situação de emergência, com 44 desalojados. Ao meio-dia, a Defesa Civil de SP renovou o alerta de chuva persistente até terça (01/12), com destaque para o Vale do Paraíba, o Litoral Norte e a Serra da Mantiqueira, e lembrou que no solo saturado até chuva fraca pode causar deslizamento. No fim da tarde, a chuva forte alagou ruas do centro de Tremembé, sem desalojados informados até agora. Para terça (01/12), a Defesa Civil de SP já atribui a chuva à ZCAS, a faixa de chuva que fica parada por dias sobre o Sudeste. Não há falta de água ou de energia generalizada no Vale. O Estreito de Ormuz segue fechado.",
       "brasil": "Nesta segunda (30/11), o Inmet mantém aviso amarelo de tempestade para São José dos Campos, Taubaté, Jacareí, Aparecida, Guaratinguetá, Pindamonhangaba, Lorena, Cunha, Campos do Jordão e o Litoral Norte, com chuva de até 50 mm no dia, ventos de 40 a 60 km/h e baixo risco de queda de energia, de galhos e de alagamentos. O aviso laranja de acumulado de chuva em São Sebastião terminou às 9h. Há novos avisos amarelos de tempestade para terça (01/12) e quarta (02/12), com chance de granizo. A Defesa Civil de SP renovou ao meio-dia o alerta de chuva persistente em todo o estado até terça (01/12), a qualquer hora e inclusive de madrugada, com acumulados maiores no Vale do Paraíba, no Litoral Norte e na Serra da Mantiqueira, e mantém o Gabinete do El Niño ativado de forma remota desde domingo (29/11). No fim da tarde, a chuva forte alagou a Rua Sete de Setembro e outras ruas do centro de Tremembé, sem desalojados ou danos a imóveis informados até agora. Na previsão para terça (01/12), a Defesa Civil de SP diz que as pancadas de chuva moderada a forte, com raios e chance de granizo, vêm da atuação da ZCAS, e que segue elevado o risco de alagamento, enxurrada e deslizamento. Aparecida segue em situação de emergência, decretada em 27/11 por 180 dias, com 44 desalojados. Fora do Vale, a chuva forte atinge Juiz de Fora (MG) e o Rio Grande do Sul. A Defesa Civil orienta não atravessar ruas alagadas, ficar longe de rios, encostas, árvores e postes e se abrigar em local fechado durante raios; alertas gratuitos pelo SMS 40199 com o CEP. No ciber, nenhum ataque novo a bancos, Pix, energia ou água no Brasil; fora daqui, Gana limitou saques em bancos e carteiras de celular depois de ataques ao sistema financeiro. A orientação de kit de 72 horas da Defesa Civil Nacional não mudou.",
+      "guerra": "alta",
+      "ciber": "alta"
+    },
+    {
+      "data": "2026-12-01",
+      "nivel": "amarelo",
+      "intensidade": "moderado",
+      "motivo": "O nível segue amarelo porque o solo continua encharcado no Vale do Paraíba, Aparecida segue em situação de emergência com 44 desalojados e a chuva volta a causar estragos. Na noite de segunda (30/11), mais de 50 mm em cerca de 40 minutos alagaram vários bairros de Guaratinguetá, um córrego transbordou e uma casa foi invadida pela água; a prefeitura suspendeu as aulas de uma escola municipal nesta terça. O Inmet mantém aviso amarelo de tempestade no Vale hoje (01/12) e amanhã (02/12), sem aviso laranja ou vermelho. A Defesa Civil de SP manteve o alerta de chuva persistente até hoje e o Gabinete do El Niño ativado de forma remota, e atribui a chuva à ZCAS, a faixa de chuva que fica parada por dias sobre o Sudeste. Não há falta de água ou de energia generalizada no Vale. O Estreito de Ormuz segue fechado.",
+      "brasil": "Nesta terça (01/12), o Inmet mantém aviso amarelo de tempestade para o Vale do Paraíba e o Litoral Norte, com chuva de até 50 mm no dia, ventos de 40 a 60 km/h e chance de granizo, e há outro aviso amarelo de tempestade para quarta (02/12). Na noite de segunda (30/11), a chuva forte alagou os bairros Gomeral, Pedrinhas, Colônia, Jardim do Vale, Beira Rio, Parque do Sol e Vila Paraíba, em Guaratinguetá, e a prefeitura suspendeu as aulas na Escola Municipal Zezé Figueiredo até liberação do Gabinete de Crise. No mesmo fim de tarde, a chuva alagou ruas do centro de Tremembé. A Defesa Civil de SP renovou o alerta de chuva persistente em todo o estado até hoje, com acumulados maiores no Vale do Paraíba, no Litoral Norte e na Serra da Mantiqueira, e lembra que no solo saturado até chuva fraca pode causar alagamento e deslizamento. O Fundo Social de SP e a Defesa Civil já enviaram cestas básicas, colchões e kits de higiene a Aparecida, São Luiz do Paraitinga e Guaratinguetá. Aparecida segue em situação de emergência, com 44 desalojados. Fora do Vale, a chuva arrastou dois homens em Jaú, e o Rio de Janeiro ativou gabinete de crise. A Defesa Civil orienta não atravessar ruas alagadas, ficar longe de rios, encostas, árvores e postes e se abrigar em local fechado durante raios; alertas gratuitos pelo SMS 40199 com o CEP. No ciber, nenhum ataque novo a bancos, Pix, energia ou água no Brasil; no Reino Unido, um ciberataque tirou do ar desde 26/11 os serviços online de aposentadorias e benefícios sociais, e o governo diz que provavelmente foi feito com ferramentas de inteligência artificial. A orientação de kit de 72 horas da Defesa Civil Nacional não mudou.",
       "guerra": "alta",
       "ciber": "alta"
     }
@@ -2362,8 +2371,46 @@
     "critico": "Ataque que interrompe serviço essencial (energia, água, saúde, alimento, transporte, telecomunicação ou pagamento)."
   },
   "regra_ciber": "Os ataques cibernéticos não mudam o nível do dia sozinhos. Sobem para AMARELO quando afetam energia, água, pagamento (PIX, bancos) ou abastecimento no Brasil, e para VERMELHO quando há ataque em larga escala a infraestrutura no Brasil ou serviço essencial fora do ar em SP ou no Vale do Paraíba.",
-  "ciber_resumo": "Muitos ataques nas últimas semanas: o maior roubo de cripto já registrado (Binance, atribuído pelo FBI à Coreia do Norte) e geladeiras de supermercados aquecidas à distância em pelo menos 11 países da Europa, com a 1ª onda atribuída pela França ao IRGC iraniano. Em 17/11, a Equinor, maior fornecedora de gás da Europa, informou um ciberataque em curso contra parte dos seus sistemas de TI, sem efeito na produção segundo a imprensa. No Brasil, o Porto de Santos ficou sem sistemas de TI desde 06/11, mas operou normalmente, e a Caixa Vida e Previdência (subsidiária da Caixa, não o banco) revelou o vazamento de nome e CPF de 7,6 milhões de clientes. Em 19/11, a Comissão Europeia informou um ciberataque que deixou sistemas fora do ar por quase dez dias, e o iFood confirmou uma invasão que expôs dados de clientes e entregadores; nos EUA, o FBI investiga uma suspeita de invasão na sua base nacional criminal. Nada derrubou bancos, PIX, energia ou água no Brasil. Em 23/11, o Wall Street Journal revelou que os EUA investigam o Irã por ciberataques contra até 50 navios de energia e carga perigosa. Em 30/11, o banco central de Gana limitou saques em bancos e carteiras de celular depois de ataques ao sistema financeiro; no Japão, a geradora JERA confirmou uma invasão sem efeito conhecido no fornecimento, e a Tchéquia tirou do ar portais do governo. À noite, o governo do Canadá disse que detectou invasão nas suas redes, aparentemente feita com ferramentas de inteligência artificial, e que pode tirar alguns serviços online do ar por precaução.",
+  "ciber_resumo": "Muitos ataques nas últimas semanas: o maior roubo de cripto já registrado (Binance, atribuído pelo FBI à Coreia do Norte) e geladeiras de supermercados aquecidas à distância em pelo menos 11 países da Europa, com a 1ª onda atribuída pela França ao IRGC iraniano. Em 17/11, a Equinor, maior fornecedora de gás da Europa, informou um ciberataque em curso contra parte dos seus sistemas de TI, sem efeito na produção segundo a imprensa. No Brasil, o Porto de Santos ficou sem sistemas de TI desde 06/11, mas operou normalmente, e a Caixa Vida e Previdência (subsidiária da Caixa, não o banco) revelou o vazamento de nome e CPF de 7,6 milhões de clientes. Em 19/11, a Comissão Europeia informou um ciberataque que deixou sistemas fora do ar por quase dez dias, e o iFood confirmou uma invasão que expôs dados de clientes e entregadores; nos EUA, o FBI investiga uma suspeita de invasão na sua base nacional criminal. Nada derrubou bancos, PIX, energia ou água no Brasil. Em 23/11, o Wall Street Journal revelou que os EUA investigam o Irã por ciberataques contra até 50 navios de energia e carga perigosa. Em 30/11, o banco central de Gana limitou saques em bancos e carteiras de celular depois de ataques ao sistema financeiro; no Japão, a geradora JERA confirmou uma invasão sem efeito conhecido no fornecimento, e a Tchéquia tirou do ar portais do governo. À noite, o governo do Canadá disse que detectou invasão nas suas redes, aparentemente feita com ferramentas de inteligência artificial, e que pode tirar alguns serviços online do ar por precaução. No Reino Unido, um ciberataque deixou fora do ar desde 26/11 os serviços online de aposentadorias e benefícios sociais; em 30/11, o primeiro-ministro disse que o ataque provavelmente foi feito com inteligência artificial, sem indício de roubo de dados.",
   "ciber": [
+    {
+      "id": "dwp-reino-unido",
+      "nome": "Aposentadorias e benefícios do Reino Unido (DWP)",
+      "nivel": "grave",
+      "data": "2026-11-30",
+      "alvo": "Sistemas de aposentadorias e benefícios sociais do Departamento de Trabalho e Pensões (DWP)",
+      "ator": "Desconhecido",
+      "atribuicao": "desconhecida",
+      "paises": [
+        "826"
+      ],
+      "resumo": "Na noite de quinta (26/11), o governo britânico tirou do ar, por precaução, os serviços online de aposentadorias e benefícios sociais do DWP. Em 28/11, o ministério confirmou que foi um ataque deliberado, não uma falha. Em 30/11, o primeiro-ministro Andy Burnham disse que o ataque provavelmente foi feito com ferramentas de inteligência artificial e que não há indício de roubo de dados pessoais. Os sistemas internos voltaram no fim de semana; o acesso do público segue suspenso, sem prazo para voltar.",
+      "impacto": "Milhões de pessoas ficaram sem acesso online a benefícios e aposentadorias, e houve relatos de pagamentos atrasados. O governo diz que os pagamentos regulares continuam e pôs 600 atendentes a mais nos telefones. Nenhum efeito no Brasil.",
+      "eventos": [
+        {
+          "data": "2026-11-30",
+          "titulo": "DWP cyber attack likely carried out using AI, says Burnham",
+          "url": "https://www.bbc.co.uk/news/articles/cm0evxd9x850o",
+          "fonte": "BBC News",
+          "tipo": "imprensa",
+          "novo": true
+        },
+        {
+          "data": "2026-11-29",
+          "titulo": "DWP deploys 600 extra staff with services still offline after cyber attack",
+          "url": "https://www.bbc.co.uk/news/articles/cxvg275y9de8o",
+          "fonte": "BBC News",
+          "tipo": "imprensa"
+        },
+        {
+          "data": "2026-11-28",
+          "titulo": "DWP confirms cyber attack forced it to take pension and benefits systems offline",
+          "url": "https://www.bbc.co.uk/news/articles/cmlyeqd14d7qo",
+          "fonte": "BBC News",
+          "tipo": "imprensa"
+        }
+      ]
+    },
     {
       "id": "canada-gov",
       "nome": "Redes do governo do Canadá",
@@ -2383,8 +2430,7 @@
           "titulo": "Nota do Escritório do Diretor de Informação do Governo do Canadá sobre atividade de ameaça cibernética",
           "url": "https://www.canada.ca/en/treasury-board-secretariat/news/2026/11/statement-from-the-office-of-the-chief-information-officer-of-the-government-of-canada-on-cyber-threat-activity.html",
           "fonte": "Governo do Canadá (Secretaria do Conselho do Tesouro)",
-          "tipo": "oficial",
-          "novo": true
+          "tipo": "oficial"
         },
         {
           "data": "2026-11-30",
@@ -2414,8 +2460,7 @@
           "titulo": "Ghana limits bank withdrawals over cyber-attack targeting financial system",
           "url": "https://www.bbc.co.uk/news/articles/ckj05e7gzq6go",
           "fonte": "BBC News",
-          "tipo": "imprensa",
-          "novo": true
+          "tipo": "imprensa"
         }
       ]
     },
@@ -2438,8 +2483,7 @@
           "titulo": "Japan’s JERA power company says it was hacked",
           "url": "https://therecord.media/japan-jera-cyberattack-energy",
           "fonte": "The Record",
-          "tipo": "imprensa",
-          "novo": true
+          "tipo": "imprensa"
         }
       ]
     },
@@ -2462,8 +2506,7 @@
           "titulo": "Czechia takes government portals offline after attempted cyberattack",
           "url": "https://therecord.media/czechia-cyberattack-europe-hackers",
           "fonte": "The Record",
-          "tipo": "imprensa",
-          "novo": true
+          "tipo": "imprensa"
         }
       ]
     },
