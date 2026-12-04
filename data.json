@@ -1,6 +1,6 @@
 {
   "atualizado": "2026-12-03",
-  "hora": "06:54",
+  "hora": "22:15",
   "criterios": {
     "verde": "Nada novo, ou só repercussão de orientações antigas.",
     "amarelo": "Orientação nova ou ampliada (país novo, prazo maior, lei aprovada), incidente relevante de infraestrutura, ou algo que afete abastecimento ou energia no Brasil.",
@@ -208,8 +208,8 @@
       "data": "2026-12-03",
       "nivel": "amarelo",
       "intensidade": "moderado",
-      "motivo": "O nível segue amarelo porque o solo continua encharcado no Vale do Paraíba e a Defesa Civil de SP prevê para esta quinta (03/12) chuva persistente e volumosa em todo o estado pela atuação da ZCAS, a faixa de chuva que fica parada por dias sobre o Sudeste, com risco de alagamento, enxurrada e deslizamento; o alerta estadual segue até domingo (06/12). O Inmet mantém aviso laranja de tempestade para todo o Vale, o Litoral Norte e a Mantiqueira nesta quinta e passa para amarelo na sexta (04/12). Aparecida segue em situação de emergência. A noite de quarta para quinta passou sem ocorrência grave noticiada no Vale, e não há falta de água ou de energia generalizada. Lá fora, um ataque russo atingiu um shopping em Kiev nesta quinta e matou ao menos 4 pessoas, no terceiro dia seguido de ataques de dia, e a Organização Meteorológica Mundial declarou o El Niño atual o mais forte já registrado.",
-      "brasil": "A Defesa Civil de SP prevê para esta quinta (03/12) céu bastante nublado em todo o estado e chuva persistente e volumosa, com raios e rajadas de vento, pela atuação da ZCAS sobre o território paulista; como o solo já está encharcado, pede atenção redobrada nas áreas vulneráveis por risco de alagamento, enxurrada e deslizamento. O alerta estadual de chuva vai até domingo (06/12), com atenção maior no Vale do Paraíba, no Litoral Norte e na Serra da Mantiqueira. O Inmet tem aviso laranja de tempestade para todo o Vale nesta quinta, com chuva de 30 a 60 mm por hora ou até 100 mm no dia, ventos de 60 a 100 km/h e granizo, e aviso amarelo para sexta (04/12). Depois do temporal de quarta à tarde, que derrubou árvores em Pindamonhangaba e em SJC e fechou duas unidades de saúde em Pinda, não houve ocorrência grave nova noticiada no Vale durante a noite. Em Caraguatatuba segue o alerta moderado de deslizamento do Cemaden. Aparecida continua em situação de emergência, com 44 desalojados. A Defesa Civil orienta não atravessar ruas alagadas, ficar longe de rios e córregos, sair de casa ao ver rachaduras, árvores ou postes inclinados e terra se mexendo, e se abrigar em local fechado durante raios; alertas gratuitos pelo SMS 40199 com o CEP. No ciber, nenhum ataque novo a bancos, Pix, energia ou água no Brasil. A orientação de kit de 72 horas da Defesa Civil Nacional não mudou.",
+      "motivo": "O nível segue amarelo porque o solo continua encharcado no Vale do Paraíba e a Defesa Civil de SP mantém até domingo (06/12) o alerta de chuva em todo o estado, com risco de alagamento, enxurrada e deslizamento sobretudo na faixa leste, sob a ZCAS, a faixa de chuva que fica parada por dias sobre o Sudeste. Nesta quinta o Inmet trocou às 9h13 o aviso laranja do Vale por um aviso amarelo de tempestade e já tem novo aviso amarelo para sábado (05/12); o Cemaden não tem mais alerta de deslizamento no Vale nem no Litoral Norte. Aparecida segue em situação de emergência, e não há falta de água ou de energia generalizada. Lá fora, um ataque russo atingiu um shopping em Kiev e matou ao menos 4 pessoas, a Organização Meteorológica Mundial declarou o El Niño atual o mais forte já registrado e um ataque hacker obrigou o banco francês BRED a suspender o aplicativo e as transferências.",
+      "brasil": "A Defesa Civil de SP mantém atenção para chuva em todo o estado até domingo (06/12): prevê chuva frequente, de moderada a forte, com raios, rajadas de vento e granizo isolado, temporais isolados na sexta (04/12) pela combinação de calor e umidade e os maiores acumulados no sábado (05/12) nas regiões central e leste; como o solo está encharcado, sobretudo na faixa leste, o risco de deslizamento, alagamento, enxurrada e inundação segue alto. Até a noite de quarta (02/12) o órgão já tinha enviado 70 alertas à população por celular e SMS. O Inmet substituiu na manhã desta quinta o aviso laranja do Vale do Paraíba por um aviso amarelo de tempestade, com chuva de 20 a 30 mm por hora ou até 50 mm no dia e ventos de 40 a 60 km/h, e emitiu aviso amarelo igual para o sábado (05/12). Uma frente fria chega ao Vale na sexta e derruba as temperaturas. O Cemaden encerrou o alerta moderado de deslizamento em Caraguatatuba e não tem alerta em vigor no Vale nem no Litoral Norte. Não houve ocorrência grave nova noticiada no Vale nesta quinta. Aparecida continua em situação de emergência, com 44 desalojados. A Defesa Civil orienta não atravessar ruas alagadas, ficar longe de rios e córregos, sair de casa ao ver rachaduras, árvores ou postes inclinados e terra se mexendo, e se abrigar em local fechado durante raios; alertas gratuitos pelo SMS 40199 com o CEP. No ciber, nenhum ataque novo a bancos, Pix, energia ou água no Brasil. A orientação de kit de 72 horas da Defesa Civil Nacional não mudou.",
       "guerra": "alta",
       "ciber": "alta"
     }
@@ -2478,6 +2478,29 @@
   "ciber_resumo": "Muitos ataques nas últimas semanas: o maior roubo de cripto já registrado (Binance, atribuído pelo FBI à Coreia do Norte) e geladeiras de supermercados aquecidas à distância em pelo menos 11 países da Europa, com a 1ª onda atribuída pela França ao IRGC iraniano. Em 17/11, a Equinor, maior fornecedora de gás da Europa, informou um ciberataque em curso contra parte dos seus sistemas de TI, sem efeito na produção segundo a imprensa. No Brasil, o Porto de Santos ficou sem sistemas de TI desde 06/11, mas operou normalmente, e a Caixa Vida e Previdência (subsidiária da Caixa, não o banco) revelou o vazamento de nome e CPF de 7,6 milhões de clientes. Em 19/11, a Comissão Europeia informou um ciberataque que deixou sistemas fora do ar por quase dez dias, e o iFood confirmou uma invasão que expôs dados de clientes e entregadores; nos EUA, o FBI investiga uma suspeita de invasão na sua base nacional criminal. Nada derrubou bancos, PIX, energia ou água no Brasil. Em 23/11, o Wall Street Journal revelou que os EUA investigam o Irã por ciberataques contra até 50 navios de energia e carga perigosa. Em 30/11, o banco central de Gana limitou saques em bancos e carteiras de celular depois de ataques ao sistema financeiro; no Japão, a geradora JERA confirmou uma invasão sem efeito conhecido no fornecimento, e a Tchéquia tirou do ar portais do governo. À noite, o governo do Canadá disse que detectou invasão nas suas redes, aparentemente feita com ferramentas de inteligência artificial, e que pode tirar alguns serviços online do ar por precaução. No Reino Unido, um ciberataque deixou fora do ar desde 26/11 os serviços online de aposentadorias e benefícios sociais; em 30/11, o primeiro-ministro disse que o ataque provavelmente foi feito com inteligência artificial, sem indício de roubo de dados. Em 02/12, depois do ataque aos serviços de aposentadoria, o ministro de IA do Reino Unido sugeriu que as pessoas tenham uma segunda conta bancária, como já recomendava o órgão regulador financeiro britânico, para não ficar sem acesso ao dinheiro se um banco sair do ar.",
   "ciber": [
     {
+      "id": "bred",
+      "nome": "Ataque ao banco BRED (França)",
+      "nivel": "grave",
+      "data": "2026-12-02",
+      "alvo": "BRED Banque Populaire, banco cooperativo do grupo BPCE com 1,7 milhão de clientes",
+      "ator": "Desconhecido",
+      "atribuicao": "desconhecida",
+      "paises": [
+        "250"
+      ],
+      "resumo": "Em 02/12, o BRED confirmou que hackers invadiram seus sistemas no dia anterior e expuseram dados pessoais e números de conta de menos de 3% dos clientes. O banco tirou do ar por precaução o site e o aplicativo e suspendeu parte das transferências; o acesso volta aos poucos. Pagamentos com cartão, inclusive por aproximação, seguiram funcionando, e o banco diz não ter achado prejuízo nem fraude.",
+      "impacto": "É o terceiro ataque a bancos franceses em novembro e dezembro. Nenhum efeito no Brasil; reforça a dica de ter mais de um meio de pagamento.",
+      "eventos": [
+        {
+          "data": "2026-12-03",
+          "titulo": "Cyberattack on French bank BRED exposes customer data, disrupts transactions",
+          "url": "https://therecord.media/france-cyberattack-bred-breach",
+          "fonte": "The Record",
+          "tipo": "imprensa"
+        }
+      ]
+    },
+    {
       "id": "cisa-ia",
       "nome": "Invasões com ferramentas de ataque por IA nos EUA (alerta da CISA)",
       "nivel": "monitorar",
@@ -3436,30 +3459,30 @@
       "nome": "Deslizamento e cheia",
       "pergunta": "Alertas do Cemaden e o rio Paraíba do Sul",
       "nivel": "amarelo",
-      "valor": "1 alerta do Cemaden no Vale e Litoral Norte: risco moderado de deslizamento em Caraguatatuba desde 30/11.",
-      "resumo": "Com o solo encharcado, o Cemaden mantém alerta moderado de movimento de massa em Caraguatatuba desde 30/11, e a Defesa Civil local está em operação especial de verão até 31/03/2027. A Defesa Civil de SP prevê chuva persistente e volumosa nesta quinta (03/12) e mantém até 06/12 o alerta de chuva, com o Vale, o Litoral Norte e a Serra da Mantiqueira entre as regiões com mais risco de deslizamento e inundação. O Inmet tem aviso laranja de tempestade para todo o Vale hoje e amarelo na sexta (04/12); não há alerta de cheia do rio Paraíba do Sul.",
+      "valor": "Nenhum alerta do Cemaden em vigor no Vale e no Litoral Norte; o alerta moderado de Caraguatatuba foi encerrado. A Defesa Civil de SP mantém alerta de chuva até 06/12.",
+      "resumo": "O Cemaden encerrou o alerta moderado de deslizamento em Caraguatatuba e não tem alerta em vigor no Vale nem no Litoral Norte. O indicador segue em amarelo porque o solo continua encharcado e a Defesa Civil de SP mantém até domingo (06/12) o alerta de chuva, com risco de deslizamento, alagamento e inundação na faixa leste. O Inmet tem aviso amarelo de tempestade para o Vale nesta quinta e no sábado (05/12); não há alerta de cheia do rio Paraíba do Sul.",
       "casa": "Quem mora em encosta ou beira de córrego: mochila pronta e o alerta por SMS ativo (CEP para 40199).",
       "atualizado": "2026-12-03",
       "eventos": [
         {
           "data": "2026-12-03",
-          "titulo": "Inmet: aviso laranja de tempestade para o Vale e o Litoral Norte em 03/12",
-          "url": "https://apiprevmet3.inmet.gov.br/aviso/getByID/56578",
+          "titulo": "Defesa Civil de SP envia 70 alertas e mantém atenção para chuvas até domingo (6)",
+          "url": "https://www.agenciasp.sp.gov.br/defesa-civil/defesa-civil-mantem-atencao-para-chuvas/",
+          "fonte": "Defesa Civil do Estado de São Paulo (Agência SP)",
+          "tipo": "oficial"
+        },
+        {
+          "data": "2026-12-03",
+          "titulo": "Inmet: aviso amarelo de tempestade para o Vale em 03/12",
+          "url": "https://apiprevmet3.inmet.gov.br/aviso/getByID/56582",
           "fonte": "Inmet",
           "tipo": "oficial"
         },
         {
-          "data": "2026-12-02",
+          "data": "2026-12-03",
           "titulo": "Painel de alertas de risco geo-hidrológico em vigor",
           "url": "https://painelalertas.cemaden.gov.br/",
           "fonte": "Cemaden",
-          "tipo": "oficial"
-        },
-        {
-          "data": "2026-12-01",
-          "titulo": "Defesa Civil mantém alerta de chuva até domingo (6) em SP",
-          "url": "https://www.agenciasp.sp.gov.br/defesa-civil/defesa-civil-mantem-alerta-ate-domingo-6-no-estado-de-sao-paulo-com-previsao-de-chuvas-ventos-e-granizo/",
-          "fonte": "Defesa Civil do Estado de São Paulo (Agência SP)",
           "tipo": "oficial"
         },
         {
@@ -3476,7 +3499,7 @@
       "nome": "Energia",
       "pergunta": "Reservatórios, bandeira tarifária e apagões",
       "nivel": "verde",
-      "valor": "Reservatórios do Sudeste e Centro-Oeste em 57,7% (01/12), subindo 2,0 pontos em 7 dias. Bandeira verde em dezembro.",
+      "valor": "Reservatórios do Sudeste e Centro-Oeste em 57,8% (02/12), subindo 1,8 ponto em 7 dias. Bandeira verde em dezembro.",
       "resumo": "As hidrelétricas do Sudeste estão enchendo com a chuva e não há risco de racionamento. A bandeira tarifária de dezembro é verde, sem cobrança extra na conta de luz.",
       "casa": "Lanterna e carregador portátil carregados para queda de luz por temporal.",
       "atualizado": "2026-12-03",
@@ -3502,7 +3525,7 @@
       "nome": "Clima espacial e nuclear",
       "pergunta": "Tempestade solar e usinas em zona de guerra",
       "nivel": "verde",
-      "valor": "Índice Kp máximo de 2,0 nas últimas 24 horas (tempestade forte começa em 7).",
+      "valor": "Índice Kp máximo de 2,3 nas últimas 24 horas (tempestade forte começa em 7).",
       "resumo": "Sem tempestade geomagnética, que é o que pode afetar GPS, rádio e rede elétrica. Nenhuma notícia nova de incidente na usina nuclear de Zaporizhzhia, na Ucrânia, nas últimas 48 horas.",
       "casa": "Nada a fazer além do kit de sempre.",
       "atualizado": "2026-12-03",
