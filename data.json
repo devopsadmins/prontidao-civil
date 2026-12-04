@@ -1,6 +1,6 @@
 {
   "atualizado": "2026-12-04",
-  "hora": "07:00",
+  "hora": "17:32",
   "criterios": {
     "verde": "Nada novo, ou só repercussão de orientações antigas.",
     "amarelo": "Orientação nova ou ampliada (país novo, prazo maior, lei aprovada), incidente relevante de infraestrutura, ou algo que afete abastecimento ou energia no Brasil.",
@@ -217,8 +217,8 @@
       "data": "2026-12-04",
       "nivel": "amarelo",
       "intensidade": "moderado",
-      "motivo": "O nível segue amarelo porque o solo continua encharcado no Vale do Paraíba e a Defesa Civil de SP mantém até domingo (06/12) o alerta de chuva em todo o estado, sob a ZCAS, a faixa de chuva que fica parada por dias sobre o Sudeste. Nesta sexta não há aviso do Inmet em vigor para o Vale, mas já existe aviso amarelo de tempestade para sábado (05/12), dia em que a Defesa Civil prevê os maiores acumulados nas regiões central e leste. O Cemaden não tem alerta de deslizamento no Vale nem no Litoral Norte, Aparecida segue em situação de emergência e não há falta de água ou de energia generalizada. Lá fora, a Rússia voltou a atacar a rede de energia da Ucrânia durante a noite e um acidente num centro nuclear russo em Sarov matou 5 pessoas, sem vazamento de radiação segundo as autoridades.",
-      "brasil": "A Defesa Civil de SP mantém atenção para chuva em todo o estado até domingo (06/12), com temporais isolados nesta sexta pela combinação de calor e umidade e os maiores acumulados no sábado (05/12) nas regiões central e leste; como o solo está encharcado, sobretudo na faixa leste, o risco de deslizamento, alagamento e enxurrada segue alto. O Inmet não tem aviso em vigor para o Vale do Paraíba nesta sexta e mantém aviso amarelo de tempestade para sábado, com chuva de 20 a 30 mm por hora ou até 50 mm no dia e ventos de 40 a 60 km/h. Uma frente fria passa pelo Sudeste e derruba as temperaturas. O Cemaden não tem alerta em vigor no Vale nem no Litoral Norte. Não houve ocorrência grave nova noticiada no Vale. Aparecida continua em situação de emergência. A Defesa Civil orienta não atravessar ruas alagadas, ficar longe de rios e encostas e ativar os alertas gratuitos pelo SMS 40199 com o CEP. No ciber, nenhum ataque novo a bancos, Pix, energia ou água no Brasil. A orientação de kit de 72 horas da Defesa Civil Nacional não mudou.",
+      "motivo": "O nível segue amarelo porque o solo continua encharcado no Vale do Paraíba e a chuva volta forte no fim de semana: o Inmet emitiu aviso laranja de tempestade para o Vale e o Litoral Norte no sábado (05/12) e no domingo (06/12), com até 100 mm no dia e ventos de até 100 km/h, e a Defesa Civil de SP mantém até domingo o alerta de chuva em todo o estado, sob a ZCAS, a faixa de chuva que fica parada por dias sobre o Sudeste. O Cemaden não tem alerta de deslizamento no Vale nem no Litoral Norte, Aparecida segue em situação de emergência, Canas recebeu ajuda humanitária do Estado e não há falta de água ou de energia generalizada. Lá fora, a Rússia voltou a atacar a rede de energia da Ucrânia e um acidente num centro nuclear russo em Sarov matou 5 pessoas, sem vazamento de radiação segundo as autoridades.",
+      "brasil": "A Defesa Civil de SP prevê chuva persistente no sábado (05/12) e no domingo (06/12), a qualquer hora e inclusive de madrugada, com chuva volumosa no Vale do Paraíba e no Litoral Norte e os maiores volumes nas regiões de Campinas e Araraquara e na Serra da Mantiqueira; mesmo a chuva fraca satura o solo e aumenta o risco de deslizamento, alagamento, enxurrada e inundação. O Inmet passou para laranja o aviso de tempestade do Vale e do Litoral Norte no sábado e no domingo (chuva de 30 a 60 mm por hora ou de 50 a 100 mm no dia, ventos de 60 a 100 km/h, granizo, risco de queda de árvores e corte de energia) e tem aviso amarelo para segunda (07/12). O Estado enviou colchões, cobertores e kits de limpeza a famílias de Canas atingidas pela chuva. O Cemaden não tem alerta em vigor no Vale nem no Litoral Norte e Aparecida continua em situação de emergência. A Defesa Civil orienta não atravessar ruas alagadas, ficar longe de rios e encostas, observar rachaduras e água barrenta e ativar os alertas gratuitos pelo SMS 40199 com o CEP. No ciber, nenhum ataque novo a bancos, Pix, energia ou água no Brasil. A orientação de kit de 72 horas da Defesa Civil Nacional não mudou.",
       "guerra": "alta",
       "ciber": "alta"
     }
@@ -2415,17 +2415,24 @@
     "inicio": "2026-11-29",
     "fim_previsto": "2026-12-05",
     "sobre_vale": true,
-    "resumo": "É a faixa de nuvens carregadas que fica parada por vários dias sobre o Sudeste e o Centro-Oeste e traz chuva quase sem parar. A Climatempo prevê o primeiro episódio de ZCAS do período chuvoso entre 29/11 e 05/12, com o eixo da chuva mais forte entre Mato Grosso do Sul, o interior de São Paulo, o Sul de Minas e o Rio de Janeiro (MetSul, 30/11). A Defesa Civil de SP atribuiu à ZCAS a chuva de 01/12 e, para esta quinta (03/12), prevê chuva persistente e volumosa em todo o estado pela atuação da ZCAS sobre o território paulista, com acumulados expressivos; o alerta estadual vai até domingo (06/12). Nesta sexta (04/12) uma frente fria passa pelo Sudeste e o sábado (05/12) deve ter os maiores acumulados no centro e no leste de SP, último dia da janela prevista pela Climatempo. Inmet e CPTEC ainda não declararam o episódio, por isso o cartão segue como previsto. Sob El Niño a ZCAS tende a ser menos frequente e a ficar mais perto do litoral, mas a MetSul ressalta que isso não impede vários dias seguidos de chuva no Sudeste.",
+    "resumo": "É a faixa de nuvens carregadas que fica parada por vários dias sobre o Sudeste e o Centro-Oeste e traz chuva quase sem parar. A Climatempo prevê o primeiro episódio de ZCAS do período chuvoso entre 29/11 e 05/12, com o eixo da chuva mais forte entre Mato Grosso do Sul, o interior de São Paulo, o Sul de Minas e o Rio de Janeiro (MetSul, 30/11). A Defesa Civil de SP atribuiu à ZCAS a chuva de 01/12 e a chuva persistente de 03/12. Para o fim de semana (05 e 06/12), ela prevê chuva persistente pela lenta passagem de um sistema meteorológico, com volume alto no Vale do Paraíba e no Litoral Norte, e o Inmet emitiu aviso laranja de tempestade para o Vale nos dois dias; o alerta estadual vai até domingo (06/12). Inmet e CPTEC ainda não declararam o episódio, por isso o cartão segue como previsto. Sob El Niño a ZCAS tende a ser menos frequente e a ficar mais perto do litoral, mas a MetSul ressalta que isso não impede vários dias seguidos de chuva no Sudeste.",
     "acumulado": "150 a 200 mm no Vale do Paraíba e no Litoral Norte entre 29/11 e 05/12; 200 a 300 mm no Sul de Minas e na Serra do RJ (Climatempo, estimativa que pode mudar).",
     "impacto": "Vários dias de chuva sobre um solo que já está encharcado no Vale do Paraíba. O risco maior é o acumulado: deslizamento em encosta, alagamento e cheia de rios e córregos, mais do que um temporal isolado. Em Aparecida, que já está em situação de emergência, a chuva extra pesa mais.",
     "eventos": [
+      {
+        "data": "2026-12-04",
+        "titulo": "Temperaturas amenas e chuvas persistentes marcam o primeiro fim de semana de dezembro em São Paulo",
+        "url": "https://www.agenciasp.sp.gov.br/defesa-civil/temperaturas-amenas-e-chuvas-persistentes-marcam-o-primeiro-fim-de-semana-de-dezembro-em-sao-paulo-2/",
+        "fonte": "Defesa Civil do Estado de São Paulo (Agência SP)",
+        "tipo": "oficial",
+        "novo": true
+      },
       {
         "data": "2026-12-02",
         "titulo": "Previsão do tempo para quinta-feira (03), em SP: céu bastante nublado e chuva persistente pela ZCAS",
         "url": "https://www.agenciasp.sp.gov.br/defesa-civil/previsao-do-tempo-para-quinta-feira-03-em-sp-ceu-bastante-nublado/",
         "fonte": "Defesa Civil do Estado de São Paulo (Agência SP)",
-        "tipo": "oficial",
-        "novo": true
+        "tipo": "oficial"
       },
       {
         "data": "2026-12-01",
@@ -3468,23 +3475,23 @@
       "nome": "Deslizamento e cheia",
       "pergunta": "Alertas do Cemaden e o rio Paraíba do Sul",
       "nivel": "amarelo",
-      "valor": "Nenhum alerta do Cemaden em vigor no Vale e no Litoral Norte. A Defesa Civil de SP mantém alerta de chuva até 06/12 e o Inmet tem aviso amarelo de tempestade para o Vale no sábado (05/12).",
-      "resumo": "O Cemaden não tem alerta de deslizamento em vigor no Vale nem no Litoral Norte. O indicador segue em amarelo porque o solo continua encharcado e a Defesa Civil de SP mantém até domingo (06/12) o alerta de chuva, com os maiores acumulados previstos para sábado na faixa leste. O Inmet não tem aviso para o Vale nesta sexta e tem aviso amarelo de tempestade para sábado (05/12); não há alerta de cheia do rio Paraíba do Sul.",
+      "valor": "Nenhum alerta do Cemaden em vigor no Vale e no Litoral Norte. O Inmet tem aviso laranja de tempestade para o Vale no sábado (05/12) e no domingo (06/12), com até 100 mm no dia.",
+      "resumo": "O Cemaden não tem alerta de deslizamento em vigor no Vale nem no Litoral Norte. O indicador segue em amarelo porque o solo continua encharcado e a chuva volta persistente no fim de semana: o Inmet emitiu aviso laranja de tempestade para sábado e domingo e a Defesa Civil de SP prevê chuva volumosa no Vale e no Litoral Norte, com alerta estadual até domingo (06/12). Não há alerta de cheia do rio Paraíba do Sul; Canas recebeu ajuda humanitária do Estado para famílias atingidas pela chuva.",
       "casa": "Quem mora em encosta ou beira de córrego: mochila pronta e o alerta por SMS ativo (CEP para 40199).",
       "atualizado": "2026-12-04",
       "eventos": [
         {
-          "data": "2026-12-03",
-          "titulo": "Defesa Civil de SP envia 70 alertas e mantém atenção para chuvas até domingo (6)",
-          "url": "https://www.agenciasp.sp.gov.br/defesa-civil/defesa-civil-mantem-atencao-para-chuvas/",
-          "fonte": "Defesa Civil do Estado de São Paulo (Agência SP)",
+          "data": "2026-12-04",
+          "titulo": "Inmet: aviso laranja de tempestade para o Vale e o Litoral Norte em 05/12",
+          "url": "https://apiprevmet3.inmet.gov.br/aviso/getByID/56597",
+          "fonte": "Inmet",
           "tipo": "oficial"
         },
         {
-          "data": "2026-12-03",
-          "titulo": "Inmet: aviso amarelo de tempestade para o Vale em 05/12",
-          "url": "https://apiprevmet3.inmet.gov.br/aviso/getByID/56588",
-          "fonte": "Inmet",
+          "data": "2026-12-04",
+          "titulo": "Temperaturas amenas e chuvas persistentes marcam o primeiro fim de semana de dezembro em São Paulo",
+          "url": "https://www.agenciasp.sp.gov.br/defesa-civil/temperaturas-amenas-e-chuvas-persistentes-marcam-o-primeiro-fim-de-semana-de-dezembro-em-sao-paulo-2/",
+          "fonte": "Defesa Civil do Estado de São Paulo (Agência SP)",
           "tipo": "oficial"
         },
         {
@@ -3495,11 +3502,11 @@
           "tipo": "oficial"
         },
         {
-          "data": "2026-12-01",
-          "titulo": "Caraguatatuba inicia operação especial de chuvas de verão",
-          "url": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/01/el-nino-aumenta-alerta-para-chuvas-e-deslizamentos-em-caraguatatuba-que-inicia-operacao-especial-veja-sinais-de-perigo.ghtml",
-          "fonte": "g1",
-          "tipo": "imprensa"
+          "data": "2026-12-04",
+          "titulo": "Defesa Civil do Estado e Fundo Social mobilizam ajuda humanitária para Guarulhos e Canas após fortes chuvas",
+          "url": "https://www.agenciasp.sp.gov.br/defesa-civil/defesa-civil-do-estado-e-fundo-social-mobilizam-ajuda-humanitaria-para-guarulhos-e-canas-apos-fortes-chuvas/",
+          "fonte": "Defesa Civil do Estado de São Paulo (Agência SP)",
+          "tipo": "oficial"
         }
       ]
     },
