@@ -1,6 +1,6 @@
 {
   "atualizado": "2026-12-05",
-  "hora": "07:32",
+  "hora": "17:31",
   "criterios": {
     "verde": "Nada novo, ou só repercussão de orientações antigas.",
     "amarelo": "Orientação nova ou ampliada (país novo, prazo maior, lei aprovada), incidente relevante de infraestrutura, ou algo que afete abastecimento ou energia no Brasil.",
@@ -226,8 +226,8 @@
       "data": "2026-12-05",
       "nivel": "amarelo",
       "intensidade": "moderado",
-      "motivo": "O nível segue amarelo porque o Inmet mantém o aviso laranja de tempestade no Vale do Paraíba neste sábado (05/12) e também no domingo (06/12), com chuva de 30 a 60 mm por hora ou até 100 mm no dia, ventos de 60 a 100 km/h e granizo, sobre um solo que continua encharcado. A Defesa Civil de SP prevê que as instabilidades se intensifiquem no sábado, com áreas em alerta e risco elevado de alagamento, enxurrada e deslizamento, e mantém a atenção para chuva até domingo. O Cemaden não tem alerta de deslizamento em vigor no Vale nem no Litoral Norte, Canas recebeu ajuda humanitária do Estado para famílias com casas atingidas e não há falta de água ou de energia generalizada. Lá fora, um caça F-16 dos EUA caiu perto do Estreito de Ormuz, com o piloto resgatado; o comando militar dos EUA investiga a causa e um oficial americano disse à CBS que ele provavelmente foi atingido por um míssil do Irã. Mísseis russos atingiram casas em Kiev.",
-      "brasil": "O Inmet tem aviso laranja de tempestade para quase todo o Vale do Paraíba e o Litoral Norte neste sábado (05/12) e para todo o Vale no domingo (06/12), com chuva de 30 a 60 mm por hora ou de 50 a 100 mm no dia, ventos de 60 a 100 km/h, granizo e risco de queda de árvores, corte de energia e alagamento; na segunda (07/12) o aviso volta a amarelo. A Defesa Civil de SP diz que no sábado as instabilidades se intensificam em grande parte do estado por causa de um cavado meteorológico, com pancadas moderadas a fortes, raios e granizo, e que segue elevado o risco de alagamento, enxurrada e deslizamento nas áreas mais vulneráveis. O Estado mandou colchões, cobertores e kits de limpeza a Canas, no Vale, para famílias que tiveram as casas atingidas pela chuva. O Cemaden não tem alerta em vigor no Vale nem no Litoral Norte e Aparecida continua em situação de emergência. A Defesa Civil orienta não atravessar ruas alagadas, ficar longe de rios e encostas, não se abrigar sob árvores durante temporais e ativar os alertas gratuitos pelo SMS 40199 com o CEP. No ciber, nenhum ataque novo a bancos, Pix, energia ou água no Brasil. A orientação de kit de 72 horas da Defesa Civil Nacional não mudou.",
+      "motivo": "O nível segue amarelo porque o Inmet mantém o aviso laranja de tempestade no Vale do Paraíba neste sábado (05/12) e também no domingo (06/12), com chuva de 30 a 60 mm por hora ou até 100 mm no dia, ventos de 60 a 100 km/h e granizo, sobre um solo que continua encharcado; em Taubaté a chuva da tarde chegou a 53 mm em alguns pontos e a prefeitura adiou a Parada de Natal. A Defesa Civil de SP prevê que as instabilidades se intensifiquem no sábado, com áreas em alerta e risco elevado de alagamento, enxurrada e deslizamento, e mantém a atenção para chuva até domingo. O Cemaden não tem alerta de deslizamento em vigor no Vale nem no Litoral Norte, Canas recebeu ajuda humanitária do Estado para famílias com casas atingidas e não há falta de água ou de energia generalizada. Lá fora, um caça F-16 dos EUA caiu perto do Estreito de Ormuz, com o piloto resgatado; o comando militar dos EUA investiga a causa e um oficial americano disse à CBS que ele provavelmente foi atingido por um míssil do Irã. Mísseis russos atingiram casas em Kiev.",
+      "brasil": "O Inmet ampliou o aviso laranja de tempestade deste sábado (05/12), que agora cobre todo o Vale do Paraíba e o Litoral Norte, e mantém o laranja para todo o Vale no domingo (06/12), com chuva de 30 a 60 mm por hora ou de 50 a 100 mm no dia, ventos de 60 a 100 km/h, granizo e risco de queda de árvores, corte de energia e alagamento; na segunda (07/12) o aviso volta a amarelo. A Defesa Civil de SP diz que no sábado as instabilidades se intensificam em grande parte do estado por causa de um cavado meteorológico, com pancadas moderadas a fortes, raios e granizo, e que segue elevado o risco de alagamento, enxurrada e deslizamento nas áreas mais vulneráveis. Em Taubaté, a chuva deste sábado chegou a 53 mm em alguns pontos e a prefeitura adiou a Parada de Natal por segurança, para concentrar equipes nas áreas afetadas. O Estado mandou colchões, cobertores e kits de limpeza a Canas, no Vale, para famílias que tiveram as casas atingidas pela chuva. O Cemaden não tem alerta em vigor no Vale nem no Litoral Norte e Aparecida continua em situação de emergência. A Defesa Civil orienta não atravessar ruas alagadas, ficar longe de rios e encostas, não se abrigar sob árvores durante temporais e ativar os alertas gratuitos pelo SMS 40199 com o CEP. No ciber, nenhum ataque novo a bancos, Pix, energia ou água no Brasil. A orientação de kit de 72 horas da Defesa Civil Nacional não mudou.",
       "guerra": "alta",
       "ciber": "alta"
     }
@@ -3522,15 +3522,15 @@
       "nome": "Deslizamento e cheia",
       "pergunta": "Alertas do Cemaden e o rio Paraíba do Sul",
       "nivel": "amarelo",
-      "valor": "Nenhum alerta do Cemaden em vigor no Vale e no Litoral Norte. O Inmet tem aviso laranja de tempestade no Vale no sábado (05/12) e no domingo (06/12), com até 100 mm no dia.",
-      "resumo": "O Cemaden não tem alerta de deslizamento em vigor no Vale nem no Litoral Norte. O indicador segue em amarelo porque o solo continua encharcado e o Inmet subiu para laranja o aviso de tempestade no Vale no sábado e no domingo, com 50 a 100 mm no dia; a Defesa Civil de SP diz que segue elevado o risco de alagamento, enxurrada e deslizamento. Não há alerta de cheia do rio Paraíba do Sul. Canas recebeu ajuda humanitária do Estado para famílias atingidas pela chuva.",
+      "valor": "Nenhum alerta do Cemaden em vigor no Vale e no Litoral Norte. O Inmet tem aviso laranja de tempestade em todo o Vale no sábado (05/12) e no domingo (06/12), com até 100 mm no dia.",
+      "resumo": "O Cemaden não tem alerta de deslizamento em vigor no Vale nem no Litoral Norte. O indicador segue em amarelo porque o solo continua encharcado e o Inmet subiu para laranja o aviso de tempestade no Vale no sábado e no domingo, com 50 a 100 mm no dia; a Defesa Civil de SP diz que segue elevado o risco de alagamento, enxurrada e deslizamento. Não há alerta de cheia do rio Paraíba do Sul. Em Taubaté, a chuva deste sábado chegou a 53 mm em alguns pontos, segundo a prefeitura. Canas recebeu ajuda humanitária do Estado para famílias atingidas pela chuva.",
       "casa": "Quem mora em encosta ou beira de córrego: mochila pronta e o alerta por SMS ativo (CEP para 40199).",
       "atualizado": "2026-12-05",
       "eventos": [
         {
           "data": "2026-12-05",
-          "titulo": "Inmet: aviso laranja de tempestade no Vale em 05/12",
-          "url": "https://apiprevmet3.inmet.gov.br/aviso/getByID/56597",
+          "titulo": "Inmet: aviso laranja de tempestade em todo o Vale e no Litoral Norte em 05/12",
+          "url": "https://apiprevmet3.inmet.gov.br/aviso/getByID/56608",
           "fonte": "Inmet",
           "tipo": "oficial"
         },
