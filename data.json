@@ -1,6 +1,6 @@
 {
   "atualizado": "2026-12-06",
-  "hora": "08:38",
+  "hora": "17:32",
   "criterios": {
     "verde": "Nada novo, ou só repercussão de orientações antigas.",
     "amarelo": "Orientação nova ou ampliada (país novo, prazo maior, lei aprovada), incidente relevante de infraestrutura, ou algo que afete abastecimento ou energia no Brasil.",
@@ -235,8 +235,8 @@
       "data": "2026-12-06",
       "nivel": "amarelo",
       "intensidade": "moderado",
-      "motivo": "O nível segue amarelo porque o Inmet mantém neste domingo (06/12) o aviso laranja de tempestade em todo o Vale do Paraíba, com chuva de 30 a 60 mm por hora ou até 100 mm no dia, ventos de 60 a 100 km/h e granizo, sobre um solo que continua encharcado; na segunda (07/12) o aviso cai para amarelo. No sábado, Taubaté registrou cerca de 50 mm e o túnel de acesso ao Estoril ficou alagado e interditado. O Cemaden não tem alerta de deslizamento em vigor no Vale nem no Litoral Norte e não há falta de água ou de energia generalizada. Lá fora, a Guarda Revolucionária do Irã diz que cinco petroleiros pegaram fogo no leste do Estreito de Ormuz no sábado, e a agência marítima britânica registrou ataques a petroleiros ancorados perto de Fujairah, nos Emirados, com tripulantes feridos.",
-      "brasil": "O Inmet mantém para este domingo (06/12) o aviso laranja de tempestade em todo o Vale do Paraíba e no Litoral Norte, com chuva de 30 a 60 mm por hora ou de 50 a 100 mm no dia, ventos de 60 a 100 km/h, granizo e risco de queda de árvores, corte de energia e alagamento; na segunda (07/12) o aviso é amarelo. A Defesa Civil de SP diz que as instabilidades seguem fortes no estado por causa de um cavado meteorológico, com pancadas moderadas a fortes, raios, rajadas e granizo, e mantém a condição de alerta nas áreas mais expostas. No sábado, Taubaté registrou cerca de 50 mm, a Parada de Natal foi adiada e o túnel de acesso ao Estoril ficou alagado e interditado por cerca de três horas e meia. A Marinha avisa de ondas de até 3 metros entre Ilhabela e Arraial do Cabo até a noite deste domingo. A imprensa repete a projeção de dois ciclones no mar a partir de segunda (07/12) e entre quarta e quinta (09 e 10/12), com alertas no Sul do país; para o Vale, o Inmet só tem o aviso amarelo de segunda e o monitor acompanha. O Cemaden não tem alerta em vigor no Vale nem no Litoral Norte e Aparecida continua em situação de emergência. A Defesa Civil orienta não atravessar ruas alagadas, ficar longe de rios e encostas, não se abrigar sob árvores durante temporais e ativar os alertas gratuitos pelo SMS 40199 com o CEP. No ciber, nenhum ataque novo a bancos, Pix, energia ou água no Brasil. A orientação de kit de 72 horas da Defesa Civil Nacional não mudou.",
+      "motivo": "O nível segue amarelo porque o solo continua encharcado no Vale do Paraíba e o Inmet mantém avisos amarelos de chuva em todo o Vale neste domingo (06/12), na segunda (07/12) e agora também na terça (08/12). Na tarde de domingo, o aviso laranja de tempestade saiu da lista de avisos ativos do Inmet para o Vale, e vale o amarelo de chuva intensa, com até 50 mm no dia e ventos de 40 a 60 km/h. Uma queda de barreira interditou parcialmente a rodovia Paulo Virgílio (SP-171), entre Guaratinguetá e Cunha, na madrugada de domingo. O Cemaden não tem alerta de deslizamento em vigor no Vale nem no Litoral Norte e não há falta de água ou de energia generalizada. Lá fora, a Guarda Revolucionária do Irã diz que cinco petroleiros pegaram fogo no leste do Estreito de Ormuz no sábado, e a agência marítima britânica registrou ataques a petroleiros ancorados perto de Fujairah, nos Emirados, com tripulantes feridos.",
+      "brasil": "O Inmet trocou, na tarde deste domingo (06/12), o aviso laranja de tempestade no Vale do Paraíba e no Litoral Norte por um aviso amarelo de chuva intensa até a meia-noite, com 20 a 30 mm por hora ou até 50 mm no dia e ventos de 40 a 60 km/h; o laranja segue só no oeste do estado. Para segunda (07/12) e terça (08/12), o Inmet tem aviso amarelo de tempestade em todo o Vale, com até 50 mm no dia, ventos de 40 a 60 km/h e granizo. Na madrugada de domingo, uma queda de barreira no km 4,5 da rodovia Paulo Virgílio (SP-171), entre Guaratinguetá e Cunha, interditou parte da pista, e o trânsito segue no pare e siga pelo acostamento, segundo o DER. No sábado, Taubaté registrou cerca de 50 mm, a Parada de Natal foi adiada e o túnel de acesso ao Estoril ficou alagado e interditado por cerca de três horas e meia. A Marinha avisa de ondas de até 3 metros entre Ilhabela e Arraial do Cabo até a noite deste domingo. A imprensa repete a projeção de dois ciclones no mar a partir de segunda (07/12) e entre quarta e quinta (09 e 10/12), com alertas no Sul do país; para o Vale, o Inmet só tem os avisos amarelos de segunda e terça e o monitor acompanha. O Cemaden não tem alerta em vigor no Vale nem no Litoral Norte e Aparecida continua em situação de emergência. A Defesa Civil orienta não atravessar ruas alagadas, ficar longe de rios e encostas, não se abrigar sob árvores durante temporais e ativar os alertas gratuitos pelo SMS 40199 com o CEP. No ciber, nenhum ataque novo a bancos, Pix, energia ou água no Brasil. A orientação de kit de 72 horas da Defesa Civil Nacional não mudou.",
       "guerra": "alta",
       "ciber": "alta"
     }
@@ -2466,7 +2466,7 @@
     "inicio": "2026-11-29",
     "fim_previsto": "2026-12-05",
     "sobre_vale": true,
-    "resumo": "É a faixa de nuvens carregadas que fica parada por vários dias sobre o Sudeste e o Centro-Oeste e traz chuva quase sem parar. A janela prevista pela Climatempo para o primeiro episódio do período chuvoso, de 29/11 a 05/12, terminou no sábado, e a Defesa Civil de SP atribuiu à ZCAS a chuva de 01/12 e a chuva persistente de 03/12. Inmet e CPTEC não chegaram a declarar o episódio. A chuva deste domingo (06/12) vem de outro sistema, um cavado meteorológico, segundo a Defesa Civil de SP, e o Inmet mantém aviso laranja de tempestade no Vale; por isso o cartão fica em amarelo enquanto o solo segue encharcado. Sob El Niño a ZCAS tende a ser menos frequente e a ficar mais perto do litoral, mas a MetSul ressalta que isso não impede vários dias seguidos de chuva no Sudeste.",
+    "resumo": "É a faixa de nuvens carregadas que fica parada por vários dias sobre o Sudeste e o Centro-Oeste e traz chuva quase sem parar. A janela prevista pela Climatempo para o primeiro episódio do período chuvoso, de 29/11 a 05/12, terminou no sábado, e a Defesa Civil de SP atribuiu à ZCAS a chuva de 01/12 e a chuva persistente de 03/12. Inmet e CPTEC não chegaram a declarar o episódio. A chuva deste domingo (06/12) vem de outro sistema, um cavado meteorológico, segundo a Defesa Civil de SP, e o Inmet trocou à tarde o aviso laranja do Vale por um amarelo e tem amarelo também na segunda e na terça (07 e 08/12); por isso o cartão fica em amarelo enquanto o solo segue encharcado. Sob El Niño a ZCAS tende a ser menos frequente e a ficar mais perto do litoral, mas a MetSul ressalta que isso não impede vários dias seguidos de chuva no Sudeste.",
     "acumulado": "150 a 200 mm no Vale do Paraíba e no Litoral Norte entre 29/11 e 05/12; 200 a 300 mm no Sul de Minas e na Serra do RJ (Climatempo, estimativa que pode mudar).",
     "impacto": "Vários dias de chuva sobre um solo que já está encharcado no Vale do Paraíba. O risco maior é o acumulado: deslizamento em encosta, alagamento e cheia de rios e córregos, mais do que um temporal isolado. Em Aparecida, que já está em situação de emergência, a chuva extra pesa mais.",
     "eventos": [
@@ -3546,24 +3546,40 @@
       "nome": "Deslizamento e cheia",
       "pergunta": "Alertas do Cemaden e o rio Paraíba do Sul",
       "nivel": "amarelo",
-      "valor": "Nenhum alerta do Cemaden em vigor no Vale e no Litoral Norte. O Inmet mantém aviso laranja de tempestade em todo o Vale neste domingo (06/12), com até 100 mm no dia, e amarelo na segunda (07/12).",
-      "resumo": "O Cemaden não tem alerta de deslizamento em vigor no Vale nem no Litoral Norte. O indicador segue em amarelo porque o solo continua encharcado e o Inmet mantém o aviso laranja de tempestade no Vale neste domingo, com 50 a 100 mm no dia; a Defesa Civil de SP mantém a condição de alerta pelo potencial de temporais. Não há alerta de cheia do rio Paraíba do Sul. No sábado, Taubaté registrou cerca de 50 mm e o túnel de acesso ao Estoril alagou.",
+      "valor": "Nenhum alerta do Cemaden em vigor no Vale e no Litoral Norte. O Inmet tem aviso amarelo de chuva no Vale neste domingo (06/12) e amarelo de tempestade na segunda (07/12) e na terça (08/12).",
+      "resumo": "O Cemaden não tem alerta de deslizamento em vigor no Vale nem no Litoral Norte. O indicador segue em amarelo porque o solo continua encharcado e o Inmet mantém avisos amarelos no Vale até terça (08/12), depois de tirar o laranja deste domingo. Uma queda de barreira interditou parte da rodovia Paulo Virgílio (SP-171), entre Guaratinguetá e Cunha, e não há alerta de cheia do rio Paraíba do Sul.",
       "casa": "Quem mora em encosta ou beira de córrego: mochila pronta e o alerta por SMS ativo (CEP para 40199).",
       "atualizado": "2026-12-06",
       "eventos": [
+        {
+          "data": "2026-12-06",
+          "titulo": "Inmet: aviso amarelo de chuvas intensas no Vale em 06/12",
+          "url": "https://apiprevmet3.inmet.gov.br/aviso/getByID/56620",
+          "fonte": "Inmet",
+          "tipo": "oficial",
+          "novo": true
+        },
+        {
+          "data": "2026-12-06",
+          "titulo": "Inmet: aviso amarelo de tempestade no Vale em 08/12",
+          "url": "https://apiprevmet3.inmet.gov.br/aviso/getByID/56617",
+          "fonte": "Inmet",
+          "tipo": "oficial",
+          "novo": true
+        },
+        {
+          "data": "2026-12-06",
+          "titulo": "Queda de barreira interdita trecho da Rodovia Paulo Virgílio, entre Guaratinguetá e Cunha",
+          "url": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/06/queda-de-barreira-interdita-trecho-da-rodovia-paulo-virgilio-entre-guaratingueta-e-cunha-no-interior-de-sp.ghtml",
+          "fonte": "g1 Vale do Paraíba",
+          "tipo": "imprensa",
+          "novo": true
+        },
         {
           "data": "2026-12-04",
           "titulo": "Previsão do tempo para domingo (06), em SP: instabilidades atmosféricas continuam",
           "url": "https://www.agenciasp.sp.gov.br/defesa-civil/previsao-do-tempo-para-domingo-06-em-sp-instabilidades-atmosfericas-continuam/",
           "fonte": "Defesa Civil do Estado de São Paulo (Agência SP)",
-          "tipo": "oficial",
-          "novo": true
-        },
-        {
-          "data": "2026-12-05",
-          "titulo": "Inmet: aviso laranja de tempestade no Vale em 06/12",
-          "url": "https://apiprevmet3.inmet.gov.br/aviso/getByID/56603",
-          "fonte": "Inmet",
           "tipo": "oficial"
         },
         {
@@ -3578,13 +3594,6 @@
           "titulo": "Painel de alertas de risco geo-hidrológico em vigor",
           "url": "https://painelalertas.cemaden.gov.br/",
           "fonte": "Cemaden",
-          "tipo": "oficial"
-        },
-        {
-          "data": "2026-12-04",
-          "titulo": "Defesa Civil do Estado e Fundo Social mobilizam ajuda humanitária para Guarulhos e Canas após fortes chuvas",
-          "url": "https://www.agenciasp.sp.gov.br/defesa-civil/defesa-civil-do-estado-e-fundo-social-mobilizam-ajuda-humanitaria-para-guarulhos-e-canas-apos-fortes-chuvas/",
-          "fonte": "Defesa Civil do Estado de São Paulo (Agência SP)",
           "tipo": "oficial"
         }
       ]
