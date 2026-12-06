@@ -32,6 +32,7 @@ PY
 sed "s/__VERSAO__/$(date +%Y%m%d%H%M%S)/" pwa/sw.js > dist/sw.js
 # Imagem de compartilhamento com o nível do dia; a versão na URL força as redes a buscarem a nova.
 python3 -I og/og.py data.json dist/og.jpg
+python3 -I og/selo.py dist/og.jpg   # selo "Coder Studio" (fonte: ~/Documents/familia/selo.py)
 python3 -I - <<'EOF'
 import json
 from pathlib import Path
@@ -44,7 +45,7 @@ titulo = f"Nível do dia: {nivel} · Monitor de Prontidão Civil"
 for tag in ("og:title", "twitter:title"):
     attr = "property" if tag.startswith("og") else "name"
     s = s.replace(f'{attr}="{tag}" content="Monitor de Prontidão Civil"', f'{attr}="{tag}" content="{titulo}"')
-s = s.replace("/og.jpg\"", f"/og.jpg?v={dia['data']}\"")
+s = s.replace("/og.jpg\"", f"/og.jpg?v={dia['data']}s\"")
 s = s.replace('property="og:description" content="', 'property="og:description" content="' + dia["motivo"].replace('"', "'")[:180].rsplit(" ", 1)[0] + "… ", 1) if len(dia["motivo"]) > 180 else s.replace('property="og:description" content="', 'property="og:description" content="' + dia["motivo"].replace('"', "'") + " ", 1)
 # Placa do dia já preenchida no HTML: o texto aparece na primeira pintura, sem esperar o JavaScript.
 import html as H
