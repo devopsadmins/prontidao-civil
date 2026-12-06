@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Política de privacidade · Monitor de Prontidão Civil</title>
+<meta name="description" content="Que dados o Monitor de Prontidão Civil recebe de quem visita o site, para quê e como pedir acesso ou exclusão.">
+<link rel="canonical" href="https://prontidao.coderstudio.club/privacidade.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Monitor de Prontidão Civil">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Política de privacidade do Monitor de Prontidão Civil">
+<meta property="og:description" content="Que dados o site recebe, para quê e como pedir acesso ou exclusão.">
+<meta property="og:url" content="https://prontidao.coderstudio.club/privacidade.html">
+<meta property="og:image" content="https://prontidao.coderstudio.club/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#0d141b">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..800&family=Public+Sans:wght@400;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Mesmas cores, letras e topo/rodapé da página principal (index.html), numa coluna de leitura. */
+:root {
+  --paper: #f2f4f6; --panel: #ffffff; --ink: #15212c; --muted: #586776; --line: #d3dae1; --accent: #1d4f8a;
+  --verde: #2e8a57; --amarelo: #dda115; --vermelho: #c6372c;
+  --font-display: "Archivo", "Arial Narrow", "Helvetica Neue", Arial, sans-serif;
+  --font-body: "Public Sans", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --paper: #0d141b; --panel: #131d26; --ink: #e5ecf2; --muted: #93a2b1; --line: #26323e; --accent: #6fa8e8;
+    --verde: #45b578; --amarelo: #f0bb37; --vermelho: #ee5b4c; color-scheme: dark; }
+}
+* { box-sizing: border-box; }
+html { padding-top: env(safe-area-inset-top, 0px); padding-bottom: env(safe-area-inset-bottom, 0px); }
+body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--font-body); font-size: 15px; line-height: 1.55; }
+a { color: var(--accent); text-underline-offset: 2px; }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.wrap { max-width: 2400px; margin: 0 auto; padding-left: max(clamp(16px, 3vw, 56px), env(safe-area-inset-left, 0px)); padding-right: max(clamp(16px, 3vw, 56px), env(safe-area-inset-right, 0px)); }
+.eyebrow { font-family: var(--font-mono); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+h1, h2 { font-family: var(--font-display); font-stretch: 75%; text-wrap: balance; margin: 0; line-height: 1.05; }
+h1 { font-size: clamp(32px, 5vw, 48px); font-weight: 800; margin-block: 8px 16px; }
+h2 { font-size: clamp(22px, 2.6vw, 28px); font-weight: 800; margin-bottom: 10px; }
+.top { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding-block: 18px; flex-wrap: wrap; border-bottom: 1px solid var(--line); }
+.brand { font-family: var(--font-display); font-stretch: 70%; font-weight: 800; font-size: 18px; letter-spacing: .02em; text-transform: uppercase; display: flex; align-items: center; gap: 10px; color: var(--ink); text-decoration: none; }
+.brand-mark { width: 22px; height: 22px; display: grid; grid-template-rows: repeat(3, 1fr); gap: 2px; }
+.brand-mark i { display: block; border-radius: 1px; }
+.brand-mark i:nth-child(1) { background: var(--vermelho); }
+.brand-mark i:nth-child(2) { background: var(--amarelo); }
+.brand-mark i:nth-child(3) { background: var(--verde); }
+main { max-width: 74ch; padding-block: 32px 40px; }
+main section { padding-block: 20px; border-top: 1px solid var(--line); }
+main p, main ul { margin: 0 0 10px; }
+main li { margin-bottom: 6px; }
+footer { padding-block: 28px 48px; border-top: 1px solid var(--line); color: var(--muted); font-size: 13px; display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; }
+footer .legal { flex-basis: 100%; font-size: 12px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>Monitor de Prontidão Civil</a>
+    <a class="eyebrow" href="/">Voltar ao monitor</a>
+  </header>
+
+  <main id="conteudo">
+    <div class="eyebrow">Revisada em 06/12/2026</div>
+    <h1>Política de privacidade</h1>
+    <p>O Monitor de Prontidão Civil não tem cadastro, não tem formulário, não mostra anúncios e não vende dados. Esta página diz o que o site recebe de quem o visita, para quê e como pedir acesso, correção ou exclusão, conforme a Lei Geral de Proteção de Dados (Lei nº 13.709/2018).</p>
+    <p>Responsável pelo tratamento: <strong>Sousa Lima Consultoria LTDA</strong>, CNPJ 47.956.626/0001-30, que mantém este site e os demais sites de <a href="https://coderstudio.club">coderstudio.club</a>. Contato para privacidade: <a href="mailto:privacidade@coderstudio.club">privacidade@coderstudio.club</a>.</p>
+
+    <section>
+      <h2>Ao abrir o site</h2>
+      <ul>
+        <li><strong>Hospedagem:</strong> o site é entregue pelo Cloudflare Pages. A Cloudflare recebe o endereço IP e dados técnicos do navegador para entregar as páginas e bloquear ataques.</li>
+        <li><strong>Bibliotecas do mapa e dos gráficos:</strong> o navegador baixa o D3 do cdnjs (Cloudflare) e o TopoJSON do jsDelivr; esses serviços recebem o endereço IP nesse pedido.</li>
+        <li><strong>Fontes tipográficas:</strong> o navegador baixa as letras do Google Fonts, e o Google recebe o endereço IP nesse pedido.</li>
+        <li><strong>Apps da família:</strong> a página lê dados públicos e ícones dos outros sites de coderstudio.club (Monitor de Boatos, Regeneração e Reserva da Casa), mantidos pelo mesmo responsável. Esses sites recebem o endereço IP nesse pedido; nada seu é enviado a eles.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Ao escolher a região dos avisos do Inmet</h2>
+      <p>A faixa de avisos do Inmet pergunta ao próprio site qual região mostrar (Vale do Paraíba, um estado ou o Brasil). Só a sigla escolhida é enviada. O site consulta a API pública do Inmet por conta própria, devolve os avisos e não guarda nada de quem pediu; o Inmet não recebe o seu endereço IP. O boletim falado, quando existe, também vem do próprio site.</p>
+      <p>Não há formulário, login, envio de arquivos nem notificação push, e o site não pede a sua localização.</p>
+    </section>
+
+    <section>
+      <h2>No seu aparelho</h2>
+      <p>O site guarda no navegador, sem dado pessoal: o período escolhido nos gráficos e a região escolhida para os avisos do Inmet (no armazenamento local); uma marca de que o aviso "instale o app" já foi mostrado (no armazenamento local e num cookie de um ano); e, pelo service worker, uma cópia da página, dos dados, dos mapas, das bibliotecas e das fontes para abrir mais rápido e sem internet. Não há cookie de publicidade nem de rastreamento. Apagar os dados do site nas configurações do navegador remove tudo isso.</p>
+    </section>
+
+    <section>
+      <h2>Base legal e compartilhamento</h2>
+      <p>Os dados técnicos da visita são tratados por legítimo interesse, para manter o site no ar e seguro e entregar o que você pediu ao abrir a página. Eles só são compartilhados com os prestadores citados acima (Cloudflare, jsDelivr e Google Fonts) ou por ordem legal.</p>
+    </section>
+
+    <section>
+      <h2>Seus direitos</h2>
+      <p>Você pode pedir confirmação de que tratamos dados seus, acesso, correção, anonimização, exclusão e informação sobre compartilhamento, como prevê o art. 18 da LGPD, pelo e-mail <a href="mailto:privacidade@coderstudio.club">privacidade@coderstudio.club</a>. Respondemos em até 15 dias. Você também pode reclamar à Autoridade Nacional de Proteção de Dados (ANPD).</p>
+      <p>Se esta política mudar, a data no topo da página muda junto.</p>
+    </section>
+  </main>
+
+  <footer>
+    <span>Monitor de Prontidão Civil, um projeto de <a href="https://coderstudio.club">coderstudio.club</a> · <a href="/">voltar ao monitor</a></span>
+    <span class="legal">© 2026 Sousa Lima Consultoria LTDA · CNPJ 47.956.626/0001-30 · <a href="/privacidade.html">Política de privacidade</a></span>
+  </footer>
+</div>
+</body>
+</html>

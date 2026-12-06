@@ -25,10 +25,13 @@ self.addEventListener("fetch", ev => {
   if (url.origin === location.origin && url.pathname.includes("/api/")) return;
   const fresco = req.mode === "navigate" || (url.origin === location.origin && url.pathname.endsWith("/data.json"));
   if (fresco) {
+    // Só a página principal vai para a chave "./"; outras páginas (ex.: privacidade.html) ficam com a própria URL.
+    const base = new URL(self.registration.scope).pathname;
+    const chave = req.mode === "navigate" && (url.pathname === base || url.pathname === base + "index.html") ? "./" : req;
     ev.respondWith(fetch(req).then(r => {
-      if (r.ok) { const copia = r.clone(); caches.open(CACHE).then(c => c.put(req.mode === "navigate" ? "./" : req, copia)); }
+      if (r.ok) { const copia = r.clone(); caches.open(CACHE).then(c => c.put(chave, copia)); }
       return r;
-    }).catch(() => caches.match(req.mode === "navigate" ? "./" : req)));
+    }).catch(() => caches.match(chave).then(hit => hit || caches.match("./"))));
     return;
   }
   ev.respondWith(caches.match(req).then(hit => {
