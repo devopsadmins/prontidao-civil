@@ -1,6 +1,6 @@
 {
   "atualizado": "2026-12-07",
-  "hora": "07:33",
+  "hora": "17:33",
   "criterios": {
     "verde": "Nada novo, ou só repercussão de orientações antigas.",
     "amarelo": "Orientação nova ou ampliada (país novo, prazo maior, lei aprovada), incidente relevante de infraestrutura, ou algo que afete abastecimento ou energia no Brasil.",
@@ -244,8 +244,8 @@
       "data": "2026-12-07",
       "nivel": "amarelo",
       "intensidade": "moderado",
-      "motivo": "O nível segue amarelo porque o solo continua encharcado no Vale do Paraíba e o Inmet mantém avisos amarelos de tempestade em todo o Vale nesta segunda (07/12) e na terça (08/12), com até 50 mm no dia e ventos de 40 a 60 km/h. Na madrugada, a ventania do ciclone extratropical deixou mais de 850 mil clientes sem luz na Grande São Paulo e a Defesa Civil do Estado mandou alerta severo de vento para a região metropolitana; o monitor não encontrou corte generalizado no Vale. O Cemaden não tem alerta de deslizamento em vigor no Vale nem no Litoral Norte. Lá fora, os militares dos EUA admitiram que o F-16 caído perto de Ormuz foi derrubado por fogo amigo e atacaram um navio de gás no Golfo de Omã que tentava furar o bloqueio ao Irã; a maior fabricante de baterias da Coreia do Sul parou as fábricas no mundo por um ciberataque e retomou a produção nesta segunda.",
-      "brasil": "O Inmet mantém aviso amarelo de tempestade em todo o Vale do Paraíba nesta segunda (07/12) e na terça (08/12), com 20 a 30 mm por hora ou até 50 mm no dia, ventos de 40 a 60 km/h e granizo; o aviso laranja do Inmet nesta segunda vale para outras regiões do estado, não para o Vale. Na madrugada desta segunda, o ciclone extratropical que passa pelo Sul trouxe rajadas de vento à Grande São Paulo, e a Defesa Civil do Estado mandou um alerta severo para toda a região metropolitana, com risco alto de queda de árvores. Segundo o mapa da Enel citado pelo Estadão, mais de 853 mil clientes estavam sem luz por volta das 6h48, 382 mil na capital, e Ribeirão Pires ficou 100% sem energia. O monitor não encontrou corte de energia generalizado no Vale. A rodovia Paulo Virgílio (SP-171), entre Guaratinguetá e Cunha, segue com o trecho da queda de barreira de domingo em pare e siga, segundo o DER. O Cemaden não tem alerta em vigor no Vale nem no Litoral Norte e Aparecida continua em situação de emergência. A imprensa fala em um segundo ciclone entre quarta e quinta (09 e 10/12), com alerta no Sul; para o Vale, o Inmet não tem aviso depois de terça. A Defesa Civil orienta não se abrigar sob árvores durante ventania, não atravessar ruas alagadas e ativar os alertas gratuitos pelo SMS 40199 com o CEP. No ciber, nenhum ataque novo a bancos, Pix, energia ou água no Brasil. A orientação de kit de 72 horas da Defesa Civil Nacional não mudou.",
+      "motivo": "O nível segue amarelo porque o solo continua encharcado no Vale do Paraíba e o Inmet mantém avisos amarelos de tempestade em todo o Vale nesta segunda (07/12) e na terça (08/12), com até 50 mm no dia e ventos de 40 a 60 km/h. Na madrugada, a ventania do ciclone extratropical deixou mais de 850 mil clientes sem luz na Grande São Paulo e a Defesa Civil do Estado mandou alerta severo de vento para a região metropolitana e ativou o Gabinete Especial da Operação El Niño; o monitor não encontrou corte generalizado no Vale. Desde a manhã, o Cemaden tem dois alertas moderados em Campos do Jordão, um de deslizamento e outro de cheia, e o Inmet acrescentou aviso amarelo de tempestade no Vale também para quarta (09/12). Lá fora, os militares dos EUA admitiram que o F-16 caído perto de Ormuz foi derrubado por fogo amigo e atacaram um navio de gás no Golfo de Omã que tentava furar o bloqueio ao Irã; a maior fabricante de baterias da Coreia do Sul parou as fábricas no mundo por um ciberataque e retomou a produção nesta segunda.",
+      "brasil": "O Inmet mantém aviso amarelo de tempestade em todo o Vale do Paraíba nesta segunda (07/12) e na terça (08/12), com 20 a 30 mm por hora ou até 50 mm no dia, ventos de 40 a 60 km/h e granizo; o aviso laranja do Inmet nesta segunda vale para outras regiões do estado, não para o Vale. Na madrugada desta segunda, o ciclone extratropical que passa pelo Sul trouxe rajadas de vento à Grande São Paulo, e a Defesa Civil do Estado mandou um alerta severo para toda a região metropolitana, com risco alto de queda de árvores, e ativou o Gabinete Especial da Operação El Niño; até as 6h52 a Defesa Civil e os Bombeiros registravam uma morte em Tarumã, no oeste do estado, e seis feridos. Segundo o mapa da Enel citado pelo Estadão, mais de 853 mil clientes estavam sem luz por volta das 6h48, 382 mil na capital, e Ribeirão Pires ficou 100% sem energia. O monitor não encontrou corte de energia generalizado no Vale. A rodovia Paulo Virgílio (SP-171), entre Guaratinguetá e Cunha, segue com o trecho da queda de barreira de domingo em pare e siga, segundo o DER. Desde as 10h25 desta segunda, o Cemaden tem alerta moderado de deslizamento e alerta moderado de cheia em Campos do Jordão, na Serra da Mantiqueira, e Aparecida continua em situação de emergência. A imprensa fala em um segundo ciclone entre quarta e quinta (09 e 10/12), com alerta no Sul; para o Vale, o Inmet já tem aviso amarelo de tempestade também na quarta (09/12). A Defesa Civil orienta não se abrigar sob árvores durante ventania, não atravessar ruas alagadas e ativar os alertas gratuitos pelo SMS 40199 com o CEP. No ciber, nenhum ataque novo a bancos, Pix, energia ou água no Brasil. A orientação de kit de 72 horas da Defesa Civil Nacional não mudou.",
       "guerra": "alta",
       "ciber": "alta"
     }
@@ -3626,25 +3626,34 @@
       "nome": "Deslizamento e cheia",
       "pergunta": "Alertas do Cemaden e o rio Paraíba do Sul",
       "nivel": "amarelo",
-      "valor": "Nenhum alerta do Cemaden em vigor no Vale e no Litoral Norte (15 no estado). O Inmet tem aviso amarelo de tempestade no Vale nesta segunda (07/12) e na terça (08/12).",
-      "resumo": "O Cemaden não tem alerta de deslizamento em vigor no Vale nem no Litoral Norte. O indicador segue em amarelo porque o solo continua encharcado e o Inmet mantém avisos amarelos de tempestade no Vale até terça (08/12). O trecho da rodovia Paulo Virgílio (SP-171) atingido pela queda de barreira de domingo segue em pare e siga, e não há alerta de cheia do rio Paraíba do Sul.",
+      "valor": "Dois alertas moderados do Cemaden no Vale, em Campos do Jordão (deslizamento e cheia), desde a manhã de 07/12. O Inmet tem aviso amarelo no Vale nesta segunda (07/12), na terça (08/12) e na quarta (09/12).",
+      "resumo": "Desde as 10h25 desta segunda (07/12), o Cemaden tem alerta moderado de deslizamento e alerta moderado de cheia em Campos do Jordão, na Serra da Mantiqueira. O indicador segue em amarelo, com o solo encharcado e avisos amarelos de chuva forte do Inmet no Vale até quarta (09/12). O trecho da rodovia Paulo Virgílio (SP-171) atingido pela queda de barreira de domingo segue em pare e siga, e não há alerta de cheia do rio Paraíba do Sul.",
       "casa": "Quem mora em encosta ou beira de córrego: mochila pronta e o alerta por SMS ativo (CEP para 40199).",
       "atualizado": "2026-12-07",
       "eventos": [
         {
           "data": "2026-12-07",
-          "titulo": "Inmet: aviso amarelo de tempestade no Vale em 07/12",
-          "url": "https://apiprevmet3.inmet.gov.br/aviso/getByID/56614",
+          "titulo": "Cemaden: alertas moderados de deslizamento e de cheia em Campos do Jordão",
+          "url": "https://painelalertas.cemaden.gov.br/",
+          "fonte": "Cemaden",
+          "tipo": "oficial",
+          "novo": true
+        },
+        {
+          "data": "2026-12-07",
+          "titulo": "Inmet: aviso amarelo de tempestade no Vale em 09/12",
+          "url": "https://apiprevmet3.inmet.gov.br/aviso/getByID/56628",
           "fonte": "Inmet",
           "tipo": "oficial",
           "novo": true
         },
         {
-          "data": "2026-12-06",
-          "titulo": "Inmet: aviso amarelo de chuvas intensas no Vale em 06/12",
-          "url": "https://apiprevmet3.inmet.gov.br/aviso/getByID/56620",
+          "data": "2026-12-07",
+          "titulo": "Inmet: aviso amarelo de chuvas intensas no Vale em 07/12",
+          "url": "https://apiprevmet3.inmet.gov.br/aviso/getByID/56622",
           "fonte": "Inmet",
-          "tipo": "oficial"
+          "tipo": "oficial",
+          "novo": true
         },
         {
           "data": "2026-12-06",
@@ -3673,13 +3682,6 @@
           "url": "https://www.agenciasp.sp.gov.br/defesa-civil/temperaturas-amenas-e-chuvas-persistentes-marcam-o-primeiro-fim-de-semana-de-dezembro-em-sao-paulo-2/",
           "fonte": "Defesa Civil do Estado de São Paulo (Agência SP)",
           "tipo": "oficial"
-        },
-        {
-          "data": "2026-12-04",
-          "titulo": "Painel de alertas de risco geo-hidrológico em vigor",
-          "url": "https://painelalertas.cemaden.gov.br/",
-          "fonte": "Cemaden",
-          "tipo": "oficial"
         }
       ]
     },
@@ -3688,7 +3690,7 @@
       "nome": "Energia",
       "pergunta": "Reservatórios, bandeira tarifária e apagões",
       "nivel": "amarelo",
-      "valor": "Reservatórios do Sudeste e Centro-Oeste em 58,4% (05/12), subindo 1,4 ponto em 7 dias. Mais de 853 mil clientes sem luz na Grande SP na manhã de 07/12 (Enel). Bandeira verde em dezembro.",
+      "valor": "Reservatórios do Sudeste e Centro-Oeste em 58,8% (06/12), subindo 1,6 ponto em 7 dias. Mais de 853 mil clientes sem luz na Grande SP na manhã de 07/12 (Enel). Bandeira verde em dezembro.",
       "resumo": "As hidrelétricas do Sudeste estão enchendo com a chuva e não há risco de racionamento. O indicador passa a amarelo pela rede de distribuição: na madrugada desta segunda (07/12), as rajadas do ciclone extratropical derrubaram árvores e fios e deixaram mais de 853 mil clientes sem luz na Grande São Paulo, com alerta severo de vento da Defesa Civil do Estado. O monitor não encontrou corte generalizado no Vale do Paraíba.",
       "casa": "Lanterna, carregador portátil carregado e geladeira fechada ao máximo se a luz cair por temporal.",
       "atualizado": "2026-12-07",
@@ -3702,7 +3704,15 @@
           "novo": true
         },
         {
-          "data": "2026-12-05",
+          "data": "2026-12-07",
+          "titulo": "Defesa Civil de SP emite 27 alertas e aciona o Gabinete Especial da Operação El Niño",
+          "url": "https://www.agenciasp.sp.gov.br/defesa-civil/defesa-civil-de-sp-emite-27-alertas-e-coloca-capital-e-regiao-metropolitana-em-atencao-para-ventos-fortes/",
+          "fonte": "Defesa Civil do Estado de São Paulo (Agência SP)",
+          "tipo": "oficial",
+          "novo": true
+        },
+        {
+          "data": "2026-12-06",
           "titulo": "Energia armazenada nos reservatórios por subsistema",
           "url": "https://www.ons.org.br/paginas/energia-agora/reservatorios",
           "fonte": "ONS",
