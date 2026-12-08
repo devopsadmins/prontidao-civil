@@ -1,6 +1,6 @@
 {
   "atualizado": "2026-12-08",
-  "hora": "06:03",
+  "hora": "17:32",
   "criterios": {
     "verde": "Nada novo, ou só repercussão de orientações antigas.",
     "amarelo": "Orientação nova ou ampliada (país novo, prazo maior, lei aprovada), incidente relevante de infraestrutura, ou algo que afete abastecimento ou energia no Brasil.",
@@ -253,8 +253,8 @@
       "data": "2026-12-08",
       "nivel": "amarelo",
       "intensidade": "moderado",
-      "motivo": "O nível segue amarelo porque o solo continua encharcado no Vale do Paraíba e o Inmet mantém aviso amarelo de tempestade em todo o Vale nesta terça (08/12) e na quarta (09/12), com até 50 mm no dia e ventos de 40 a 60 km/h. A Defesa Civil do Estado prevê chuva entre terça e quinta (08 a 10/12), mais isolada nesta terça, e mantém o Gabinete Especial da Operação El Niño mobilizado; para a região de São José dos Campos, a previsão é de menos de 40 mm no período. O Cemaden segue com dois alertas moderados em Campos do Jordão, de deslizamento e de cheia. Lá fora, o operador dos portos da África do Sul e a maior rede de supermercados da Austrália tiraram sistemas do ar por ciberataques, e o Pentágono preparou uma ordem para suspender a ajuda à Ucrânia se o governo dos EUA parar por falta de orçamento depois de sexta (11/12).",
-      "brasil": "O Inmet mantém aviso amarelo de tempestade em todo o Vale do Paraíba nesta terça (08/12) e na quarta (09/12), com 20 a 30 mm por hora ou até 50 mm no dia, ventos de 40 a 60 km/h e granizo; não há aviso laranja para o Vale. A Defesa Civil do Estado alerta para chuva entre terça e quinta (08 a 10/12) e mantém mobilizado o Gabinete Especial da Operação El Niño. Nesta terça, as pancadas devem ser mais isoladas, porque o cavado meteorológico se afasta; na quarta, o calor tende a reforçar os temporais, sobretudo no oeste paulista. A previsão é de 40 a 65 mm na capital, na Grande São Paulo, na Baixada Santista e na região de Campinas, onde rios transbordaram e o solo está saturado, e de menos de 40 mm na região de São José dos Campos. Mesmo chuva fraca ou moderada pode causar deslizamento onde o solo está encharcado. O Cemaden mantém alerta moderado de deslizamento e de cheia em Campos do Jordão, na Serra da Mantiqueira, e Aparecida continua em situação de emergência. Na madrugada de segunda (07/12), a ventania do ciclone deixou mais de 850 mil clientes sem luz na Grande São Paulo; o monitor não encontrou corte de energia generalizado no Vale. A Defesa Civil orienta não atravessar ruas alagadas, deixar o local ao ver rachaduras ou água barrenta na encosta e ativar os alertas gratuitos pelo SMS 40199 com o CEP. No ciber, nenhum ataque novo a bancos, Pix, energia ou água no Brasil; o Pix bateu recorde de transações na sexta (04/12) e funciona normalmente. A orientação de kit de 72 horas da Defesa Civil Nacional não mudou.",
+      "motivo": "O nível segue amarelo porque o solo continua encharcado no Vale do Paraíba e o Inmet mantém aviso amarelo de tempestade em todo o Vale nesta terça (08/12), e agora também na quarta, na quinta e na sexta (09 a 11/12), com até 50 mm no dia e ventos de 40 a 60 km/h, sem aviso laranja. Em Guaratinguetá, a Defesa Civil retirou cinco famílias das suas residências por causa de uma erosão às margens do Ribeirão dos Motas, e o governo federal reconheceu a situação de emergência em Aparecida. O Cemaden segue com dois alertas moderados em Campos do Jordão, de deslizamento e de cheia. Lá fora, o operador dos portos da África do Sul e a maior rede de supermercados da Austrália tiraram sistemas do ar por ciberataques, e o Pentágono preparou uma ordem para suspender a ajuda à Ucrânia se o governo dos EUA parar por falta de orçamento depois de sexta (11/12).",
+      "brasil": "O Inmet mantém aviso amarelo de tempestade em todo o Vale do Paraíba nesta terça (08/12) e o estendeu para quarta, quinta e sexta (09 a 11/12), com 20 a 30 mm por hora ou até 50 mm no dia, ventos de 40 a 60 km/h e granizo; não há aviso laranja para o Vale. A Defesa Civil do Estado alerta para chuva entre terça e quinta (08 a 10/12) e mantém mobilizado o Gabinete Especial da Operação El Niño. Nesta terça, as pancadas devem ser mais isoladas, porque o cavado meteorológico se afasta; na quarta, o calor tende a reforçar os temporais, sobretudo no oeste paulista. A previsão é de 40 a 65 mm na capital, na Grande São Paulo, na Baixada Santista e na região de Campinas, onde rios transbordaram e o solo está saturado, e de menos de 40 mm na região de São José dos Campos. Mesmo chuva fraca ou moderada pode causar deslizamento onde o solo está encharcado. O Cemaden mantém alerta moderado de deslizamento e de cheia em Campos do Jordão, na Serra da Mantiqueira, e Aparecida continua em situação de emergência, agora reconhecida pelo governo federal em portaria publicada na segunda (07/12), o que permite à prefeitura pedir recursos da Defesa Civil Nacional. Em Campos do Jordão, a chuva de segunda causou alagamentos e cerca de dez quedas de barreira e de árvores, sem vítimas, segundo a Defesa Civil municipal; em Guaratinguetá, cinco famílias do Jardim Tamandaré deixaram suas residências de forma preventiva por uma erosão no Ribeirão dos Motas e vão receber aluguel social. Na madrugada de segunda (07/12), a ventania do ciclone deixou mais de 850 mil clientes sem luz na Grande São Paulo; o monitor não encontrou corte de energia generalizado no Vale. A Defesa Civil orienta não atravessar ruas alagadas, deixar o local ao ver rachaduras ou água barrenta na encosta e ativar os alertas gratuitos pelo SMS 40199 com o CEP. No ciber, nenhum ataque novo a bancos, Pix, energia ou água no Brasil; o Pix bateu recorde de transações na sexta (04/12) e funciona normalmente. A orientação de kit de 72 horas da Defesa Civil Nacional não mudou.",
       "guerra": "alta",
       "ciber": "alta"
     }
@@ -2600,6 +2600,54 @@
   "ciber_resumo": "Muitos ataques nas últimas semanas: o maior roubo de cripto já registrado (Binance, atribuído pelo FBI à Coreia do Norte) e geladeiras de supermercados aquecidas à distância em pelo menos 11 países da Europa, com a 1ª onda atribuída pela França ao IRGC iraniano. Em 17/11, a Equinor, maior fornecedora de gás da Europa, informou um ciberataque em curso contra parte dos seus sistemas de TI, sem efeito na produção segundo a imprensa. No Brasil, o Porto de Santos ficou sem sistemas de TI desde 06/11, mas operou normalmente, e a Caixa Vida e Previdência (subsidiária da Caixa, não o banco) revelou o vazamento de nome e CPF de 7,6 milhões de clientes. Em 19/11, a Comissão Europeia informou um ciberataque que deixou sistemas fora do ar por quase dez dias, e o iFood confirmou uma invasão que expôs dados de clientes e entregadores; nos EUA, o FBI investiga uma suspeita de invasão na sua base nacional criminal. Nada derrubou bancos, PIX, energia ou água no Brasil. Em 23/11, o Wall Street Journal revelou que os EUA investigam o Irã por ciberataques contra até 50 navios de energia e carga perigosa. Em 30/11, o banco central de Gana limitou saques em bancos e carteiras de celular depois de ataques ao sistema financeiro; no Japão, a geradora JERA confirmou uma invasão sem efeito conhecido no fornecimento, e a Tchéquia tirou do ar portais do governo. À noite, o governo do Canadá disse que detectou invasão nas suas redes, aparentemente feita com ferramentas de inteligência artificial, e que pode tirar alguns serviços online do ar por precaução. No Reino Unido, um ciberataque deixou fora do ar desde 26/11 os serviços online de aposentadorias e benefícios sociais; em 30/11, o primeiro-ministro disse que o ataque provavelmente foi feito com inteligência artificial, sem indício de roubo de dados. Em 02/12, depois do ataque aos serviços de aposentadoria, o ministro de IA do Reino Unido sugeriu que as pessoas tenham uma segunda conta bancária, como já recomendava o órgão regulador financeiro britânico, para não ficar sem acesso ao dinheiro se um banco sair do ar. No domingo (06/12), a LG Energy Solution, maior fabricante de baterias da Coreia do Sul, parou suas fábricas no mundo depois de um ciberataque e retomou a produção nesta segunda; no Japão, a WHI Holdings adiou a maior estreia na bolsa do ano depois de ter dados roubados. Na sexta (04/12), a Transnet, que opera os portos da África do Sul, parou 5 terminais de contêiner por um ciberataque e diz que já se recupera; nesta terça (08/12), a Woolworths, maior rede de supermercados da Austrália, tirou do ar as compras online depois de um novo ataque, com as lojas abertas.",
   "ciber": [
     {
+      "id": "australia-post",
+      "nome": "Vazamento nos Correios da Austrália (Australia Post)",
+      "nivel": "grave",
+      "data": "2026-12-08",
+      "alvo": "Australia Post, serviço postal estatal da Austrália",
+      "ator": "Desconhecido",
+      "atribuicao": "desconhecida",
+      "paises": [
+        "036"
+      ],
+      "resumo": "Nesta terça (08/12), o serviço postal da Austrália anunciou uma invasão descoberta na sexta (04/12) que expôs nome, endereço e e-mail de 5 milhões de clientes e dados mais completos de 335 mil funcionários e ex-funcionários, incluindo salário. Segundo a empresa, não vazaram dados de banco, cartão ou documentos, e as entregas não foram afetadas.",
+      "impacto": "Risco de golpes com os dados vazados. Nenhum efeito no Brasil.",
+      "eventos": [
+        {
+          "data": "2026-12-08",
+          "titulo": "Australian postal service hack impacts 5 million, exposes employee salary and investment data",
+          "url": "https://therecord.media/australia-post-hacked-employee-customer-data-breached",
+          "fonte": "The Record",
+          "tipo": "imprensa",
+          "novo": true
+        }
+      ]
+    },
+    {
+      "id": "agco",
+      "nome": "Fábricas de máquinas agrícolas da AGCO (EUA)",
+      "nivel": "grave",
+      "data": "2026-12-07",
+      "alvo": "PTx, divisão de agricultura de precisão da AGCO, fabricante de tratores e colheitadeiras",
+      "ator": "Desconhecido",
+      "atribuicao": "desconhecida",
+      "paises": [
+        "840"
+      ],
+      "resumo": "Em aviso ao regulador da bolsa dos EUA na segunda (07/12), a AGCO disse que um ciberataque de 15/11 atingiu os sistemas de negócio e de produção da PTx. Algumas fábricas da divisão estão paradas, parte dos pedidos não pode ser entregue e não há prazo para a volta. A empresa diz que o ataque ficou contido nessa divisão.",
+      "impacto": "Atraso na entrega de equipamentos agrícolas de precisão. Nenhum efeito confirmado no Brasil.",
+      "eventos": [
+        {
+          "data": "2026-12-08",
+          "titulo": "Farm equipment giant AGCO reports business and manufacturing disruption after cyberattack",
+          "url": "https://therecord.media/agco-agriculture-company-ptx-hacked",
+          "fonte": "The Record",
+          "tipo": "imprensa",
+          "novo": true
+        }
+      ]
+    },
+    {
       "id": "transnet",
       "nome": "Terminais de contêiner dos portos da África do Sul (Transnet)",
       "nivel": "grave",
@@ -3692,11 +3740,35 @@
       "nome": "Deslizamento e cheia",
       "pergunta": "Alertas do Cemaden e o rio Paraíba do Sul",
       "nivel": "amarelo",
-      "valor": "Dois alertas moderados do Cemaden no Vale, em Campos do Jordão (deslizamento e cheia), desde a manhã de 07/12. O Inmet tem aviso amarelo de tempestade no Vale nesta terça (08/12) e na quarta (09/12).",
-      "resumo": "O Cemaden mantém desde segunda (07/12) alerta moderado de deslizamento e de cheia em Campos do Jordão, na Serra da Mantiqueira. A Defesa Civil do Estado prevê chuva de terça a quinta (08 a 10/12), com menos de 40 mm na região de São José dos Campos, e lembra que, com o solo encharcado, mesmo chuva fraca pode causar deslizamento. Não há alerta de cheia do rio Paraíba do Sul.",
+      "valor": "Dois alertas moderados do Cemaden no Vale, em Campos do Jordão (deslizamento e cheia), desde a manhã de 07/12. O Inmet tem aviso amarelo de tempestade no Vale todos os dias de 08 a 11/12.",
+      "resumo": "O Cemaden mantém desde segunda (07/12) alerta moderado de deslizamento e de cheia em Campos do Jordão, na Serra da Mantiqueira. Em Guaratinguetá, cinco famílias deixaram suas residências por uma erosão no Ribeirão dos Motas, e o governo federal reconheceu a emergência em Aparecida. A Defesa Civil do Estado lembra que, com o solo encharcado, mesmo chuva fraca pode causar deslizamento; não há alerta de cheia do rio Paraíba do Sul.",
       "casa": "Quem mora em encosta ou beira de córrego: mochila pronta e o alerta por SMS ativo (CEP para 40199).",
       "atualizado": "2026-12-08",
       "eventos": [
+        {
+          "data": "2026-12-08",
+          "titulo": "Inmet: aviso amarelo de tempestade no Vale em 10/12 e em 11/12",
+          "url": "https://apiprevmet3.inmet.gov.br/aviso/getByID/56642",
+          "fonte": "Inmet",
+          "tipo": "oficial",
+          "novo": true
+        },
+        {
+          "data": "2026-12-07",
+          "titulo": "Reconhecida emergência na cidade paulista de Aparecida, castigada por fortes chuvas",
+          "url": "https://www.gov.br/mdr/pt-br/noticias/reconhecida-emergencia-na-cidade-paulista-de-aparecida-castigada-por-fortes-chuvas",
+          "fonte": "Ministério da Integração e do Desenvolvimento Regional",
+          "tipo": "oficial",
+          "novo": true
+        },
+        {
+          "data": "2026-12-08",
+          "titulo": "Erosão no Ribeirão dos Motas tira cinco famílias de casa em Guaratinguetá após as chuvas",
+          "url": "https://www.meon.com.br/noticias/vale-do-paraiba-regiao/erosao-ribeirao-dos-motas-cinco-familias-guaratingueta-chuvas",
+          "fonte": "Meon",
+          "tipo": "imprensa",
+          "novo": true
+        },
         {
           "data": "2026-12-08",
           "titulo": "Defesa Civil alerta para previsão de chuva em São Paulo entre os dias 8 e 10 e mantém Gabinete Especial mobilizado",
