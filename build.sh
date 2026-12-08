@@ -10,8 +10,8 @@ rm -rf dist && mkdir -p dist/geo
   printf '<!doctype html>\n<html lang="pt-BR">\n<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">\n'
   printf '<style>html{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}img{max-width:100%%}</style>\n'
   cat index.html
-  # Web Analytics da zona coderstudio.club (sem cookie). A injeção automática da zona não chega a este host, então vai fixo.
-  printf '\n<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='\''{"token": "25fbcf366b584ef0a76f8c82fffb4bcf"}'\''></script>\n</body>\n</html>\n'
+  # Web Analytics (sem cookie) com o token do site prontidao-civil; o da zona é recusado neste host.
+  printf '\n<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='\''{"token": "7734f519650a4c98abc762f6279c49e8"}'\''></script>\n</body>\n</html>\n'
 } > dist/index.html
 cp data.json dist/
 cp geo/countries-110m.json geo/brasil-uf.json dist/geo/
