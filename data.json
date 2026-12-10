@@ -1356,53 +1356,58 @@
       "classificacao": "muito forte",
       "nivel": "amarelo",
       "desde": "2026-06",
-      "pico": "nov/2026 a jan/2027",
-      "indice": "Niño 3.4 em +2,5 °C (NOAA, 12/11/2026). Setembro ficou em +2,08 °C, o 2º maior desde 1950, atrás só de 1997 (Inmet).",
-      "resumo": "El Niño confirmado em junho de 2026 e ainda se fortalecendo. Na discussão de 12/11, a NOAA dá mais de 79% de chance de El Niño forte a muito forte até janeiro-março de 2027 e cerca de 60% de chance de um evento histórico (+2,5 °C ou mais) entre outubro e janeiro; o enfraquecimento deve começar no início de 2027. O boletim oficial brasileiro de 29/10 classifica a intensidade como muito forte. Em 03/12, a Organização Meteorológica Mundial declarou este El Niño o mais forte desde o início dos registros; novembro ficou mais de 2 °C acima da era pré-industrial, a primeira vez que um mês passa dessa marca (dado provisório), e o pico pode estar a algumas semanas. Próxima NOAA: 10/12.",
+      "pico": "dez/2026 a jan/2027",
+      "indice": "Niño 3.4 em +2,3 °C em novembro, pouco abaixo do mês anterior; no leste do Pacífico, Niño 3 em +3,6 °C e Niño 1+2 em +5,0 °C (NOAA, 10/12/2026). Setembro ficou em +2,08 °C, o 2º maior desde 1950, atrás só de 1997 (Inmet).",
+      "resumo": "El Niño confirmado em junho de 2026. Na discussão de 10/12, a NOAA diz que o El Niño muito forte deve chegar ao pico nos próximos um ou dois meses e depois enfraquecer, e mantém mais de 81% de chance de El Niño forte a muito forte até janeiro-março de 2027; a chance de um evento histórico (+2,5 °C ou mais) caiu para 1 em 4 entre novembro e janeiro, mas a NOAA diz que este El Niño já se compara aos mais fortes. O boletim oficial brasileiro de 29/10 classifica a intensidade como muito forte. Em 03/12, a Organização Meteorológica Mundial declarou este El Niño o mais forte desde o início dos registros, e novembro ficou mais de 2 °C acima da era pré-industrial (dado provisório).",
       "impacto": "Chuva acima da média no Sul (enchentes no RS e em SC, lavouras de trigo prejudicadas) e em partes do Sudeste e do Centro-Oeste; seca no Norte e em áreas do Nordeste, com risco de fogo; temperatura acima do normal em quase todo o país de novembro a janeiro. No Vale do Paraíba, chuva acima da média e risco maior de cheia no Paraíba do Sul em janeiro.",
       "eventos": [
+        {
+          "data": "2026-12-10",
+          "titulo": "Discussão ENSO: El Niño muito forte perto do pico, mais de 81% de chance de forte a muito forte até jan-mar/2027",
+          "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml",
+          "fonte": "NOAA Climate Prediction Center",
+          "tipo": "oficial",
+          "novo": true
+        },
         {
           "data": "2026-12-03",
           "titulo": "OMM declara o El Niño atual o mais forte já registrado; novembro passa de 2 °C acima da era pré-industrial",
           "url": "https://www.bbc.co.uk/news/articles/cklyexwdev96o",
           "fonte": "BBC",
           "tipo": "imprensa",
-          "novo": true
-        },
-        {
-          "data": "2026-11-12",
-          "titulo": "Discussão ENSO: Niño 3.4 em +2,5 °C e ~60% de chance de evento histórico",
-          "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml",
-          "fonte": "NOAA Climate Prediction Center",
-          "tipo": "oficial"
+          "novo": false
         },
         {
           "data": "2026-10-29",
           "titulo": "Painel El Niño, boletim nº 5: intensidade muito forte a partir de novembro",
           "url": "https://portal.inmet.gov.br/noticias/painel-el-nino-boletim-de-outubro-e-divulgado",
           "fonte": "Inmet (Painel El Niño)",
-          "tipo": "oficial"
+          "tipo": "oficial",
+          "novo": false
         },
         {
           "data": "2026-10-29",
           "titulo": "Painel El Niño nº 5 completo (PDF): previsão por estado, rios, reservatórios e fogo",
           "url": "https://portal.inmet.gov.br/uploads/notastecnicas/Painel-El-Ni%C3%B1o-5-edi%C3%A7%C3%A3o1.pdf",
           "fonte": "Inmet, Inpe, Cemaden, ANA, SGB, Censipam",
-          "tipo": "oficial"
+          "tipo": "oficial",
+          "novo": false
         },
         {
           "data": "2005-01-01",
           "titulo": "Efeitos típicos do El Niño de dezembro a fevereiro (padrão de referência)",
           "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/ensocycle/elninosfc.shtml",
           "fonte": "NOAA Climate Prediction Center",
-          "tipo": "oficial"
+          "tipo": "oficial",
+          "novo": false
         },
         {
           "data": "2026-10-01",
           "titulo": "Boletim nº 4: 95% de chance de El Niño muito forte e seca no Norte e Nordeste",
           "url": "https://www.cnnbrasil.com.br/nacional/brasil/novo-boletim-sobre-o-el-nino-alerta-para-extremos-de-seca-e-chuva-no-brasil/",
           "fonte": "CNN Brasil",
-          "tipo": "imprensa"
+          "tipo": "imprensa",
+          "novo": false
         }
       ],
       "nota_mapa": "Mapa: padrão típico de dezembro a fevereiro em anos de El Niño (NOAA) e boletim oficial brasileiro para o Brasil. É tendência, não previsão garantida: cada El Niño é diferente.",
