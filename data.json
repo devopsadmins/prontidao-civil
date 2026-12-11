@@ -1,6 +1,6 @@
 {
-  "atualizado": "2026-12-10",
-  "hora": "17:33",
+  "atualizado": "2026-12-11",
+  "hora": "06:02",
   "criterios": {
     "verde": "Nada novo, ou só repercussão de orientações antigas.",
     "amarelo": "Orientação nova ou ampliada (país novo, prazo maior, lei aprovada), incidente relevante de infraestrutura, ou algo que afete abastecimento ou energia no Brasil.",
@@ -273,6 +273,15 @@
       "intensidade": "moderado",
       "motivo": "O nível segue amarelo porque o solo continua encharcado no Vale do Paraíba depois do aviso laranja de tempestade do Inmet nesta quinta (10/12), e o Inmet já estendeu o aviso amarelo de tempestade para o Vale e a capital até segunda (14/12). Nesta quinta, a Defesa Civil do Estado registrou 58 casas atingidas por alagamento em Lorena, com a cabeceira de uma ponte afundada e interditada, e um resgate de carro ilhado em Taubaté. O alerta moderado do Cemaden em São José dos Campos foi encerrado. Não há falta de energia, água ou combustível no Vale, e o governo prorrogou até 31/12 a isenção de impostos federais sobre gasolina e etanol. A dengue segue no nível 3 de 4 em São José dos Campos. Lá fora, o Ormuz segue fechado e Gadi Eisenkot venceu o voto de confiança e tomou posse como primeiro-ministro de Israel no lugar de Netanyahu.",
       "brasil": "O Inmet teve aviso laranja de tempestade em todo o Vale do Paraíba, no Litoral Norte e na capital nesta quinta (10/12) e já publicou avisos amarelos de tempestade para a região de sexta a segunda (11 a 14/12), com até 50 mm no dia, ventos de 40 a 60 km/h e granizo. Segundo a Defesa Civil do Estado, a chuva desta quinta atingiu 58 casas em quatro bairros de Lorena, onde a cabeceira de uma ponte na Avenida Passos afundou e foi interditada; em Taubaté, os bombeiros resgataram uma mulher e uma criança de um carro parado num alagamento na Avenida Independência, e o túnel do Estoril ficou alagado por um tempo. O Governo de SP mantém o gabinete de crise, decretou emergência em dez cidades da região de Campinas, onde há 402 desabrigados e 1.290 desalojados, e anunciou auxílio de R$ 1 mil por família e R$ 100 milhões em crédito. O alerta moderado do Cemaden em São José dos Campos foi encerrado e não há alerta do Cemaden no Vale nesta tarde. Aparecida segue em situação de emergência e, em Guaratinguetá, cinco famílias seguem fora de suas residências pela erosão no Ribeirão dos Motas. Em São José dos Campos, a dengue segue no nível 3 de 4 no InfoDengue. O governo federal prorrogou por decreto, até 31/12, a isenção de PIS, Cofins e Cide sobre a gasolina e de PIS e Cofins sobre o etanol, que tinha vencido na quarta. O Copom manteve a Selic em 13,75% ao ano. No ciber, nenhum ataque novo a bancos, Pix, energia ou água no Brasil. A orientação de kit de 72 horas da Defesa Civil Nacional não mudou. A Defesa Civil orienta não atravessar ruas alagadas, ficar longe de rios e córregos, deixar o local ao ver rachaduras ou água barrenta na encosta e ativar os alertas gratuitos pelo SMS 40199 com o CEP.",
+      "guerra": "alta",
+      "ciber": "alta"
+    },
+    {
+      "data": "2026-12-11",
+      "nivel": "amarelo",
+      "intensidade": "moderado",
+      "motivo": "O nível segue amarelo porque o solo continua encharcado no Vale do Paraíba depois do aviso laranja de tempestade do Inmet de quinta (10/12), e o Inmet mantém aviso amarelo de tempestade para o Vale e a capital de sexta a segunda (11 a 14/12). Para esta sexta, a Defesa Civil do Estado deixou todas as regiões paulistas em atenção para temporais isolados, com raios, vento e granizo. Não há alerta do Cemaden no Vale nesta manhã, nem falta de energia, água ou combustível. A dengue segue no nível 3 de 4 em São José dos Campos. Lá fora, o Ormuz segue fechado, a Câmara dos EUA aprovou de novo uma resolução para encerrar a participação americana na guerra com o Irã e o prazo do orçamento do governo americano termina nesta sexta à meia-noite.",
+      "brasil": "O Inmet mantém avisos amarelos de tempestade para todo o Vale do Paraíba, o Litoral Norte e a capital de sexta a segunda (11 a 14/12), com até 50 mm no dia, ventos de 40 a 60 km/h e granizo. Segundo a Defesa Civil do Estado, um cavado meteorológico mantém áreas de instabilidade em todo o estado nesta sexta (11/12), com pancadas isoladas de chuva moderada a forte, e todas as regiões ficam em atenção. O Vale ainda se recupera da chuva de quinta, que atingiu 58 casas em Lorena e interditou uma ponte na cidade. O Governo de SP mantém o gabinete de crise e a ajuda às dez cidades em emergência na região de Campinas. O Cemaden não tem alerta no Vale nesta manhã. Aparecida segue em situação de emergência e, em Guaratinguetá, cinco famílias seguem fora de suas residências pela erosão no Ribeirão dos Motas. Em São José dos Campos, a dengue segue no nível 3 de 4 no InfoDengue. Os reservatórios das hidrelétricas do Sudeste chegaram a 60%. A isenção federal sobre gasolina e etanol vale até 31/12. No ciber, nenhum ataque novo a bancos, Pix, energia ou água no Brasil. A orientação de kit de 72 horas da Defesa Civil Nacional não mudou. A Defesa Civil orienta não atravessar ruas alagadas, ficar longe de rios e córregos, deixar o local ao ver rachaduras ou água barrenta na encosta e ativar os alertas gratuitos pelo SMS 40199 com o CEP.",
       "guerra": "alta",
       "ciber": "alta"
     }
@@ -632,16 +641,24 @@
         "422"
       ],
       "desde": "2026-02-28",
-      "resumo": "Guerra iniciada em 28/02/2026. O Estreito de Ormuz, por onde passava cerca de 1/5 do petróleo e do gás do mundo, segue fechado, com cerca de 5% do tráfego de antes da guerra (petroleiros em 3%). Os EUA atacaram a ilha de Qeshm em 02/11 e alvos perto de Ormuz em 03/11. O Catar propõe um plano para reabrir Ormuz com medidas de confiança; o Irã exige fim do bloqueio e alívio de sanções antes. Trump ainda não decidiu entre novo ataque, acordo ou mais pressão; o vice Vance defende acordo. Em 08/11, dois mísseis balísticos dos houthis miraram o distrito financeiro de Riad e destroços atingiram uma torre da Aramco. Em 08/11, Trump disse que nova guerra é \"altamente improvável\" se o Irã fechar acordo nuclear e reabrir Ormuz; o premiê do Catar vai à Casa Branca em 09/11 e a janela da proposta iraniana fecha em 11/11. O CENTCOM criou a Força-Tarefa Iron Gate e um drone atingiu o campo de gás Khor Mor, no Iraque. Em 09/11, o oleoduto Leste-Oeste da Arábia Saudita, rota que desvia de Ormuz, foi atingido na região de Medina (incêndio limitado, operação mantida, segundo a imprensa estatal saudita), e há notícias de um possível acordo preliminar para reduzir o enriquecimento de urânio do Irã, ainda sem confirmação oficial. No mesmo dia, a França atribuiu ao IRGC iraniano a 1ª onda de ataques às geladeiras de supermercados. Em 10/11, depois de falar com o premiê do Catar, Trump disse que a guerra está \"efetivamente encerrada\" do ponto de vista militar e que novos ataques são altamente improváveis enquanto a negociação avança. Ormuz segue fechado: a Guarda Revolucionária diz que mais dois petroleiros pegaram fogo no estreito (a 3ª alegação em uma semana, sem confirmação dos EUA). O Irã anunciou o fim do limite de 2.000 km para seus mísseis, e os EUA tiraram aviões-tanque da base de RAF Mildenhall, no Reino Unido, por causa de uma ameaça iraniana. Em 11/11, o Irã negou que esteja negociando com os EUA e disse que Ormuz só reabre quando sete condições forem cumpridas (entre elas o fim das sanções e do bloqueio naval dos EUA e o fim dos combates em todas as frentes); o secretário de Estado Rubio disse que não há necessidade de retomar grandes operações de combate. A Guarda Revolucionária diz que três petroleiros pegaram fogo em 10/11 (o UKMTO confirmou dois incidentes), e novembro já soma pelo menos 37 ataques a navios na região, o maior total mensal da guerra. Em 15/11, o porta-aviões Theodore Roosevelt chegou ao Golfo, o terceiro dos EUA na região, e o Irã disse ter lançado drones contra um radar dos EUA no Bahrein, que diz ter interceptado o ataque. O Irã chama a rota sul apoiada pelos EUA de \"campo minado de fogo\" e diz que Ormuz só reabre quando suas condições forem aceitas. Em 17/11, o UKMTO informou um petroleiro atingido por projétil não identificado e em chamas; a Marinha do Irã diz que quatro petroleiros bateram em minas no leste do estreito em 24 horas. A negociação indireta via Catar está parada: os EUA não aceitam suspender o bloqueio naval nem tirar sanções. Na noite de 17/11, aviões dos EUA atacaram uma base de mísseis da Guarda Revolucionária na ilha de Qeshm, depois que o Irã lançou drones contra um radar americano no Bahrein. Em 18/11, o Irã disse ter atingido instalações dos EUA na base aérea de Ali Al Salem, no Kuwait; Kuwait e Bahrein dizem ter interceptado os ataques, sem danos ou vítimas informados. Arábia Saudita, Catar e Emirados condenaram o Irã. O petroleiro de gás atingido em 16 e 17/11 perto de Khasab (Omã) foi abandonado; 24 dos 25 tripulantes foram resgatados e um segue desaparecido. Os EUA também ampliaram o bloqueio naval: navios que recebem em alto-mar carga embarcada no Irã passam a ser tratados como tentativa de furar o bloqueio. Trump, Xi Jinping e Putin têm reunião marcada para 19/11 em Shenzhen, na cúpula da APEC, e Trump quer falar da guerra do Irã; os EUA dizem não esperar acordo. Em 19/11, Trump, Xi e Putin se reuniram em Shenzhen, na China; Trump disse que Xi concorda que o petróleo deve passar livre por Ormuz, mas não houve acordo. Entre 12 e 18/11, só 263 navios cruzaram Ormuz, contra cerca de 135 por dia antes da guerra (UKMTO). Cerca de 25 petroleiros foram atingidos em Ormuz e arredores desde 14/11, e em 21/11 o UKMTO confirmou mais dois atingidos por projéteis perto de Khasab (Omã), sem vítimas. Em 21/11, o Irã atacou o Bahrein depois de um ataque dos EUA a um radar na ilha de Hengam; um incêndio atingiu uma instalação industrial civil, sem feridos. O Irã diz ter derrubado mais drones americanos em 22/11 e conversa com mediadores do Catar. Em 22/11, Trump ameaçou afundar petroleiros iranianos que tentarem furar o bloqueio naval dos EUA. Em 23/11, o Irã chamou o bloqueio de agressão militar e disse que vai usar todos os meios para enfrentá-lo, sem detalhar; autoridades iranianas dizem não ter plano concreto de comboio. O UKMTO relatou um incidente com petroleiro no Golfo de Omã envolvendo forças militares. Em 23/11, a Guarda Revolucionária disse que três petroleiros pegaram fogo depois de bater em minas em Ormuz, mesmo com escolta dos EUA (alegação ainda sem confirmação independente), e o Tesouro dos EUA ampliou as sanções contra a rede financeira do Irã. Vance e Rubio se reuniram com o premiê do Catar sobre a negociação travada. Em 24/11, os houthis atingiram pela segunda vez em seis dias a torre do fundo soberano saudita (PIF) em Riad, com 11 feridos, e ameaçaram os portos sauditas do Mar Vermelho. Em 26/11, dois técnicos italianos morreram no Kuwait atingidos por destroços de drones interceptados num posto de vigilância antiaérea; o Kuwait culpa o Irã, que nega e propõe investigação conjunta. No mesmo dia, a Guarda Revolucionária disse que um navio de gás natural liquefeito explodiu ao bater numa mina em Ormuz por usar uma rota não autorizada pelo Irã (alegação ainda sem confirmação independente). Em 01/12, Trump disse que não busca mais acordo com o Irã, e o presidente do Parlamento iraniano, Ghalibaf, ameaçou impedir a exportação de petróleo dos países do Golfo, por navio, porto ou oleoduto, se o bloqueio naval dos EUA continuar. A Guarda Revolucionária diz que três petroleiros bateram em minas ao sair de Ormuz por uma rota que o Irã não autoriza; o Catar diz que segue tentando reabrir a negociação. O Brent subiu mais de US$ 4 e estava perto de US$ 95 na manhã de 02/12. Em 04/12, o petróleo subiu com novos relatos de petroleiros atingidos por minas e depois fechou em queda. Na sexta (04/12), um caça F-16 dos EUA caiu perto de Ormuz, na costa de Omã; o Comando Central dos EUA diz que o piloto foi resgatado em bom estado e que a causa está em investigação. Um oficial dos EUA disse à CBS que o caça provavelmente foi derrubado por um míssil terra-ar; a agência iraniana Mehr diz que foi a defesa aérea do Irã. No mesmo dia, os EUA atingiram mais um barco-drone iraniano que tentava lançar minas no estreito, e o principal responsável pela segurança do Irã disse que as sete condições para reabrir Ormuz não são negociáveis. Os houthis atacaram Riad pela terceira noite seguida. No sábado (05/12), a Guarda Revolucionária disse que cinco petroleiros que usavam rotas não autorizadas e desligaram o rastreamento pegaram fogo depois de explosões no leste do estreito; a agência marítima britânica UKMTO registrou quatro ataques a petroleiros ancorados perto de Fujairah e Dibba, nos Emirados, entre sexta e sábado, com tripulantes levados ao hospital. No Fórum de Doha, o Catar disse que os países do Golfo estão no meio de um conflito que ameaça rotas marítimas, energia e comida, e o chanceler iraniano avisou que o reforço militar dos EUA pode levar a novos combates. Neste domingo (06/12), o Irã divulgou um vídeo que, segundo ele, mostra o barco-drone americano usado para resgatar o piloto do F-16 abatido, apreendido pela Guarda Revolucionária; os EUA dizem que o piloto está estável. Nesta segunda (07/12), os militares dos EUA admitiram que o F-16 caído perto de Ormuz foi derrubado por engano por uma aeronave americana, o que aumenta a pressão sobre o secretário de Defesa, e disseram ter desabilitado no Golfo de Omã o navio de gás M/T Fogas, de bandeira angolana, que tentava furar o bloqueio naval ao Irã. Na noite de terça (08/12), a coalizão liderada pela Arábia Saudita disse que interceptou dois mísseis balísticos dos houthis sobre Riad, e a Kingdom Tower, um dos arranha-céus mais altos da cidade, foi danificada, com pelo menos 13 feridos. Nesta quarta (09/12), o Irã decretou um dia de fechamento de repartições públicas e aulas a distância para poupar combustível, com falta de gás agravada pelos ataques à sua infraestrutura, e conter um surto de gripe; serviços essenciais e bancos designados seguem funcionando. Nesta quinta (10/12), o parlamento de Israel aprovou o governo de Gadi Eisenkot, ex-chefe do Exército, que tomou posse como primeiro-ministro no lugar de Benjamin Netanyahu.",
+      "resumo": "Guerra iniciada em 28/02/2026. O Estreito de Ormuz, por onde passava cerca de 1/5 do petróleo e do gás do mundo, segue fechado, com cerca de 5% do tráfego de antes da guerra (petroleiros em 3%). Os EUA atacaram a ilha de Qeshm em 02/11 e alvos perto de Ormuz em 03/11. O Catar propõe um plano para reabrir Ormuz com medidas de confiança; o Irã exige fim do bloqueio e alívio de sanções antes. Trump ainda não decidiu entre novo ataque, acordo ou mais pressão; o vice Vance defende acordo. Em 08/11, dois mísseis balísticos dos houthis miraram o distrito financeiro de Riad e destroços atingiram uma torre da Aramco. Em 08/11, Trump disse que nova guerra é \"altamente improvável\" se o Irã fechar acordo nuclear e reabrir Ormuz; o premiê do Catar vai à Casa Branca em 09/11 e a janela da proposta iraniana fecha em 11/11. O CENTCOM criou a Força-Tarefa Iron Gate e um drone atingiu o campo de gás Khor Mor, no Iraque. Em 09/11, o oleoduto Leste-Oeste da Arábia Saudita, rota que desvia de Ormuz, foi atingido na região de Medina (incêndio limitado, operação mantida, segundo a imprensa estatal saudita), e há notícias de um possível acordo preliminar para reduzir o enriquecimento de urânio do Irã, ainda sem confirmação oficial. No mesmo dia, a França atribuiu ao IRGC iraniano a 1ª onda de ataques às geladeiras de supermercados. Em 10/11, depois de falar com o premiê do Catar, Trump disse que a guerra está \"efetivamente encerrada\" do ponto de vista militar e que novos ataques são altamente improváveis enquanto a negociação avança. Ormuz segue fechado: a Guarda Revolucionária diz que mais dois petroleiros pegaram fogo no estreito (a 3ª alegação em uma semana, sem confirmação dos EUA). O Irã anunciou o fim do limite de 2.000 km para seus mísseis, e os EUA tiraram aviões-tanque da base de RAF Mildenhall, no Reino Unido, por causa de uma ameaça iraniana. Em 11/11, o Irã negou que esteja negociando com os EUA e disse que Ormuz só reabre quando sete condições forem cumpridas (entre elas o fim das sanções e do bloqueio naval dos EUA e o fim dos combates em todas as frentes); o secretário de Estado Rubio disse que não há necessidade de retomar grandes operações de combate. A Guarda Revolucionária diz que três petroleiros pegaram fogo em 10/11 (o UKMTO confirmou dois incidentes), e novembro já soma pelo menos 37 ataques a navios na região, o maior total mensal da guerra. Em 15/11, o porta-aviões Theodore Roosevelt chegou ao Golfo, o terceiro dos EUA na região, e o Irã disse ter lançado drones contra um radar dos EUA no Bahrein, que diz ter interceptado o ataque. O Irã chama a rota sul apoiada pelos EUA de \"campo minado de fogo\" e diz que Ormuz só reabre quando suas condições forem aceitas. Em 17/11, o UKMTO informou um petroleiro atingido por projétil não identificado e em chamas; a Marinha do Irã diz que quatro petroleiros bateram em minas no leste do estreito em 24 horas. A negociação indireta via Catar está parada: os EUA não aceitam suspender o bloqueio naval nem tirar sanções. Na noite de 17/11, aviões dos EUA atacaram uma base de mísseis da Guarda Revolucionária na ilha de Qeshm, depois que o Irã lançou drones contra um radar americano no Bahrein. Em 18/11, o Irã disse ter atingido instalações dos EUA na base aérea de Ali Al Salem, no Kuwait; Kuwait e Bahrein dizem ter interceptado os ataques, sem danos ou vítimas informados. Arábia Saudita, Catar e Emirados condenaram o Irã. O petroleiro de gás atingido em 16 e 17/11 perto de Khasab (Omã) foi abandonado; 24 dos 25 tripulantes foram resgatados e um segue desaparecido. Os EUA também ampliaram o bloqueio naval: navios que recebem em alto-mar carga embarcada no Irã passam a ser tratados como tentativa de furar o bloqueio. Trump, Xi Jinping e Putin têm reunião marcada para 19/11 em Shenzhen, na cúpula da APEC, e Trump quer falar da guerra do Irã; os EUA dizem não esperar acordo. Em 19/11, Trump, Xi e Putin se reuniram em Shenzhen, na China; Trump disse que Xi concorda que o petróleo deve passar livre por Ormuz, mas não houve acordo. Entre 12 e 18/11, só 263 navios cruzaram Ormuz, contra cerca de 135 por dia antes da guerra (UKMTO). Cerca de 25 petroleiros foram atingidos em Ormuz e arredores desde 14/11, e em 21/11 o UKMTO confirmou mais dois atingidos por projéteis perto de Khasab (Omã), sem vítimas. Em 21/11, o Irã atacou o Bahrein depois de um ataque dos EUA a um radar na ilha de Hengam; um incêndio atingiu uma instalação industrial civil, sem feridos. O Irã diz ter derrubado mais drones americanos em 22/11 e conversa com mediadores do Catar. Em 22/11, Trump ameaçou afundar petroleiros iranianos que tentarem furar o bloqueio naval dos EUA. Em 23/11, o Irã chamou o bloqueio de agressão militar e disse que vai usar todos os meios para enfrentá-lo, sem detalhar; autoridades iranianas dizem não ter plano concreto de comboio. O UKMTO relatou um incidente com petroleiro no Golfo de Omã envolvendo forças militares. Em 23/11, a Guarda Revolucionária disse que três petroleiros pegaram fogo depois de bater em minas em Ormuz, mesmo com escolta dos EUA (alegação ainda sem confirmação independente), e o Tesouro dos EUA ampliou as sanções contra a rede financeira do Irã. Vance e Rubio se reuniram com o premiê do Catar sobre a negociação travada. Em 24/11, os houthis atingiram pela segunda vez em seis dias a torre do fundo soberano saudita (PIF) em Riad, com 11 feridos, e ameaçaram os portos sauditas do Mar Vermelho. Em 26/11, dois técnicos italianos morreram no Kuwait atingidos por destroços de drones interceptados num posto de vigilância antiaérea; o Kuwait culpa o Irã, que nega e propõe investigação conjunta. No mesmo dia, a Guarda Revolucionária disse que um navio de gás natural liquefeito explodiu ao bater numa mina em Ormuz por usar uma rota não autorizada pelo Irã (alegação ainda sem confirmação independente). Em 01/12, Trump disse que não busca mais acordo com o Irã, e o presidente do Parlamento iraniano, Ghalibaf, ameaçou impedir a exportação de petróleo dos países do Golfo, por navio, porto ou oleoduto, se o bloqueio naval dos EUA continuar. A Guarda Revolucionária diz que três petroleiros bateram em minas ao sair de Ormuz por uma rota que o Irã não autoriza; o Catar diz que segue tentando reabrir a negociação. O Brent subiu mais de US$ 4 e estava perto de US$ 95 na manhã de 02/12. Em 04/12, o petróleo subiu com novos relatos de petroleiros atingidos por minas e depois fechou em queda. Na sexta (04/12), um caça F-16 dos EUA caiu perto de Ormuz, na costa de Omã; o Comando Central dos EUA diz que o piloto foi resgatado em bom estado e que a causa está em investigação. Um oficial dos EUA disse à CBS que o caça provavelmente foi derrubado por um míssil terra-ar; a agência iraniana Mehr diz que foi a defesa aérea do Irã. No mesmo dia, os EUA atingiram mais um barco-drone iraniano que tentava lançar minas no estreito, e o principal responsável pela segurança do Irã disse que as sete condições para reabrir Ormuz não são negociáveis. Os houthis atacaram Riad pela terceira noite seguida. No sábado (05/12), a Guarda Revolucionária disse que cinco petroleiros que usavam rotas não autorizadas e desligaram o rastreamento pegaram fogo depois de explosões no leste do estreito; a agência marítima britânica UKMTO registrou quatro ataques a petroleiros ancorados perto de Fujairah e Dibba, nos Emirados, entre sexta e sábado, com tripulantes levados ao hospital. No Fórum de Doha, o Catar disse que os países do Golfo estão no meio de um conflito que ameaça rotas marítimas, energia e comida, e o chanceler iraniano avisou que o reforço militar dos EUA pode levar a novos combates. Neste domingo (06/12), o Irã divulgou um vídeo que, segundo ele, mostra o barco-drone americano usado para resgatar o piloto do F-16 abatido, apreendido pela Guarda Revolucionária; os EUA dizem que o piloto está estável. Nesta segunda (07/12), os militares dos EUA admitiram que o F-16 caído perto de Ormuz foi derrubado por engano por uma aeronave americana, o que aumenta a pressão sobre o secretário de Defesa, e disseram ter desabilitado no Golfo de Omã o navio de gás M/T Fogas, de bandeira angolana, que tentava furar o bloqueio naval ao Irã. Na noite de terça (08/12), a coalizão liderada pela Arábia Saudita disse que interceptou dois mísseis balísticos dos houthis sobre Riad, e a Kingdom Tower, um dos arranha-céus mais altos da cidade, foi danificada, com pelo menos 13 feridos. Nesta quarta (09/12), o Irã decretou um dia de fechamento de repartições públicas e aulas a distância para poupar combustível, com falta de gás agravada pelos ataques à sua infraestrutura, e conter um surto de gripe; serviços essenciais e bancos designados seguem funcionando. Nesta quinta (10/12), o parlamento de Israel aprovou o governo de Gadi Eisenkot, ex-chefe do Exército, que tomou posse como primeiro-ministro no lugar de Benjamin Netanyahu. Em 10/12, a Câmara dos EUA aprovou por 213 a 208 uma resolução que manda retirar as forças americanas da guerra sem autorização do Congresso; a medida não tem prazo nem corta verba, e uma parecida aprovada em junho pelas duas casas não parou as operações.",
       "impacto": "Petróleo acima de US$ 100 de março até o começo de novembro; em 18/11 o Brent estava perto de US$ 93, com o aumento dos estoques nos EUA segurando o preço apesar da nova troca de ataques. Os EUA liberaram 40 milhões de barris da reserva estratégica e a Agência Internacional de Energia coordena uma liberação de emergência. Enquanto Ormuz não reabrir, o risco no diesel continua. É o conflito que mais pesa no preço do combustível no Brasil; o governo prorrogou até 31/12 a isenção de impostos federais sobre gasolina e etanol.",
       "eventos": [
+        {
+          "data": "2026-12-11",
+          "titulo": "Câmara dos EUA aprova pela 4ª vez resolução para encerrar a guerra com o Irã sem aval do Congresso (213 a 208)",
+          "url": "https://www.aljazeera.com/news/2026/12/11/us-house-votes-again-to-end-war-on-iran-with-support-of-four-republicans",
+          "fonte": "Al Jazeera",
+          "tipo": "imprensa",
+          "novo": true
+        },
         {
           "data": "2026-12-10",
           "titulo": "Gadi Eisenkot vence voto de confiança e substitui Netanyahu como primeiro-ministro de Israel",
           "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm",
           "fonte": "Al Jazeera",
           "tipo": "imprensa",
-          "novo": true
+          "novo": false
         },
         {
           "data": "2026-12-10",
@@ -2700,6 +2717,30 @@
   "ciber_resumo": "Muitos ataques nas últimas semanas: o maior roubo de cripto já registrado (Binance, atribuído pelo FBI à Coreia do Norte) e geladeiras de supermercados aquecidas à distância em pelo menos 11 países da Europa, com a 1ª onda atribuída pela França ao IRGC iraniano. Em 17/11, a Equinor, maior fornecedora de gás da Europa, informou um ciberataque em curso contra parte dos seus sistemas de TI, sem efeito na produção segundo a imprensa. No Brasil, o Porto de Santos ficou sem sistemas de TI desde 06/11, mas operou normalmente, e a Caixa Vida e Previdência (subsidiária da Caixa, não o banco) revelou o vazamento de nome e CPF de 7,6 milhões de clientes. Em 19/11, a Comissão Europeia informou um ciberataque que deixou sistemas fora do ar por quase dez dias, e o iFood confirmou uma invasão que expôs dados de clientes e entregadores; nos EUA, o FBI investiga uma suspeita de invasão na sua base nacional criminal. Nada derrubou bancos, PIX, energia ou água no Brasil. Em 23/11, o Wall Street Journal revelou que os EUA investigam o Irã por ciberataques contra até 50 navios de energia e carga perigosa. Em 30/11, o banco central de Gana limitou saques em bancos e carteiras de celular depois de ataques ao sistema financeiro; no Japão, a geradora JERA confirmou uma invasão sem efeito conhecido no fornecimento, e a Tchéquia tirou do ar portais do governo. À noite, o governo do Canadá disse que detectou invasão nas suas redes, aparentemente feita com ferramentas de inteligência artificial, e que pode tirar alguns serviços online do ar por precaução. No Reino Unido, um ciberataque deixou fora do ar desde 26/11 os serviços online de aposentadorias e benefícios sociais; em 30/11, o primeiro-ministro disse que o ataque provavelmente foi feito com inteligência artificial, sem indício de roubo de dados. Em 02/12, depois do ataque aos serviços de aposentadoria, o ministro de IA do Reino Unido sugeriu que as pessoas tenham uma segunda conta bancária, como já recomendava o órgão regulador financeiro britânico, para não ficar sem acesso ao dinheiro se um banco sair do ar. No domingo (06/12), a LG Energy Solution, maior fabricante de baterias da Coreia do Sul, parou suas fábricas no mundo depois de um ciberataque e retomou a produção nesta segunda; no Japão, a WHI Holdings adiou a maior estreia na bolsa do ano depois de ter dados roubados. Na sexta (04/12), a Transnet, que opera os portos da África do Sul, parou 5 terminais de contêiner por um ciberataque e diz que já se recupera; nesta terça (08/12), a Woolworths, maior rede de supermercados da Austrália, tirou do ar as compras online depois de um novo ataque, com as lojas abertas. Nesta quarta (09/12), um ataque de negação de serviço deixou fora do ar por horas o internet banking do NAB, um dos quatro grandes bancos da Austrália, que diz não haver dados comprometidos.",
   "ciber": [
     {
+      "id": "changi",
+      "nome": "Vazamento no aeroporto de Changi (Singapura)",
+      "nivel": "grave",
+      "data": "2026-12-10",
+      "alvo": "Aeroporto de Changi, em Singapura, um dos mais movimentados da Ásia",
+      "ator": "Desconhecido",
+      "atribuicao": "desconhecida",
+      "paises": [
+        "702"
+      ],
+      "resumo": "O aeroporto informou na quinta (10/12) que invasores acessaram um ambiente de computação em nuvem com sistemas de apoio, detectado em 06/12, e levaram dados de reserva de cerca de 1,7 milhão de passageiros, incluindo dados de passaporte. Segundo o aeroporto, não vazaram dados de cartão ou banco e nenhum sistema crítico foi afetado.",
+      "impacto": "Voos normais. Passageiros devem desconfiar de ligações e e-mails que dizem ser de companhia aérea ou aeroporto. Nenhum efeito no Brasil.",
+      "eventos": [
+        {
+          "data": "2026-12-10",
+          "titulo": "Data of 1.7 million passengers stolen in Singapore Changi airport hack",
+          "url": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o",
+          "fonte": "BBC",
+          "tipo": "imprensa",
+          "novo": true
+        }
+      ]
+    },
+    {
       "id": "nab",
       "nome": "Internet banking do NAB fora do ar (Austrália)",
       "nivel": "grave",
@@ -2719,7 +2760,7 @@
           "url": "https://aapnews.aap.com.au/news/nab-online-services-restored-after-cyber-attack",
           "fonte": "AAP",
           "tipo": "imprensa",
-          "novo": true
+          "novo": false
         }
       ]
     },
@@ -2887,7 +2928,8 @@
           "titulo": "Cyberattack on French bank BRED exposes customer data, disrupts transactions",
           "url": "https://therecord.media/france-cyberattack-bred-breach",
           "fonte": "The Record",
-          "tipo": "imprensa"
+          "tipo": "imprensa",
+          "novo": false
         }
       ]
     },
@@ -2910,7 +2952,8 @@
           "titulo": "CISA says it has responded to 'numerous' attacks using agentic offensive frameworks",
           "url": "https://therecord.media/cisa-says-numerous-attacks-on-govs-artex-cairn-aofs",
           "fonte": "The Record",
-          "tipo": "imprensa"
+          "tipo": "imprensa",
+          "novo": false
         }
       ]
     },
@@ -2933,35 +2976,40 @@
           "titulo": "Sites de aposentadoria e pensão alimentícia voltam ao ar depois do ciberataque",
           "url": "https://www.bbc.co.uk/news/articles/c64gnrgdxex7o",
           "fonte": "BBC",
-          "tipo": "imprensa"
+          "tipo": "imprensa",
+          "novo": false
         },
         {
           "data": "2026-12-02",
           "titulo": "Ministro sugere segunda conta bancária em caso de ciberataque",
           "url": "https://www.bbc.co.uk/news/articles/c9j3k88vmek7o",
           "fonte": "BBC",
-          "tipo": "imprensa"
+          "tipo": "imprensa",
+          "novo": false
         },
         {
           "data": "2026-11-30",
           "titulo": "DWP cyber attack likely carried out using AI, says Burnham",
           "url": "https://www.bbc.co.uk/news/articles/cm0evxd9x850o",
           "fonte": "BBC News",
-          "tipo": "imprensa"
+          "tipo": "imprensa",
+          "novo": false
         },
         {
           "data": "2026-11-29",
           "titulo": "DWP deploys 600 extra staff with services still offline after cyber attack",
           "url": "https://www.bbc.co.uk/news/articles/cxvg275y9de8o",
           "fonte": "BBC News",
-          "tipo": "imprensa"
+          "tipo": "imprensa",
+          "novo": false
         },
         {
           "data": "2026-11-28",
           "titulo": "DWP confirms cyber attack forced it to take pension and benefits systems offline",
           "url": "https://www.bbc.co.uk/news/articles/cmlyeqd14d7qo",
           "fonte": "BBC News",
-          "tipo": "imprensa"
+          "tipo": "imprensa",
+          "novo": false
         }
       ]
     },
@@ -2984,14 +3032,16 @@
           "titulo": "Nota do Escritório do Diretor de Informação do Governo do Canadá sobre atividade de ameaça cibernética",
           "url": "https://www.canada.ca/en/treasury-board-secretariat/news/2026/11/statement-from-the-office-of-the-chief-information-officer-of-the-government-of-canada-on-cyber-threat-activity.html",
           "fonte": "Governo do Canadá (Secretaria do Conselho do Tesouro)",
-          "tipo": "oficial"
+          "tipo": "oficial",
+          "novo": false
         },
         {
           "data": "2026-11-30",
           "titulo": "Canada detects a suspected AI-assisted cyberattack and warns some services may be taken offline",
           "url": "https://wtop.com/world/2026/11/canada-detects-a-suspected-ai-assisted-cyberattack-on-its-networks-and-warns-some-online-services-may-be-taken-offline",
           "fonte": "AP, via WTOP",
-          "tipo": "imprensa"
+          "tipo": "imprensa",
+          "novo": false
         }
       ]
     },
@@ -3014,7 +3064,8 @@
           "titulo": "Ghana limits bank withdrawals over cyber-attack targeting financial system",
           "url": "https://www.bbc.co.uk/news/articles/ckj05e7gzq6go",
           "fonte": "BBC News",
-          "tipo": "imprensa"
+          "tipo": "imprensa",
+          "novo": false
         }
       ]
     },
@@ -3037,7 +3088,8 @@
           "titulo": "Japan’s JERA power company says it was hacked",
           "url": "https://therecord.media/japan-jera-cyberattack-energy",
           "fonte": "The Record",
-          "tipo": "imprensa"
+          "tipo": "imprensa",
+          "novo": false
         }
       ]
     },
@@ -3060,7 +3112,8 @@
           "titulo": "Czechia takes government portals offline after attempted cyberattack",
           "url": "https://therecord.media/czechia-cyberattack-europe-hackers",
           "fonte": "The Record",
-          "tipo": "imprensa"
+          "tipo": "imprensa",
+          "novo": false
         }
       ]
     },
@@ -3094,49 +3147,56 @@
           "titulo": "França não descarta nenhuma medida; Irã nega",
           "url": "https://abcnews.com",
           "fonte": "ABC News e imprensa europeia",
-          "tipo": "imprensa"
+          "tipo": "imprensa",
+          "novo": false
         },
         {
           "data": "2026-11-10",
           "titulo": "França convoca o embaixador do Irã; Irã nega",
           "url": "https://therecord.media/france-blames-iran-for-fridge-cyberattacks",
           "fonte": "The Record e BBC",
-          "tipo": "imprensa"
+          "tipo": "imprensa",
+          "novo": false
         },
         {
           "data": "2026-11-09",
           "titulo": "França atribui ao IRGC iraniano a 1ª onda de ataques às geladeiras; 15 incêndios",
           "url": "https://www.bleepingcomputer.com/news/security/france-blames-iranian-hackers-for-supermarket-attacks-that-sparked-fires/",
           "fonte": "BleepingComputer (cita o governo francês e o CERT-FR)",
-          "tipo": "imprensa"
+          "tipo": "imprensa",
+          "novo": false
         },
         {
           "data": "2026-11-05",
           "titulo": "CISA e FBI pedem que infraestrutura crítica proteja sistemas de refrigeração",
           "url": "https://therecord.media/",
           "fonte": "The Record",
-          "tipo": "imprensa"
+          "tipo": "imprensa",
+          "novo": false
         },
         {
           "data": "2026-11-04",
           "titulo": "UE pede ação conjunta; Alemanha, Romênia e Reino Unido confirmam casos",
           "url": "https://www.aljazeera.com/news/2026/11/4/eu-urges-action-as-germany-romania-and-uk-report-supermarket-cyberattacks",
           "fonte": "Al Jazeera",
-          "tipo": "imprensa"
+          "tipo": "imprensa",
+          "novo": false
         },
         {
           "data": "2026-11-04",
           "titulo": "Ataque cibernético afeta refrigeração de estoques de sangue na França",
           "url": "https://www.bleepingcomputer.com/news/security/cyberattack-disrupts-blood-storage-refrigeration-systems-in-france/",
           "fonte": "BleepingComputer (cita comunicado da EFS)",
-          "tipo": "imprensa"
+          "tipo": "imprensa",
+          "novo": false
         },
         {
           "data": "2026-11-03",
           "titulo": "O que se sabe sobre o novo ataque às geladeiras de supermercados",
           "url": "https://www.pbs.org/newshour/world/heres-what-to-know-about-another-cyberattack-on-european-supermarket-fridges",
           "fonte": "AP via PBS",
-          "tipo": "imprensa"
+          "tipo": "imprensa",
+          "novo": false
         }
       ]
     },
@@ -3159,7 +3219,8 @@
           "titulo": "Grupo reivindica ataque ao hospital da UNM e oferece indenização",
           "url": "https://gizmodo.com/hacker-group-claims-unm-hospital-cyberattack-then-apologizes-and-offers-patients-2500-2000832169",
           "fonte": "Gizmodo",
-          "tipo": "imprensa"
+          "tipo": "imprensa",
+          "novo": false
         }
       ]
     },
@@ -3182,14 +3243,16 @@
           "titulo": "Ataque hacker suspende sistemas da Secretaria de Saúde de MT",
           "url": "https://portal.plataformacsc.com.br/2026/11/03/ataque-hacker-suspende-sistemas-da-secretaria-de-saude-em-mt/",
           "fonte": "Connected Smart Cities",
-          "tipo": "imprensa"
+          "tipo": "imprensa",
+          "novo": false
         },
         {
           "data": "2026-11-03",
           "titulo": "Tentativa de ataque afeta sistemas da Saúde de Cuiabá e força atendimento manual nas UPAs",
           "url": "https://olhardireto.com.br/noticias/tentativa-de-ataque-hacker-afeta-sistemas-da-prefeitura-de-cuiaba-e-forca-atendimento-manual-nas-upas",
           "fonte": "Olhar Direto",
-          "tipo": "imprensa"
+          "tipo": "imprensa",
+          "novo": false
         }
       ]
     },
@@ -3212,7 +3275,8 @@
           "titulo": "Banco francês confirma roubo cibernético estimado em US$ 133 milhões",
           "url": "https://therecord.media/french-bank-confirms-cyber-heist",
           "fonte": "The Record",
-          "tipo": "imprensa"
+          "tipo": "imprensa",
+          "novo": false
         }
       ]
     },
@@ -3236,14 +3300,16 @@
           "titulo": "FBI diz que a Coreia do Norte roubou mais de US$ 6 bilhões da Binance",
           "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261101/fbi-says-n-korea-responsible-for-over-6-bil-crypto-theft-from-binance",
           "fonte": "Korea Times",
-          "tipo": "imprensa"
+          "tipo": "imprensa",
+          "novo": false
         },
         {
           "data": "2026-10-30",
           "titulo": "FBI participa da resposta ao roubo da Binance",
           "url": "https://www.nextgov.com/cybersecurity/2026/10/fbi-involved-response-63-billion-binance-hack-linked-north-korea/416946/",
           "fonte": "Nextgov",
-          "tipo": "imprensa"
+          "tipo": "imprensa",
+          "novo": false
         }
       ]
     },
@@ -3267,7 +3333,8 @@
           "titulo": "Briefing semanal cita vazamento na Amadeus e botnet XCPE em TV boxes",
           "url": "https://www.s-rminform.com/cyber-intelligence-briefing/cyberattacks-target-refrigeration-systems-across-europe-06-november-2026",
           "fonte": "S-RM",
-          "tipo": "imprensa"
+          "tipo": "imprensa",
+          "novo": false
         }
       ]
     },
@@ -3291,7 +3358,8 @@
           "titulo": "DigiCert informa vazamento de dados de clientes corporativos",
           "url": "https://therecord.media/",
           "fonte": "The Record",
-          "tipo": "imprensa"
+          "tipo": "imprensa",
+          "novo": false
         }
       ]
     },
@@ -3314,14 +3382,16 @@
           "titulo": "Mercado Bitcoin reabre o acesso; saques via Pix voltam na semana que vem",
           "url": "https://valor.globo.com",
           "fonte": "Valor Econômico",
-          "tipo": "imprensa"
+          "tipo": "imprensa",
+          "novo": false
         },
         {
           "data": "2026-11-02",
           "titulo": "Mercado Bitcoin sofre ataque hacker estimado em R$ 217,7 milhões",
           "url": "https://exame.com/future-of-money/mercado-bitcoin-sofre-ataque-hacker-estimado-em-r-2177-milhoes/",
           "fonte": "Exame",
-          "tipo": "imprensa"
+          "tipo": "imprensa",
+          "novo": false
         }
       ]
     },
@@ -3344,14 +3414,16 @@
           "titulo": "Ataque aos serviços públicos: 750 mil identidades atingidas",
           "url": "https://informat.ro/en/republic-of-moldova/cyberattack-on-public-services-750000-idnps-targeted-145454",
           "fonte": "Informat.ro",
-          "tipo": "imprensa"
+          "tipo": "imprensa",
+          "novo": false
         },
         {
           "data": "2026-10-24",
           "titulo": "Moldávia investiga possível envolvimento estrangeiro",
           "url": "https://therecord.media/moldova-investigates-possible-foreign-involvement-cyberattacks",
           "fonte": "The Record",
-          "tipo": "imprensa"
+          "tipo": "imprensa",
+          "novo": false
         }
       ]
     },
@@ -3374,7 +3446,8 @@
           "titulo": "Mais de 41 mil registros de funcionários do DHS vazados",
           "url": "https://securityweek.com/over-41000-dhs-employee-records-leaked-online",
           "fonte": "SecurityWeek",
-          "tipo": "imprensa"
+          "tipo": "imprensa",
+          "novo": false
         }
       ]
     },
@@ -3397,14 +3470,16 @@
           "titulo": "Alerta AA26-097A: grupos ligados ao Irã exploram CLPs da infraestrutura dos EUA",
           "url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-097a",
           "fonte": "CISA",
-          "tipo": "oficial"
+          "tipo": "oficial",
+          "novo": false
         },
         {
           "data": "2026-07-31",
           "titulo": "Ataque amplo a sistemas de água deixa autoridades em alerta",
           "url": "https://www.cnn.com/2026/07/31/politics/sweeping-cyberattack-us-water-systems",
           "fonte": "CNN",
-          "tipo": "imprensa"
+          "tipo": "imprensa",
+          "novo": false
         }
       ]
     },
@@ -3433,28 +3508,32 @@
           "titulo": "Espionagem zero-click russa contra celulares; Bogotá investiga origem das ameaças de bomba",
           "url": "https://therecord.media/",
           "fonte": "The Record",
-          "tipo": "imprensa"
+          "tipo": "imprensa",
+          "novo": false
         },
         {
           "data": "2026-11-07",
           "titulo": "Chanceler da Itália alvo de ciberataque ligado à Ucrânia",
           "url": "https://kyivindependent.com/",
           "fonte": "Kyiv Independent",
-          "tipo": "imprensa"
+          "tipo": "imprensa",
+          "novo": false
         },
         {
           "data": "2026-11-03",
           "titulo": "Onda de ameaças falsas de bomba em voos europeus",
           "url": "https://aljazeera.com/news/2026/11/4/bomb-threats-disrupt-flights-across-europe-no-explosive-devices-found",
           "fonte": "Al Jazeera",
-          "tipo": "imprensa"
+          "tipo": "imprensa",
+          "novo": false
         },
         {
           "data": "2026-10-05",
           "titulo": "Kallas: a Rússia põe vidas em risco com ataques híbridos",
           "url": "https://theprint.in/world/russia-puts-lives-at-risk-across-europe-with-hybrid-attacks-kallas-says/3062243/",
           "fonte": "Reuters via ThePrint",
-          "tipo": "imprensa"
+          "tipo": "imprensa",
+          "novo": false
         }
       ]
     },
@@ -3479,7 +3558,8 @@
           "titulo": "Reuters: hacker usou agentes de IA para invadir mais de 100 sites",
           "url": "https://www.staradvertiser.com/2026/10/19/breaking-news/how-one-hacker-used-ai-agents-to-break-into-over-100-company-websites/",
           "fonte": "Reuters (via Honolulu Star-Advertiser)",
-          "tipo": "imprensa"
+          "tipo": "imprensa",
+          "novo": false
         }
       ]
     },
@@ -3502,21 +3582,24 @@
           "titulo": "Servidores seguem fora do ar; queda de energia ajudou o ataque",
           "url": "https://convergenciadigital.com.br",
           "fonte": "ConvergênciaDigital e g1",
-          "tipo": "imprensa"
+          "tipo": "imprensa",
+          "novo": false
         },
         {
           "data": "2026-11-10",
           "titulo": "APS confirma ataque hacker; PF abre inquérito; operações mantidas",
           "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/porto-de-santos-sistemas-seguem-afetados-apos-ataque-cibernetico",
           "fonte": "Agência Brasil, g1, Estadão e CNN Brasil",
-          "tipo": "imprensa"
+          "tipo": "imprensa",
+          "novo": false
         },
         {
           "data": "2026-11-10",
           "titulo": "Porto de Santos eleva proteção ao nível II após falha nos sistemas",
           "url": "https://bpmoney.com.br/inovacao/tecnologia/porto-de-santos-nivel-protecao-ataque-cibernetico/",
           "fonte": "BPMoney e A Tribuna",
-          "tipo": "imprensa"
+          "tipo": "imprensa",
+          "novo": false
         }
       ]
     },
@@ -3540,7 +3623,8 @@
           "titulo": "Hackers russos invadem e-mail de governos para roubar correspondência da OTAN e da UE",
           "url": "https://therecord.media/russia-hackers-espionage-romania-kazakhstan",
           "fonte": "The Record",
-          "tipo": "imprensa"
+          "tipo": "imprensa",
+          "novo": false
         }
       ]
     },
@@ -3563,7 +3647,8 @@
           "titulo": "Incidente cibernético afeta dispositivos e sistemas da Vanderbilt",
           "url": "https://therecord.media/vanderbilt-cyberattack-ransomware-alert",
           "fonte": "The Record",
-          "tipo": "imprensa"
+          "tipo": "imprensa",
+          "novo": false
         }
       ]
     },
@@ -3587,7 +3672,8 @@
           "titulo": "Ciberataque atinge a plataforma de serviços do governo polonês",
           "url": "https://tvpworld.com",
           "fonte": "TVP World e Hromadske",
-          "tipo": "imprensa"
+          "tipo": "imprensa",
+          "novo": false
         }
       ]
     },
@@ -3610,7 +3696,8 @@
           "titulo": "Grupo diz ter invadido 5 bancos e 1 cooperativa; 2 confirmam",
           "url": "https://www.americanbanker.com",
           "fonte": "American Banker",
-          "tipo": "imprensa"
+          "tipo": "imprensa",
+          "novo": false
         }
       ]
     },
@@ -3633,7 +3720,8 @@
           "titulo": "Polícia Civil de SP investiga suposta venda de 22 mil credenciais",
           "url": "https://itforum.com.br",
           "fonte": "IT Forum e TecMundo",
-          "tipo": "imprensa"
+          "tipo": "imprensa",
+          "novo": false
         }
       ]
     },
@@ -3656,14 +3744,16 @@
           "titulo": "Ataque à subsidiária da Caixa expõe dados de 7,6 milhões de clientes",
           "url": "https://www.metropoles.com/colunas/dinheiro-e-negocios/ataque-hacker-a-subsidiaria-da-caixa-expoe-dados-de-76-milhoes-de-clientes",
           "fonte": "Metrópoles, Gazeta do Povo e ANSA",
-          "tipo": "imprensa"
+          "tipo": "imprensa",
+          "novo": false
         },
         {
           "data": "2026-11-12",
           "titulo": "PIX registra instabilidade em bancos nesta quinta-feira",
           "url": "https://portalodia.com/noticias/economia/pix-registra-instabilidade-e-falhas-em-bancos-nesta-quinta-feira-12-600000905.html",
           "fonte": "Portal O Dia e Mais Goiás",
-          "tipo": "imprensa"
+          "tipo": "imprensa",
+          "novo": false
         }
       ]
     },
@@ -3686,7 +3776,8 @@
           "titulo": "Equinor detecta ciberataque em curso contra sistemas de TI",
           "url": "https://www.equinor.com/news/20261711-equinor-detected-cyber-attack",
           "fonte": "Equinor (comunicado)",
-          "tipo": "oficial"
+          "tipo": "oficial",
+          "novo": false
         }
       ]
     },
@@ -3709,7 +3800,8 @@
           "titulo": "iFood confirma ataque hacker e exposição de dados de clientes e entregadores",
           "url": "https://canaltech.com.br/seguranca/ifood-sofre-ataque-hacker-e-expoe-dados-de-clientes-e-entregadores-veja-o-que-vazou/",
           "fonte": "Canaltech",
-          "tipo": "imprensa"
+          "tipo": "imprensa",
+          "novo": false
         }
       ]
     },
@@ -3732,7 +3824,8 @@
           "titulo": "Comissão Europeia é alvo de ciberataque",
           "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/comissao-europeia-e-alvo-de-ciberataque",
           "fonte": "Agência Brasil",
-          "tipo": "imprensa"
+          "tipo": "imprensa",
+          "novo": false
         }
       ]
     },
@@ -3755,7 +3848,8 @@
           "titulo": "Base nacional criminal do FBI sofre suspeita de invasão",
           "url": "https://www.aljazeera.com/news/2026/11/21/fbi-national-crime-database-suffers-suspected-breach-reports",
           "fonte": "Al Jazeera, citando CNN e NBC",
-          "tipo": "imprensa"
+          "tipo": "imprensa",
+          "novo": false
         }
       ]
     },
@@ -3778,7 +3872,8 @@
           "titulo": "EUA investigam o Irã por ciberataques contra até 50 navios (WSJ)",
           "url": "https://gcaptain.com/u-s-probes-suspected-iranian-cyberattacks-on-up-to-50-ships-wsj-reports/",
           "fonte": "gCaptain, com Reuters",
-          "tipo": "imprensa"
+          "tipo": "imprensa",
+          "novo": false
         }
       ]
     },
@@ -3801,7 +3896,8 @@
           "titulo": "ANSSI investiga ransomware que suspendeu tratamentos de câncer em Guadalupe",
           "url": "https://therecord.media/guadeloupe-ransomware-hospital-cyber",
           "fonte": "The Record",
-          "tipo": "imprensa"
+          "tipo": "imprensa",
+          "novo": false
         }
       ]
     }
@@ -3819,9 +3915,9 @@
       "pergunta": "Dengue, chikungunya e surtos no Vale e no mundo",
       "nivel": "amarelo",
       "valor": "São José dos Campos segue no nível 3 de 4 de dengue na semana 48 (444 casos estimados, 61,2 por 100 mil habitantes); as outras 8 cidades acompanhadas seguem em nível 1 ou 2.",
-      "resumo": "Pelo InfoDengue, São José dos Campos segue com transmissão sustentada de dengue, com o número de reprodução do vírus acima de 1; não há epidemia declarada no Vale. O calor e a chuva do El Niño favorecem o mosquito, e a Opas alerta para risco de surto de dengue nas Américas em 2027. Fora do Brasil, o surto do vírus Nipah no sul da Índia já matou cinco pessoas; não há caso fora da Índia.",
+      "resumo": "Pelo InfoDengue, São José dos Campos segue com transmissão sustentada de dengue, com o número de reprodução do vírus acima de 1; não há epidemia declarada no Vale. O calor e a chuva do El Niño favorecem o mosquito. Fora do Brasil, o surto do vírus Nipah no sul da Índia já matou cinco pessoas; não há caso fora da Índia.",
       "casa": "Repelente, soro de reidratação oral e uma volta semanal pela casa para tirar água parada de pratos de vaso, calhas e baldes.",
-      "atualizado": "2026-12-10",
+      "atualizado": "2026-12-11",
       "eventos": [
         {
           "data": "2026-12-09",
@@ -3857,7 +3953,7 @@
       "valor": "Sem falta nos postos nem greve convocada. O governo prorrogou até 31/12 a isenção federal sobre gasolina e etanol. Ormuz segue fechado.",
       "resumo": "Os combustíveis seguem mais caros e pressionam a inflação, mas não há notícia de falta nos postos do Vale nem de greve de caminhoneiros ou petroleiros marcada. Um decreto de quarta (09/12) prorrogou até 31 de dezembro a isenção de PIS, Cofins e Cide sobre a gasolina e de PIS e Cofins sobre o etanol, o que segura o preço na bomba por mais três semanas.",
       "casa": "Manter o tanque acima da metade enquanto Ormuz estiver fechado.",
-      "atualizado": "2026-12-10",
+      "atualizado": "2026-12-11",
       "eventos": [
         {
           "data": "2026-12-10",
@@ -3890,16 +3986,24 @@
       "nome": "Deslizamento e cheia",
       "pergunta": "Alertas do Cemaden e o rio Paraíba do Sul",
       "nivel": "amarelo",
-      "valor": "Sem alerta do Cemaden no Vale nesta tarde; o alerta moderado em São José dos Campos foi encerrado. O Inmet tem aviso amarelo de tempestade em todo o Vale de sexta a segunda (11 a 14/12).",
-      "resumo": "Depois do aviso laranja do Inmet desta quinta, a Defesa Civil do Estado registrou 58 casas atingidas por alagamento em Lorena e uma ponte interditada, e o solo segue encharcado com mais chuva prevista até segunda. Aparecida continua em situação de emergência e cinco famílias de Guaratinguetá seguem fora de suas residências pela erosão no Ribeirão dos Motas. Não há alerta alto do Cemaden no Vale.",
+      "valor": "Sem alerta do Cemaden no Vale nesta manhã. O Inmet mantém aviso amarelo de tempestade em todo o Vale de sexta a segunda (11 a 14/12).",
+      "resumo": "O solo segue encharcado depois do aviso laranja de quinta, que alagou 58 casas em Lorena e interditou uma ponte. Para esta sexta, a Defesa Civil do Estado deixou todas as regiões em atenção para temporais isolados. Aparecida continua em situação de emergência e cinco famílias de Guaratinguetá seguem fora de suas residências pela erosão no Ribeirão dos Motas.",
       "casa": "Quem mora em encosta ou beira de córrego: mochila pronta e o alerta por SMS ativo (CEP para 40199).",
-      "atualizado": "2026-12-10",
+      "atualizado": "2026-12-11",
       "eventos": [
         {
           "data": "2026-12-10",
           "titulo": "Governo de SP mantém gabinete de crise; Lorena tem 58 casas alagadas e ponte interditada",
           "url": "https://www.agenciasp.sp.gov.br/defesa-civil/governo-de-sp-mantem-gabinete-de-crise-nesta-quinta-feira-10-diante-da-previsao-de-novas-chuvas/",
           "fonte": "Defesa Civil de SP (Agência SP)",
+          "tipo": "oficial",
+          "novo": false
+        },
+        {
+          "data": "2026-12-10",
+          "titulo": "Previsão do tempo para sexta-feira (11), em SP: regiões permanecem em estado de atenção",
+          "url": "https://www.agenciasp.sp.gov.br/defesa-civil/previsao-do-tempo-para-sexta-feira-11-em-sp-regioes-permanecem-em-estado-de-atencao/",
+          "fonte": "Defesa Civil do Estado de São Paulo (Agência SP)",
           "tipo": "oficial",
           "novo": true
         },
@@ -3909,7 +4013,7 @@
           "url": "https://apiprevmet3.inmet.gov.br/aviso/getByID/56672",
           "fonte": "Inmet",
           "tipo": "oficial",
-          "novo": true
+          "novo": false
         },
         {
           "data": "2026-12-10",
@@ -3974,10 +4078,10 @@
       "nome": "Energia",
       "pergunta": "Reservatórios, bandeira tarifária e apagões",
       "nivel": "amarelo",
-      "valor": "Reservatórios do Sudeste e Centro-Oeste em 59,7% (08/12), subindo 2 pontos em 7 dias. Na noite de 09/12, cerca de 70 mil clientes da Enel ficaram sem luz na Grande SP. Bandeira verde em dezembro.",
-      "resumo": "As hidrelétricas do Sudeste estão enchendo com a chuva e não há risco de racionamento. O indicador segue em amarelo pela rede de distribuição: o temporal de quarta (09/12) deixou cerca de 70 mil clientes da Enel sem luz, 47 mil deles na capital, e o aviso laranja do Inmet desta quinta cita risco de corte de energia no Vale e na capital. O monitor não encontrou corte generalizado no Vale do Paraíba.",
+      "valor": "Reservatórios do Sudeste e Centro-Oeste em 60,0% (09/12), subindo 2,2 pontos em 7 dias. Bandeira verde em dezembro.",
+      "resumo": "As hidrelétricas do Sudeste estão enchendo com a chuva e não há risco de racionamento. O indicador segue em amarelo pela rede de distribuição: os temporais desta semana derrubaram a luz de dezenas de milhares de clientes na Grande SP, e o Inmet mantém aviso de tempestade até segunda. O monitor não encontrou corte generalizado no Vale do Paraíba.",
       "casa": "Lanterna, carregador portátil carregado e geladeira fechada ao máximo se a luz cair por temporal.",
-      "atualizado": "2026-12-10",
+      "atualizado": "2026-12-11",
       "eventos": [
         {
           "data": "2026-12-09",
@@ -4024,10 +4128,10 @@
       "nome": "Clima espacial e nuclear",
       "pergunta": "Tempestade solar e usinas em zona de guerra",
       "nivel": "verde",
-      "valor": "Índice Kp máximo de 2,7 nas últimas 24 horas (tempestade forte começa em 7).",
+      "valor": "Índice Kp máximo de 3 nas últimas 24 horas (tempestade forte começa em 7).",
       "resumo": "Sem tempestade geomagnética, que é o que pode afetar GPS, rádio e rede elétrica. Na quinta (03/12), um acidente durante manutenção numa área não nuclear do centro de pesquisa nuclear de Sarov, na Rússia, matou 5 pessoas; o centro diz que não houve ameaça a materiais físseis, às pessoas ou ao ambiente. Nenhuma notícia nova de incidente na usina de Zaporizhzhia, na Ucrânia.",
       "casa": "Nada a fazer além do kit de sempre.",
-      "atualizado": "2026-12-10",
+      "atualizado": "2026-12-11",
       "eventos": [
         {
           "data": "2026-12-04",
@@ -4060,7 +4164,7 @@
       "valor": "Pix e bancos funcionando; sem ataques coordenados em SP; sem falta de remédio comum.",
       "resumo": "Nenhuma notícia de Pix ou bancos fora do ar, de ataques coordenados em São Paulo ou de falta de remédio de uso contínuo nas últimas 48 horas. Na quarta (09/12), o Copom manteve a Selic em 13,75% ao ano pela segunda vez seguida, citando a guerra no Oriente Médio, o El Niño e o dólar; os juros do crédito seguem altos.",
       "casa": "Um pouco de dinheiro em espécie e 30 dias de remédio de uso contínuo.",
-      "atualizado": "2026-12-10",
+      "atualizado": "2026-12-11",
       "eventos": [
         {
           "data": "2026-12-09",
