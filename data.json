@@ -1,6 +1,6 @@
 {
-  "atualizado": "2026-12-12",
-  "hora": "17:32",
+  "atualizado": "2026-12-14",
+  "hora": "06:04",
   "criterios": {
     "verde": "Nada novo, ou só repercussão de orientações antigas.",
     "amarelo": "Orientação nova ou ampliada (país novo, prazo maior, lei aprovada), incidente relevante de infraestrutura, ou algo que afete abastecimento ou energia no Brasil.",
@@ -291,6 +291,15 @@
       "intensidade": "moderado",
       "motivo": "O nível segue amarelo porque o solo continua encharcado no Vale do Paraíba e o Inmet mantém aviso amarelo de tempestade para todo o Vale até terça (15/12). Neste sábado, o Inmet pôs a capital em aviso laranja de tempestade, com até 100 mm no dia e ventos de até 100 km/h, e a Defesa Civil do Estado diz que a chuva fica mais forte e mais espalhada no domingo, com áreas em alerta e em emergência pela chuva acumulada. A chuva de sexta e deste sábado alagou estradas rurais e cobriu uma ponte em Cunha, provocou deslizamentos em dois pontos de Guaratinguetá, interditados por prevenção, e fez o Rio Paraitinga transbordar por algumas horas em São Luiz do Paraitinga, sem feridos nem desalojados. O Cemaden não tem alerta em vigor nas cidades do Vale. Não há falta de energia, água ou combustível no Vale. A dengue segue no nível 3 de 4 em São José dos Campos e também na capital. Lá fora, o Senado dos EUA aprovou o orçamento e evitou a paralisação do governo, sem limites à guerra com o Irã, e Ormuz segue fechado. Rússia e Ucrânia apoiaram as tréguas de fim de ano propostas por Trump, ainda com os detalhes em negociação.",
       "brasil": "O Inmet mantém aviso amarelo de tempestade para todo o Vale do Paraíba e o Litoral Norte neste sábado e no domingo (12 e 13/12) e de novo na terça (15/12), com até 50 mm no dia, ventos de 40 a 60 km/h e granizo. Para a capital, o aviso deste sábado subiu para laranja: chuva de 50 a 100 mm no dia, ventos de 60 a 100 km/h, granizo e risco de queda de árvores, falta de luz e alagamento. Segundo a Defesa Civil do Estado, o tempo fica instável em todo o território paulista neste sábado, com pancadas moderadas a fortes e acumulados significativos, e as instabilidades se intensificam no domingo (13/12), com algumas áreas em alerta e outras em emergência pela persistência da chuva. Entre sexta e a manhã deste sábado, a chuva afetou sete localidades de Cunha, com uma ponte encoberta pela água às margens da Rodovia Paulo Virgílio e uma estrada interditada na Serra do Indaiá; em Guaratinguetá, dois pontos de deslizamento foram isolados e interditados por prevenção, e em São Luiz do Paraitinga o Rio Paraitinga transbordou pontualmente na noite de sexta e já recuou. Não há registro de feridos, desalojados ou desabrigados nessas cidades. Para o fim de semana, a Defesa Civil do Estado prevê de 40 a 60 mm no Vale. O Vale ainda se recupera da chuva de quinta, que atingiu 58 casas em Lorena. Aparecida segue em situação de emergência e, em Guaratinguetá, cinco famílias seguem fora de suas residências pela erosão no Ribeirão dos Motas. O Cemaden não tem alerta em vigor nas cidades do Vale; o alerta de Ubatuba de sexta foi encerrado. Pelo InfoDengue, a dengue está no nível 3 de 4 em São José dos Campos e na capital. Os reservatórios das hidrelétricas do Sudeste seguem em 60%. A isenção federal sobre gasolina e etanol vale até 31/12. No ciber, nenhum ataque novo a bancos, Pix, energia ou água no Brasil. A orientação de kit de 72 horas da Defesa Civil Nacional não mudou. A Defesa Civil orienta não atravessar ruas alagadas, ficar longe de rios, córregos e árvores durante o temporal, deixar o local ao ver rachaduras ou água barrenta na encosta e ativar os alertas gratuitos pelo SMS 40199 com o CEP.",
+      "guerra": "alta",
+      "ciber": "alta"
+    },
+    {
+      "data": "2026-12-14",
+      "nivel": "amarelo",
+      "intensidade": "moderado",
+      "motivo": "O nível segue amarelo porque o solo continua encharcado no Vale do Paraíba depois da chuva do fim de semana e o Inmet tem aviso amarelo de tempestade para todo o estado de SP, Vale e capital incluídos, na terça (15/12). Nesta segunda não há aviso do Inmet para o Vale nem alerta do Cemaden em todo o estado. A chuva de sexta e sábado derrubou parte de um muro em Taubaté, alagou casas e deixou moradores ilhados em Pindamonhangaba, sem feridos, além dos deslizamentos em Guaratinguetá e das estradas alagadas em Cunha. No Brasil, criminosos desviaram cerca de R$ 140 milhões por Pix de uma conta interna da Caixa; o banco recuperou cerca de 90% e diz que clientes não perderam nada, e o Pix seguiu funcionando. Lá fora, o Irã diz ter atacado com drones uma base aérea usada pelos EUA no Kuwait, Ormuz segue fechado, e o Reino Unido culpou a Rússia por um ciberataque ao seu setor de energia em junho.",
+      "brasil": "O Inmet não tem aviso para o Vale do Paraíba nesta segunda (14/12) e emitiu aviso amarelo de tempestade para quase todo o estado de SP, Vale, Litoral Norte e capital incluídos, na terça (15/12), com chuva de até 50 mm no dia, ventos de 40 a 60 km/h, granizo e baixo risco de corte de energia, queda de árvores e alagamento. Na capital, o CGE prevê segunda de 21 a 32 graus, com baixo potencial de tempestade e nenhum ponto de alagamento. A chuva de sexta e sábado deixou estragos pontuais no Vale: em Taubaté, a Defesa Civil atendeu um muro parcialmente desabado, erosão, queda de árvore, córrego cheio e um cano da Sabesp rompido; em Pindamonhangaba, a água cobriu uma ponte no Goiabal, os bombeiros usaram um bote para chegar a uma casa alagada, duas casas foram alagadas no Pinhão do Borba e uma árvore interditou a Rodovia Caio Gomes Figueiredo; em Guaratinguetá, dois deslizamentos seguem interditados por prevenção. Não há registro de feridos. O Cemaden não tem alerta em vigor no estado. Aparecida segue em situação de emergência. Pelo InfoDengue, a dengue está no nível 3 de 4 em São José dos Campos e na capital. Os reservatórios das hidrelétricas do Sudeste estão em 61%. A isenção federal sobre gasolina e etanol vale até 31/12. No ciber, a Caixa teve cerca de R$ 140 milhões desviados por Pix de uma conta interna, recuperou cerca de 90% e diz que não houve perda para clientes; a Polícia Federal acompanha o caso. A orientação de kit de 72 horas da Defesa Civil Nacional não mudou. A Defesa Civil orienta não atravessar ruas alagadas nem trechos com correnteza, ficar longe de rios e córregos, deixar o local ao ver rachaduras ou água barrenta na encosta e ativar os alertas gratuitos pelo SMS 40199 com o CEP.",
       "guerra": "alta",
       "ciber": "alta"
     }
@@ -650,16 +659,24 @@
         "422"
       ],
       "desde": "2026-02-28",
-      "resumo": "Guerra iniciada em 28/02/2026. O Estreito de Ormuz, por onde passava cerca de 1/5 do petróleo e do gás do mundo, segue fechado, com cerca de 5% do tráfego de antes da guerra (petroleiros em 3%). Os EUA atacaram a ilha de Qeshm em 02/11 e alvos perto de Ormuz em 03/11. O Catar propõe um plano para reabrir Ormuz com medidas de confiança; o Irã exige fim do bloqueio e alívio de sanções antes. Trump ainda não decidiu entre novo ataque, acordo ou mais pressão; o vice Vance defende acordo. Em 08/11, dois mísseis balísticos dos houthis miraram o distrito financeiro de Riad e destroços atingiram uma torre da Aramco. Em 08/11, Trump disse que nova guerra é \"altamente improvável\" se o Irã fechar acordo nuclear e reabrir Ormuz; o premiê do Catar vai à Casa Branca em 09/11 e a janela da proposta iraniana fecha em 11/11. O CENTCOM criou a Força-Tarefa Iron Gate e um drone atingiu o campo de gás Khor Mor, no Iraque. Em 09/11, o oleoduto Leste-Oeste da Arábia Saudita, rota que desvia de Ormuz, foi atingido na região de Medina (incêndio limitado, operação mantida, segundo a imprensa estatal saudita), e há notícias de um possível acordo preliminar para reduzir o enriquecimento de urânio do Irã, ainda sem confirmação oficial. No mesmo dia, a França atribuiu ao IRGC iraniano a 1ª onda de ataques às geladeiras de supermercados. Em 10/11, depois de falar com o premiê do Catar, Trump disse que a guerra está \"efetivamente encerrada\" do ponto de vista militar e que novos ataques são altamente improváveis enquanto a negociação avança. Ormuz segue fechado: a Guarda Revolucionária diz que mais dois petroleiros pegaram fogo no estreito (a 3ª alegação em uma semana, sem confirmação dos EUA). O Irã anunciou o fim do limite de 2.000 km para seus mísseis, e os EUA tiraram aviões-tanque da base de RAF Mildenhall, no Reino Unido, por causa de uma ameaça iraniana. Em 11/11, o Irã negou que esteja negociando com os EUA e disse que Ormuz só reabre quando sete condições forem cumpridas (entre elas o fim das sanções e do bloqueio naval dos EUA e o fim dos combates em todas as frentes); o secretário de Estado Rubio disse que não há necessidade de retomar grandes operações de combate. A Guarda Revolucionária diz que três petroleiros pegaram fogo em 10/11 (o UKMTO confirmou dois incidentes), e novembro já soma pelo menos 37 ataques a navios na região, o maior total mensal da guerra. Em 15/11, o porta-aviões Theodore Roosevelt chegou ao Golfo, o terceiro dos EUA na região, e o Irã disse ter lançado drones contra um radar dos EUA no Bahrein, que diz ter interceptado o ataque. O Irã chama a rota sul apoiada pelos EUA de \"campo minado de fogo\" e diz que Ormuz só reabre quando suas condições forem aceitas. Em 17/11, o UKMTO informou um petroleiro atingido por projétil não identificado e em chamas; a Marinha do Irã diz que quatro petroleiros bateram em minas no leste do estreito em 24 horas. A negociação indireta via Catar está parada: os EUA não aceitam suspender o bloqueio naval nem tirar sanções. Na noite de 17/11, aviões dos EUA atacaram uma base de mísseis da Guarda Revolucionária na ilha de Qeshm, depois que o Irã lançou drones contra um radar americano no Bahrein. Em 18/11, o Irã disse ter atingido instalações dos EUA na base aérea de Ali Al Salem, no Kuwait; Kuwait e Bahrein dizem ter interceptado os ataques, sem danos ou vítimas informados. Arábia Saudita, Catar e Emirados condenaram o Irã. O petroleiro de gás atingido em 16 e 17/11 perto de Khasab (Omã) foi abandonado; 24 dos 25 tripulantes foram resgatados e um segue desaparecido. Os EUA também ampliaram o bloqueio naval: navios que recebem em alto-mar carga embarcada no Irã passam a ser tratados como tentativa de furar o bloqueio. Trump, Xi Jinping e Putin têm reunião marcada para 19/11 em Shenzhen, na cúpula da APEC, e Trump quer falar da guerra do Irã; os EUA dizem não esperar acordo. Em 19/11, Trump, Xi e Putin se reuniram em Shenzhen, na China; Trump disse que Xi concorda que o petróleo deve passar livre por Ormuz, mas não houve acordo. Entre 12 e 18/11, só 263 navios cruzaram Ormuz, contra cerca de 135 por dia antes da guerra (UKMTO). Cerca de 25 petroleiros foram atingidos em Ormuz e arredores desde 14/11, e em 21/11 o UKMTO confirmou mais dois atingidos por projéteis perto de Khasab (Omã), sem vítimas. Em 21/11, o Irã atacou o Bahrein depois de um ataque dos EUA a um radar na ilha de Hengam; um incêndio atingiu uma instalação industrial civil, sem feridos. O Irã diz ter derrubado mais drones americanos em 22/11 e conversa com mediadores do Catar. Em 22/11, Trump ameaçou afundar petroleiros iranianos que tentarem furar o bloqueio naval dos EUA. Em 23/11, o Irã chamou o bloqueio de agressão militar e disse que vai usar todos os meios para enfrentá-lo, sem detalhar; autoridades iranianas dizem não ter plano concreto de comboio. O UKMTO relatou um incidente com petroleiro no Golfo de Omã envolvendo forças militares. Em 23/11, a Guarda Revolucionária disse que três petroleiros pegaram fogo depois de bater em minas em Ormuz, mesmo com escolta dos EUA (alegação ainda sem confirmação independente), e o Tesouro dos EUA ampliou as sanções contra a rede financeira do Irã. Vance e Rubio se reuniram com o premiê do Catar sobre a negociação travada. Em 24/11, os houthis atingiram pela segunda vez em seis dias a torre do fundo soberano saudita (PIF) em Riad, com 11 feridos, e ameaçaram os portos sauditas do Mar Vermelho. Em 26/11, dois técnicos italianos morreram no Kuwait atingidos por destroços de drones interceptados num posto de vigilância antiaérea; o Kuwait culpa o Irã, que nega e propõe investigação conjunta. No mesmo dia, a Guarda Revolucionária disse que um navio de gás natural liquefeito explodiu ao bater numa mina em Ormuz por usar uma rota não autorizada pelo Irã (alegação ainda sem confirmação independente). Em 01/12, Trump disse que não busca mais acordo com o Irã, e o presidente do Parlamento iraniano, Ghalibaf, ameaçou impedir a exportação de petróleo dos países do Golfo, por navio, porto ou oleoduto, se o bloqueio naval dos EUA continuar. A Guarda Revolucionária diz que três petroleiros bateram em minas ao sair de Ormuz por uma rota que o Irã não autoriza; o Catar diz que segue tentando reabrir a negociação. O Brent subiu mais de US$ 4 e estava perto de US$ 95 na manhã de 02/12. Em 04/12, o petróleo subiu com novos relatos de petroleiros atingidos por minas e depois fechou em queda. Na sexta (04/12), um caça F-16 dos EUA caiu perto de Ormuz, na costa de Omã; o Comando Central dos EUA diz que o piloto foi resgatado em bom estado e que a causa está em investigação. Um oficial dos EUA disse à CBS que o caça provavelmente foi derrubado por um míssil terra-ar; a agência iraniana Mehr diz que foi a defesa aérea do Irã. No mesmo dia, os EUA atingiram mais um barco-drone iraniano que tentava lançar minas no estreito, e o principal responsável pela segurança do Irã disse que as sete condições para reabrir Ormuz não são negociáveis. Os houthis atacaram Riad pela terceira noite seguida. No sábado (05/12), a Guarda Revolucionária disse que cinco petroleiros que usavam rotas não autorizadas e desligaram o rastreamento pegaram fogo depois de explosões no leste do estreito; a agência marítima britânica UKMTO registrou quatro ataques a petroleiros ancorados perto de Fujairah e Dibba, nos Emirados, entre sexta e sábado, com tripulantes levados ao hospital. No Fórum de Doha, o Catar disse que os países do Golfo estão no meio de um conflito que ameaça rotas marítimas, energia e comida, e o chanceler iraniano avisou que o reforço militar dos EUA pode levar a novos combates. Neste domingo (06/12), o Irã divulgou um vídeo que, segundo ele, mostra o barco-drone americano usado para resgatar o piloto do F-16 abatido, apreendido pela Guarda Revolucionária; os EUA dizem que o piloto está estável. Nesta segunda (07/12), os militares dos EUA admitiram que o F-16 caído perto de Ormuz foi derrubado por engano por uma aeronave americana, o que aumenta a pressão sobre o secretário de Defesa, e disseram ter desabilitado no Golfo de Omã o navio de gás M/T Fogas, de bandeira angolana, que tentava furar o bloqueio naval ao Irã. Na noite de terça (08/12), a coalizão liderada pela Arábia Saudita disse que interceptou dois mísseis balísticos dos houthis sobre Riad, e a Kingdom Tower, um dos arranha-céus mais altos da cidade, foi danificada, com pelo menos 13 feridos. Nesta quarta (09/12), o Irã decretou um dia de fechamento de repartições públicas e aulas a distância para poupar combustível, com falta de gás agravada pelos ataques à sua infraestrutura, e conter um surto de gripe; serviços essenciais e bancos designados seguem funcionando. Nesta quinta (10/12), o parlamento de Israel aprovou o governo de Gadi Eisenkot, ex-chefe do Exército, que tomou posse como primeiro-ministro no lugar de Benjamin Netanyahu. Em 10/12, a Câmara dos EUA aprovou por 213 a 208 uma resolução que manda retirar as forças americanas da guerra sem autorização do Congresso; a medida não tem prazo nem corta verba, e uma parecida aprovada em junho pelas duas casas não parou as operações. Nesta sexta (11/12), o petróleo Brent chegou a cair para menos de US$ 85, o menor valor desde agosto, com a esperança de fim da guerra depois do voto da Câmara dos EUA e da saída de Netanyahu; antes da guerra estava perto de US$ 72. No Senado, uma emenda para cortar a verba de ataques ao Irã foi barrada, e o orçamento provisório que evita a paralisação do governo americano segue sem limites para a guerra, financiando as operações até março. Na noite de sexta (11/12), o Senado aprovou por 82 a 14 o orçamento que mantém o governo dos EUA funcionando até 19 de março e evita a paralisação; o texto não traz restrição à guerra com o Irã, que os democratas tentaram incluir.",
+      "resumo": "Guerra iniciada em 28/02/2026. O Estreito de Ormuz, por onde passava cerca de 1/5 do petróleo e do gás do mundo, segue fechado, com cerca de 5% do tráfego de antes da guerra (petroleiros em 3%). Os EUA atacaram a ilha de Qeshm em 02/11 e alvos perto de Ormuz em 03/11. O Catar propõe um plano para reabrir Ormuz com medidas de confiança; o Irã exige fim do bloqueio e alívio de sanções antes. Trump ainda não decidiu entre novo ataque, acordo ou mais pressão; o vice Vance defende acordo. Em 08/11, dois mísseis balísticos dos houthis miraram o distrito financeiro de Riad e destroços atingiram uma torre da Aramco. Em 08/11, Trump disse que nova guerra é \"altamente improvável\" se o Irã fechar acordo nuclear e reabrir Ormuz; o premiê do Catar vai à Casa Branca em 09/11 e a janela da proposta iraniana fecha em 11/11. O CENTCOM criou a Força-Tarefa Iron Gate e um drone atingiu o campo de gás Khor Mor, no Iraque. Em 09/11, o oleoduto Leste-Oeste da Arábia Saudita, rota que desvia de Ormuz, foi atingido na região de Medina (incêndio limitado, operação mantida, segundo a imprensa estatal saudita), e há notícias de um possível acordo preliminar para reduzir o enriquecimento de urânio do Irã, ainda sem confirmação oficial. No mesmo dia, a França atribuiu ao IRGC iraniano a 1ª onda de ataques às geladeiras de supermercados. Em 10/11, depois de falar com o premiê do Catar, Trump disse que a guerra está \"efetivamente encerrada\" do ponto de vista militar e que novos ataques são altamente improváveis enquanto a negociação avança. Ormuz segue fechado: a Guarda Revolucionária diz que mais dois petroleiros pegaram fogo no estreito (a 3ª alegação em uma semana, sem confirmação dos EUA). O Irã anunciou o fim do limite de 2.000 km para seus mísseis, e os EUA tiraram aviões-tanque da base de RAF Mildenhall, no Reino Unido, por causa de uma ameaça iraniana. Em 11/11, o Irã negou que esteja negociando com os EUA e disse que Ormuz só reabre quando sete condições forem cumpridas (entre elas o fim das sanções e do bloqueio naval dos EUA e o fim dos combates em todas as frentes); o secretário de Estado Rubio disse que não há necessidade de retomar grandes operações de combate. A Guarda Revolucionária diz que três petroleiros pegaram fogo em 10/11 (o UKMTO confirmou dois incidentes), e novembro já soma pelo menos 37 ataques a navios na região, o maior total mensal da guerra. Em 15/11, o porta-aviões Theodore Roosevelt chegou ao Golfo, o terceiro dos EUA na região, e o Irã disse ter lançado drones contra um radar dos EUA no Bahrein, que diz ter interceptado o ataque. O Irã chama a rota sul apoiada pelos EUA de \"campo minado de fogo\" e diz que Ormuz só reabre quando suas condições forem aceitas. Em 17/11, o UKMTO informou um petroleiro atingido por projétil não identificado e em chamas; a Marinha do Irã diz que quatro petroleiros bateram em minas no leste do estreito em 24 horas. A negociação indireta via Catar está parada: os EUA não aceitam suspender o bloqueio naval nem tirar sanções. Na noite de 17/11, aviões dos EUA atacaram uma base de mísseis da Guarda Revolucionária na ilha de Qeshm, depois que o Irã lançou drones contra um radar americano no Bahrein. Em 18/11, o Irã disse ter atingido instalações dos EUA na base aérea de Ali Al Salem, no Kuwait; Kuwait e Bahrein dizem ter interceptado os ataques, sem danos ou vítimas informados. Arábia Saudita, Catar e Emirados condenaram o Irã. O petroleiro de gás atingido em 16 e 17/11 perto de Khasab (Omã) foi abandonado; 24 dos 25 tripulantes foram resgatados e um segue desaparecido. Os EUA também ampliaram o bloqueio naval: navios que recebem em alto-mar carga embarcada no Irã passam a ser tratados como tentativa de furar o bloqueio. Trump, Xi Jinping e Putin têm reunião marcada para 19/11 em Shenzhen, na cúpula da APEC, e Trump quer falar da guerra do Irã; os EUA dizem não esperar acordo. Em 19/11, Trump, Xi e Putin se reuniram em Shenzhen, na China; Trump disse que Xi concorda que o petróleo deve passar livre por Ormuz, mas não houve acordo. Entre 12 e 18/11, só 263 navios cruzaram Ormuz, contra cerca de 135 por dia antes da guerra (UKMTO). Cerca de 25 petroleiros foram atingidos em Ormuz e arredores desde 14/11, e em 21/11 o UKMTO confirmou mais dois atingidos por projéteis perto de Khasab (Omã), sem vítimas. Em 21/11, o Irã atacou o Bahrein depois de um ataque dos EUA a um radar na ilha de Hengam; um incêndio atingiu uma instalação industrial civil, sem feridos. O Irã diz ter derrubado mais drones americanos em 22/11 e conversa com mediadores do Catar. Em 22/11, Trump ameaçou afundar petroleiros iranianos que tentarem furar o bloqueio naval dos EUA. Em 23/11, o Irã chamou o bloqueio de agressão militar e disse que vai usar todos os meios para enfrentá-lo, sem detalhar; autoridades iranianas dizem não ter plano concreto de comboio. O UKMTO relatou um incidente com petroleiro no Golfo de Omã envolvendo forças militares. Em 23/11, a Guarda Revolucionária disse que três petroleiros pegaram fogo depois de bater em minas em Ormuz, mesmo com escolta dos EUA (alegação ainda sem confirmação independente), e o Tesouro dos EUA ampliou as sanções contra a rede financeira do Irã. Vance e Rubio se reuniram com o premiê do Catar sobre a negociação travada. Em 24/11, os houthis atingiram pela segunda vez em seis dias a torre do fundo soberano saudita (PIF) em Riad, com 11 feridos, e ameaçaram os portos sauditas do Mar Vermelho. Em 26/11, dois técnicos italianos morreram no Kuwait atingidos por destroços de drones interceptados num posto de vigilância antiaérea; o Kuwait culpa o Irã, que nega e propõe investigação conjunta. No mesmo dia, a Guarda Revolucionária disse que um navio de gás natural liquefeito explodiu ao bater numa mina em Ormuz por usar uma rota não autorizada pelo Irã (alegação ainda sem confirmação independente). Em 01/12, Trump disse que não busca mais acordo com o Irã, e o presidente do Parlamento iraniano, Ghalibaf, ameaçou impedir a exportação de petróleo dos países do Golfo, por navio, porto ou oleoduto, se o bloqueio naval dos EUA continuar. A Guarda Revolucionária diz que três petroleiros bateram em minas ao sair de Ormuz por uma rota que o Irã não autoriza; o Catar diz que segue tentando reabrir a negociação. O Brent subiu mais de US$ 4 e estava perto de US$ 95 na manhã de 02/12. Em 04/12, o petróleo subiu com novos relatos de petroleiros atingidos por minas e depois fechou em queda. Na sexta (04/12), um caça F-16 dos EUA caiu perto de Ormuz, na costa de Omã; o Comando Central dos EUA diz que o piloto foi resgatado em bom estado e que a causa está em investigação. Um oficial dos EUA disse à CBS que o caça provavelmente foi derrubado por um míssil terra-ar; a agência iraniana Mehr diz que foi a defesa aérea do Irã. No mesmo dia, os EUA atingiram mais um barco-drone iraniano que tentava lançar minas no estreito, e o principal responsável pela segurança do Irã disse que as sete condições para reabrir Ormuz não são negociáveis. Os houthis atacaram Riad pela terceira noite seguida. No sábado (05/12), a Guarda Revolucionária disse que cinco petroleiros que usavam rotas não autorizadas e desligaram o rastreamento pegaram fogo depois de explosões no leste do estreito; a agência marítima britânica UKMTO registrou quatro ataques a petroleiros ancorados perto de Fujairah e Dibba, nos Emirados, entre sexta e sábado, com tripulantes levados ao hospital. No Fórum de Doha, o Catar disse que os países do Golfo estão no meio de um conflito que ameaça rotas marítimas, energia e comida, e o chanceler iraniano avisou que o reforço militar dos EUA pode levar a novos combates. Neste domingo (06/12), o Irã divulgou um vídeo que, segundo ele, mostra o barco-drone americano usado para resgatar o piloto do F-16 abatido, apreendido pela Guarda Revolucionária; os EUA dizem que o piloto está estável. Nesta segunda (07/12), os militares dos EUA admitiram que o F-16 caído perto de Ormuz foi derrubado por engano por uma aeronave americana, o que aumenta a pressão sobre o secretário de Defesa, e disseram ter desabilitado no Golfo de Omã o navio de gás M/T Fogas, de bandeira angolana, que tentava furar o bloqueio naval ao Irã. Na noite de terça (08/12), a coalizão liderada pela Arábia Saudita disse que interceptou dois mísseis balísticos dos houthis sobre Riad, e a Kingdom Tower, um dos arranha-céus mais altos da cidade, foi danificada, com pelo menos 13 feridos. Nesta quarta (09/12), o Irã decretou um dia de fechamento de repartições públicas e aulas a distância para poupar combustível, com falta de gás agravada pelos ataques à sua infraestrutura, e conter um surto de gripe; serviços essenciais e bancos designados seguem funcionando. Nesta quinta (10/12), o parlamento de Israel aprovou o governo de Gadi Eisenkot, ex-chefe do Exército, que tomou posse como primeiro-ministro no lugar de Benjamin Netanyahu. Em 10/12, a Câmara dos EUA aprovou por 213 a 208 uma resolução que manda retirar as forças americanas da guerra sem autorização do Congresso; a medida não tem prazo nem corta verba, e uma parecida aprovada em junho pelas duas casas não parou as operações. Nesta sexta (11/12), o petróleo Brent chegou a cair para menos de US$ 85, o menor valor desde agosto, com a esperança de fim da guerra depois do voto da Câmara dos EUA e da saída de Netanyahu; antes da guerra estava perto de US$ 72. No Senado, uma emenda para cortar a verba de ataques ao Irã foi barrada, e o orçamento provisório que evita a paralisação do governo americano segue sem limites para a guerra, financiando as operações até março. Na noite de sexta (11/12), o Senado aprovou por 82 a 14 o orçamento que mantém o governo dos EUA funcionando até 19 de março e evita a paralisação; o texto não traz restrição à guerra com o Irã, que os democratas tentaram incluir. Na madrugada desta segunda (14/12), a Guarda Revolucionária disse ter atacado com drones um centro de comunicações da base aérea de Ali Al Salem, no Kuwait, usada pelos EUA; o Kuwait disse que suas defesas aéreas interceptaram os drones e condenou os ataques repetidos do Irã. O Irã também diz que os EUA atacaram sem sucesso uma torre de telecomunicações na ilha iraniana de Hengam no domingo. Ormuz segue fechado.",
       "impacto": "Petróleo acima de US$ 100 de março até o começo de novembro; em 18/11 o Brent estava perto de US$ 93, com o aumento dos estoques nos EUA segurando o preço apesar da nova troca de ataques. Os EUA liberaram 40 milhões de barris da reserva estratégica e a Agência Internacional de Energia coordena uma liberação de emergência. Enquanto Ormuz não reabrir, o risco no diesel continua. É o conflito que mais pesa no preço do combustível no Brasil; o governo prorrogou até 31/12 a isenção de impostos federais sobre gasolina e etanol.",
       "eventos": [
+        {
+          "data": "2026-12-14",
+          "titulo": "Irã diz ter atacado com drones base aérea no Kuwait; Kuwait condena e diz ter interceptado",
+          "url": "https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase",
+          "fonte": "Al Jazeera",
+          "tipo": "imprensa",
+          "novo": true
+        },
         {
           "data": "2026-12-12",
           "titulo": "Senado dos EUA aprova orçamento e evita paralisação do governo, sem restrição à guerra com o Irã",
           "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o",
           "fonte": "BBC News",
           "tipo": "imprensa",
-          "novo": true
+          "novo": false
         },
         {
           "data": "2026-12-11",
@@ -985,7 +1002,7 @@
           "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go",
           "fonte": "BBC News",
           "tipo": "imprensa",
-          "novo": true
+          "novo": false
         },
         {
           "data": "2026-12-11",
@@ -1334,7 +1351,7 @@
           "url": "https://www.aljazeera.com/news/2026/12/9/north-korea-fires-possible-ballistic-missile-into-the-sea",
           "fonte": "Al Jazeera",
           "tipo": "imprensa",
-          "novo": true
+          "novo": false
         },
         {
           "data": "2026-11-10",
@@ -1458,7 +1475,7 @@
           "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml",
           "fonte": "NOAA Climate Prediction Center",
           "tipo": "oficial",
-          "novo": true
+          "novo": false
         },
         {
           "data": "2026-12-03",
@@ -2692,15 +2709,12 @@
   ],
   "zcas": {
     "nome": "ZCAS (Zona de Convergência do Atlântico Sul)",
-    "situacao": "encerrada",
-    "nivel": "amarelo",
+    "situacao": "sem ZCAS",
+    "nivel": "verde",
     "episodio": "1º episódio do período chuvoso 2026-2027",
-    "inicio": "2026-11-29",
-    "fim_previsto": "2026-12-05",
-    "sobre_vale": true,
-    "resumo": "É a faixa de nuvens carregadas que fica parada por vários dias sobre o Sudeste e o Centro-Oeste e traz chuva quase sem parar. A janela prevista pela Climatempo para o primeiro episódio do período chuvoso, de 29/11 a 05/12, terminou no sábado, e a Defesa Civil de SP atribuiu à ZCAS a chuva de 01/12 e a chuva persistente de 03/12. Inmet e CPTEC não chegaram a declarar o episódio. A chuva deste domingo (06/12) vem de outro sistema, um cavado meteorológico, segundo a Defesa Civil de SP, e o Inmet trocou à tarde o aviso laranja do Vale por um amarelo e tem amarelo também na segunda e na terça (07 e 08/12); por isso o cartão fica em amarelo enquanto o solo segue encharcado. Sob El Niño a ZCAS tende a ser menos frequente e a ficar mais perto do litoral, mas a MetSul ressalta que isso não impede vários dias seguidos de chuva no Sudeste.",
-    "acumulado": "150 a 200 mm no Vale do Paraíba e no Litoral Norte entre 29/11 e 05/12; 200 a 300 mm no Sul de Minas e na Serra do RJ (Climatempo, estimativa que pode mudar).",
-    "impacto": "Vários dias de chuva sobre um solo que já está encharcado no Vale do Paraíba. O risco maior é o acumulado: deslizamento em encosta, alagamento e cheia de rios e córregos, mais do que um temporal isolado. Em Aparecida, que já está em situação de emergência, a chuva extra pesa mais.",
+    "sobre_vale": false,
+    "resumo": "Nenhum episódio de ZCAS, a faixa de chuva que fica parada por dias sobre o Sudeste, em curso ou previsto; o primeiro episódio do período chuvoso terminou em 05/12, e a chuva dos últimos dias no Vale veio de outros sistemas.",
+    "impacto": "Sem efeito de ZCAS no Vale do Paraíba ou em SP agora.",
     "eventos": [
       {
         "data": "2026-12-04",
@@ -2708,70 +2722,7 @@
         "url": "https://www.agenciasp.sp.gov.br/defesa-civil/previsao-do-tempo-para-domingo-06-em-sp-instabilidades-atmosfericas-continuam/",
         "fonte": "Defesa Civil do Estado de São Paulo (Agência SP)",
         "tipo": "oficial",
-        "novo": true
-      },
-      {
-        "data": "2026-12-04",
-        "titulo": "Previsão do tempo para sábado (05), em SP: instabilidades atmosféricas se intensificam",
-        "url": "https://www.agenciasp.sp.gov.br/defesa-civil/previsao-do-tempo-para-sabado-05-em-sp-instabilidades-atmosfericas-se-intensificam/",
-        "fonte": "Defesa Civil do Estado de São Paulo (Agência SP)",
-        "tipo": "oficial"
-      },
-      {
-        "data": "2026-12-04",
-        "titulo": "Temperaturas amenas e chuvas persistentes marcam o primeiro fim de semana de dezembro em São Paulo",
-        "url": "https://www.agenciasp.sp.gov.br/defesa-civil/temperaturas-amenas-e-chuvas-persistentes-marcam-o-primeiro-fim-de-semana-de-dezembro-em-sao-paulo-2/",
-        "fonte": "Defesa Civil do Estado de São Paulo (Agência SP)",
-        "tipo": "oficial"
-      },
-      {
-        "data": "2026-12-02",
-        "titulo": "Previsão do tempo para quinta-feira (03), em SP: céu bastante nublado e chuva persistente pela ZCAS",
-        "url": "https://www.agenciasp.sp.gov.br/defesa-civil/previsao-do-tempo-para-quinta-feira-03-em-sp-ceu-bastante-nublado/",
-        "fonte": "Defesa Civil do Estado de São Paulo (Agência SP)",
-        "tipo": "oficial"
-      },
-      {
-        "data": "2026-12-01",
-        "titulo": "Defesa Civil mantém alerta até domingo (6) no estado de São Paulo com previsão de chuvas, ventos e granizo",
-        "url": "https://www.agenciasp.sp.gov.br/defesa-civil/defesa-civil-mantem-alerta-ate-domingo-6-no-estado-de-sao-paulo-com-previsao-de-chuvas-ventos-e-granizo/",
-        "fonte": "Defesa Civil do Estado de São Paulo (Agência SP)",
-        "tipo": "oficial"
-      },
-      {
-        "data": "2026-11-30",
-        "titulo": "Previsão do tempo para terça-feira (01), em SP: instabilidades atmosféricas persistem",
-        "url": "https://www.agenciasp.sp.gov.br/defesa-civil/previsao-do-tempo-para-terca-feira-01-em-sp-instabilidades-atmosfericas-persistem/",
-        "fonte": "Defesa Civil do Estado de São Paulo (Agência SP)",
-        "tipo": "oficial"
-      },
-      {
-        "data": "2026-11-30",
-        "titulo": "Defesa Civil renova alerta para chuvas persistentes em todo o Estado de São Paulo até terça-feira (1º)",
-        "url": "https://www.agenciasp.sp.gov.br/defesa-civil/defesa-civil-alerta-chuvas/",
-        "fonte": "Defesa Civil do Estado de São Paulo (Agência SP)",
-        "tipo": "oficial"
-      },
-      {
-        "data": "2026-11-30",
-        "titulo": "Primeira ZCAS tem data para chegar com muita chuva; como o El Niño impacta?",
-        "url": "https://metsul.com/2026-11-30-zcas-el-nino-chuva/",
-        "fonte": "MetSul Meteorologia",
-        "tipo": "imprensa"
-      },
-      {
-        "data": "2026-11-27",
-        "titulo": "SP entra em alerta para chuva forte; volume pode superar 200 mm em áreas do Sudeste",
-        "url": "https://www.infomoney.com.br/brasil/sp-entra-em-alerta-para-chuva-forte-volume-pode-superar-200-mm-em-areas-do-sudeste/",
-        "fonte": "InfoMoney (Estadão Conteúdo)",
-        "tipo": "imprensa"
-      },
-      {
-        "data": "2026-11-26",
-        "titulo": "Primeira ZCAS do período chuvoso 2026/2027 se forma no início de dezembro",
-        "url": "https://www.climatempo.com.br/noticia/temporal/primeira-zcas-do-periodo-chuvoso-2026-2027-se-forma-no-inicio-de-dezembro",
-        "fonte": "Climatempo",
-        "tipo": "imprensa"
+        "novo": false
       }
     ]
   },
@@ -2788,8 +2739,57 @@
     "critico": "Ataque que interrompe serviço essencial (energia, água, saúde, alimento, transporte, telecomunicação ou pagamento)."
   },
   "regra_ciber": "Os ataques cibernéticos não mudam o nível do dia sozinhos. Sobem para AMARELO quando afetam energia, água, pagamento (PIX, bancos) ou abastecimento no Brasil, e para VERMELHO quando há ataque em larga escala a infraestrutura no Brasil ou serviço essencial fora do ar em SP ou no Vale do Paraíba.",
-  "ciber_resumo": "Muitos ataques nas últimas semanas: o maior roubo de cripto já registrado (Binance, atribuído pelo FBI à Coreia do Norte) e geladeiras de supermercados aquecidas à distância em pelo menos 11 países da Europa, com a 1ª onda atribuída pela França ao IRGC iraniano. Em 17/11, a Equinor, maior fornecedora de gás da Europa, informou um ciberataque em curso contra parte dos seus sistemas de TI, sem efeito na produção segundo a imprensa. No Brasil, o Porto de Santos ficou sem sistemas de TI desde 06/11, mas operou normalmente, e a Caixa Vida e Previdência (subsidiária da Caixa, não o banco) revelou o vazamento de nome e CPF de 7,6 milhões de clientes. Em 19/11, a Comissão Europeia informou um ciberataque que deixou sistemas fora do ar por quase dez dias, e o iFood confirmou uma invasão que expôs dados de clientes e entregadores; nos EUA, o FBI investiga uma suspeita de invasão na sua base nacional criminal. Nada derrubou bancos, PIX, energia ou água no Brasil. Em 23/11, o Wall Street Journal revelou que os EUA investigam o Irã por ciberataques contra até 50 navios de energia e carga perigosa. Em 30/11, o banco central de Gana limitou saques em bancos e carteiras de celular depois de ataques ao sistema financeiro; no Japão, a geradora JERA confirmou uma invasão sem efeito conhecido no fornecimento, e a Tchéquia tirou do ar portais do governo. À noite, o governo do Canadá disse que detectou invasão nas suas redes, aparentemente feita com ferramentas de inteligência artificial, e que pode tirar alguns serviços online do ar por precaução. No Reino Unido, um ciberataque deixou fora do ar desde 26/11 os serviços online de aposentadorias e benefícios sociais; em 30/11, o primeiro-ministro disse que o ataque provavelmente foi feito com inteligência artificial, sem indício de roubo de dados. Em 02/12, depois do ataque aos serviços de aposentadoria, o ministro de IA do Reino Unido sugeriu que as pessoas tenham uma segunda conta bancária, como já recomendava o órgão regulador financeiro britânico, para não ficar sem acesso ao dinheiro se um banco sair do ar. No domingo (06/12), a LG Energy Solution, maior fabricante de baterias da Coreia do Sul, parou suas fábricas no mundo depois de um ciberataque e retomou a produção nesta segunda; no Japão, a WHI Holdings adiou a maior estreia na bolsa do ano depois de ter dados roubados. Na sexta (04/12), a Transnet, que opera os portos da África do Sul, parou 5 terminais de contêiner por um ciberataque e diz que já se recupera; nesta terça (08/12), a Woolworths, maior rede de supermercados da Austrália, tirou do ar as compras online depois de um novo ataque, com as lojas abertas. Nesta quarta (09/12), um ataque de negação de serviço deixou fora do ar por horas o internet banking do NAB, um dos quatro grandes bancos da Austrália, que diz não haver dados comprometidos. Nos EUA, a Principal, grande administradora de planos de aposentadoria, mantém o acesso dos clientes às contas limitado desde 03/12, depois de detectar atividade suspeita nos seus sistemas; a empresa diz que o dinheiro segue aplicado.",
+  "ciber_resumo": "Muitos ataques nas últimas semanas: o maior roubo de cripto já registrado (Binance, atribuído pelo FBI à Coreia do Norte) e geladeiras de supermercados aquecidas à distância em pelo menos 11 países da Europa, com a 1ª onda atribuída pela França ao IRGC iraniano. Em 17/11, a Equinor, maior fornecedora de gás da Europa, informou um ciberataque em curso contra parte dos seus sistemas de TI, sem efeito na produção segundo a imprensa. No Brasil, o Porto de Santos ficou sem sistemas de TI desde 06/11, mas operou normalmente, e a Caixa Vida e Previdência (subsidiária da Caixa, não o banco) revelou o vazamento de nome e CPF de 7,6 milhões de clientes. Em 19/11, a Comissão Europeia informou um ciberataque que deixou sistemas fora do ar por quase dez dias, e o iFood confirmou uma invasão que expôs dados de clientes e entregadores; nos EUA, o FBI investiga uma suspeita de invasão na sua base nacional criminal. Nada derrubou bancos, PIX, energia ou água no Brasil. Em 23/11, o Wall Street Journal revelou que os EUA investigam o Irã por ciberataques contra até 50 navios de energia e carga perigosa. Em 30/11, o banco central de Gana limitou saques em bancos e carteiras de celular depois de ataques ao sistema financeiro; no Japão, a geradora JERA confirmou uma invasão sem efeito conhecido no fornecimento, e a Tchéquia tirou do ar portais do governo. À noite, o governo do Canadá disse que detectou invasão nas suas redes, aparentemente feita com ferramentas de inteligência artificial, e que pode tirar alguns serviços online do ar por precaução. No Reino Unido, um ciberataque deixou fora do ar desde 26/11 os serviços online de aposentadorias e benefícios sociais; em 30/11, o primeiro-ministro disse que o ataque provavelmente foi feito com inteligência artificial, sem indício de roubo de dados. Em 02/12, depois do ataque aos serviços de aposentadoria, o ministro de IA do Reino Unido sugeriu que as pessoas tenham uma segunda conta bancária, como já recomendava o órgão regulador financeiro britânico, para não ficar sem acesso ao dinheiro se um banco sair do ar. No domingo (06/12), a LG Energy Solution, maior fabricante de baterias da Coreia do Sul, parou suas fábricas no mundo depois de um ciberataque e retomou a produção nesta segunda; no Japão, a WHI Holdings adiou a maior estreia na bolsa do ano depois de ter dados roubados. Na sexta (04/12), a Transnet, que opera os portos da África do Sul, parou 5 terminais de contêiner por um ciberataque e diz que já se recupera; nesta terça (08/12), a Woolworths, maior rede de supermercados da Austrália, tirou do ar as compras online depois de um novo ataque, com as lojas abertas. Nesta quarta (09/12), um ataque de negação de serviço deixou fora do ar por horas o internet banking do NAB, um dos quatro grandes bancos da Austrália, que diz não haver dados comprometidos. Nos EUA, a Principal, grande administradora de planos de aposentadoria, mantém o acesso dos clientes às contas limitado desde 03/12, depois de detectar atividade suspeita nos seus sistemas; a empresa diz que o dinheiro segue aplicado. No Brasil, criminosos desviaram cerca de R$ 140 milhões por Pix de uma conta interna da Caixa, revelado em 11/12; o banco recuperou cerca de 90%, diz que clientes não perderam nada e o Pix seguiu funcionando. Nesta segunda (14/12), o Reino Unido atribuiu ao FSB russo um ciberataque de junho ao seu setor de energia, de efeito limitado, e anunciou sanções.",
   "ciber": [
+    {
+      "id": "fsb-energia-reino-unido",
+      "nome": "Reino Unido culpa a Rússia por ataque ao setor de energia",
+      "nivel": "monitorar",
+      "data": "2026-12-14",
+      "alvo": "Setor de energia do Reino Unido (ataque de junho de 2026)",
+      "ator": "FSB, Centro 16 (serviço de segurança da Rússia)",
+      "atribuicao": "oficial",
+      "paises": [
+        "826",
+        "643"
+      ],
+      "resumo": "O primeiro-ministro britânico, Andy Burnham, disse nesta segunda (14/12) que é quase certo que o FSB russo fez um ciberataque ao setor de energia do país em junho, o primeiro ataque russo atribuído à infraestrutura de energia britânica, e anunciou sanções contra a unidade. É a mesma unidade que o governo diz ter atacado a rede elétrica da Polônia em dezembro de 2025.",
+      "impacto": "Segundo o governo britânico, o efeito foi limitado e não ameaçou o fornecimento de energia. A inteligência britânica prevê mais ataques híbridos da Rússia na Europa em 2027. Nenhum efeito no Brasil.",
+      "eventos": [
+        {
+          "data": "2026-12-14",
+          "titulo": "UK blames Russia for energy sector cyberattack, sanctions spy unit",
+          "url": "https://www.dw.com/en/uk-blames-russia-for-energy-sector-cyberattack-sanctions-spy-unit/a-80215510",
+          "fonte": "DW",
+          "tipo": "imprensa",
+          "novo": true
+        }
+      ]
+    },
+    {
+      "id": "caixa-pix",
+      "nome": "Desvio de R$ 140 milhões por Pix na Caixa (Brasil)",
+      "nivel": "grave",
+      "data": "2026-12-11",
+      "alvo": "Caixa Econômica Federal, conta interna de um departamento do banco",
+      "ator": "Desconhecido",
+      "atribuicao": "desconhecida",
+      "paises": [
+        "076"
+      ],
+      "resumo": "Criminosos invadiram sistemas da Caixa e desviaram cerca de R$ 140 milhões de uma conta interna do banco por transferências via Pix, segundo apuração do UOL repercutida pelo Times Brasil. O banco recuperou cerca de 90% do valor. A Polícia Federal acompanha o caso.",
+      "impacto": "A Caixa diz que não houve perda para clientes nem vazamento de dados de correntistas, e o Pix seguiu funcionando. É o maior caso do ano num banco público brasileiro e mostra que o sistema de pagamentos é alvo. Vale ter mais de um banco e um pouco de dinheiro em espécie.",
+      "eventos": [
+        {
+          "data": "2026-12-11",
+          "titulo": "Hackers invadem sistemas da Caixa e transferem R$ 140 milhões por meio de Pix",
+          "url": "https://timesbrasil.com.br/brasil/hackers-invadem-sistemas-da-caixa-e-transferem-r-140-milhoes-por-meio-de-pix/",
+          "fonte": "Times Brasil (CNBC)",
+          "tipo": "imprensa",
+          "novo": true
+        }
+      ]
+    },
     {
       "id": "principal",
       "nome": "Contas de aposentadoria da Principal fora do ar (EUA)",
@@ -2810,7 +2810,7 @@
           "url": "https://www.principal.com/service-update",
           "fonte": "Principal Financial Group",
           "tipo": "oficial",
-          "novo": true
+          "novo": false
         }
       ]
     },
@@ -4013,9 +4013,9 @@
       "pergunta": "Dengue, chikungunya e surtos no Vale e no mundo",
       "nivel": "amarelo",
       "valor": "São José dos Campos segue no nível 3 de 4 de dengue na semana 48 (444 casos estimados, 61,2 por 100 mil habitantes); as outras 8 cidades acompanhadas seguem em nível 1 ou 2. A capital também está no nível 3.",
-      "resumo": "Pelo InfoDengue, São José dos Campos segue com transmissão sustentada de dengue, com o número de reprodução do vírus acima de 1; não há epidemia declarada no Vale. O calor e a chuva do El Niño favorecem o mosquito. Fora do Brasil, o surto do vírus Nipah no sul da Índia já matou cinco pessoas; não há caso fora da Índia.",
+      "resumo": "Pelo InfoDengue, São José dos Campos segue com transmissão sustentada de dengue, sem epidemia declarada no Vale. O calor e a chuva do El Niño favorecem o mosquito, e a semana começa com calor de mais de 30 graus.",
       "casa": "Repelente, soro de reidratação oral e uma volta semanal pela casa para tirar água parada de pratos de vaso, calhas e baldes.",
-      "atualizado": "2026-12-12",
+      "atualizado": "2026-12-14",
       "eventos": [
         {
           "data": "2026-12-09",
@@ -4048,10 +4048,10 @@
       "nome": "Combustível e abastecimento",
       "pergunta": "Diesel, gasolina, greves e a Via Dutra",
       "nivel": "verde",
-      "valor": "Sem falta nos postos nem greve convocada. O governo prorrogou até 31/12 a isenção federal sobre gasolina e etanol. Ormuz segue fechado.",
-      "resumo": "Os combustíveis seguem mais caros e pressionam a inflação, mas não há notícia de falta nos postos do Vale nem de greve de caminhoneiros ou petroleiros marcada. Um decreto de quarta (09/12) prorrogou até 31 de dezembro a isenção de PIS, Cofins e Cide sobre a gasolina e de PIS e Cofins sobre o etanol, o que segura o preço na bomba por mais três semanas.",
+      "valor": "Sem falta nos postos nem greve convocada. Isenção federal sobre gasolina e etanol vale até 31/12. Ormuz segue fechado, e o Brent voltou a passar de US$ 83 depois de cair ao menor valor desde agosto.",
+      "resumo": "Não há notícia de falta de combustível nos postos do Vale nem de greve de caminhoneiros ou petroleiros marcada. O petróleo caiu na semana passada com a troca de governo em Israel e o voto no Congresso dos EUA contra a guerra, e subiu um pouco nesta segunda com novos ataques no Golfo. A isenção de PIS, Cofins e Cide na gasolina e no etanol segura o preço na bomba até 31 de dezembro.",
       "casa": "Manter o tanque acima da metade enquanto Ormuz estiver fechado.",
-      "atualizado": "2026-12-12",
+      "atualizado": "2026-12-14",
       "eventos": [
         {
           "data": "2026-12-10",
@@ -4059,7 +4059,7 @@
           "url": "https://www.cnnbrasil.com.br/economia/governo-prorroga-desoneracao-da-gasolina-e-etanol-ate-31-de-dezembro/",
           "fonte": "CNN Brasil",
           "tipo": "imprensa",
-          "novo": true
+          "novo": false
         },
         {
           "data": "2026-11-10",
@@ -4084,18 +4084,34 @@
       "nome": "Deslizamento e cheia",
       "pergunta": "Alertas do Cemaden e o rio Paraíba do Sul",
       "nivel": "amarelo",
-      "valor": "Nenhum alerta do Cemaden em vigor no Vale e no Litoral Norte neste sábado. O Inmet mantém aviso amarelo de tempestade em todo o Vale no sábado, no domingo e na terça (15/12).",
-      "resumo": "A chuva de sexta e deste sábado provocou dois deslizamentos em Guaratinguetá, interditados por prevenção, alagou estradas rurais em Cunha e fez o Rio Paraitinga transbordar por algumas horas em São Luiz do Paraitinga, sem feridos nem desalojados. A Defesa Civil do Estado pede atenção redobrada onde o solo já está encharcado e prevê chuva mais forte no domingo, com 40 a 60 mm no Vale no fim de semana. Aparecida continua em situação de emergência.",
+      "valor": "Nenhum alerta do Cemaden em vigor em todo o estado de SP nesta segunda. O Inmet não tem aviso para o Vale hoje e tem aviso amarelo de tempestade para todo o estado na terça (15/12).",
+      "resumo": "A chuva de sexta e sábado provocou dois deslizamentos interditados em Guaratinguetá, alagou estradas em Cunha, fez o Rio Paraitinga transbordar por algumas horas e, em Taubaté e Pindamonhangaba, derrubou parte de um muro, alagou duas casas e deixou uma casa ilhada, sem feridos. O solo segue encharcado e a chuva volta na terça, com até 50 mm no dia. Aparecida continua em situação de emergência.",
       "casa": "Quem mora em encosta ou beira de córrego: mochila pronta e o alerta por SMS ativo (CEP para 40199).",
-      "atualizado": "2026-12-12",
+      "atualizado": "2026-12-14",
       "eventos": [
+        {
+          "data": "2026-12-14",
+          "titulo": "Inmet: aviso amarelo de tempestade em todo o estado de SP, incluindo o Vale e a capital, em 15/12",
+          "url": "https://apiprevmet3.inmet.gov.br/aviso/getByID/56698",
+          "fonte": "Inmet",
+          "tipo": "oficial",
+          "novo": true
+        },
+        {
+          "data": "2026-12-13",
+          "titulo": "Defesa Civil de Taubaté atende ocorrências: muro desabado, erosão, queda de árvore e cano rompido",
+          "url": "https://agoravale.com.br/noticias/previsao-do-tempo/defesa-civil-atende-ocorrencias-provocadas-pelas-chuvas-e-identifica-erosao-queda-de-arvore-e-danos-estruturais-em-taubate",
+          "fonte": "AgoraVale",
+          "tipo": "imprensa",
+          "novo": true
+        },
         {
           "data": "2026-12-12",
           "titulo": "Defesa Civil de SP alerta para temporais e chuva intensa até domingo (13)",
           "url": "https://www.agenciasp.sp.gov.br/defesa-civil/defesa-civil-do-estado-de-sp-alerta-para-temporais-e-chuva-intensa-ate-domingo-13/",
           "fonte": "Defesa Civil do Estado de São Paulo (Agência SP)",
           "tipo": "oficial",
-          "novo": true
+          "novo": false
         },
         {
           "data": "2026-12-13",
@@ -4111,7 +4127,7 @@
           "url": "https://www.cbnvale.com.br/chuva-provoca-alagamentos-interdicoes-e-deslizamentos-em-cidades-do-vale-do-paraiba/",
           "fonte": "CBN Vale",
           "tipo": "imprensa",
-          "novo": true
+          "novo": false
         },
         {
           "data": "2026-12-12",
@@ -4144,22 +4160,6 @@
           "fonte": "Cemaden",
           "tipo": "oficial",
           "novo": false
-        },
-        {
-          "data": "2026-12-10",
-          "titulo": "Governo de SP mantém gabinete de crise; Lorena tem 58 casas alagadas e ponte interditada",
-          "url": "https://www.agenciasp.sp.gov.br/defesa-civil/governo-de-sp-mantem-gabinete-de-crise-nesta-quinta-feira-10-diante-da-previsao-de-novas-chuvas/",
-          "fonte": "Defesa Civil de SP (Agência SP)",
-          "tipo": "oficial",
-          "novo": false
-        },
-        {
-          "data": "2026-12-10",
-          "titulo": "Previsão do tempo para sexta-feira (11), em SP: regiões permanecem em estado de atenção",
-          "url": "https://www.agenciasp.sp.gov.br/defesa-civil/previsao-do-tempo-para-sexta-feira-11-em-sp-regioes-permanecem-em-estado-de-atencao/",
-          "fonte": "Defesa Civil do Estado de São Paulo (Agência SP)",
-          "tipo": "oficial",
-          "novo": false
         }
       ]
     },
@@ -4167,11 +4167,11 @@
       "id": "energia",
       "nome": "Energia",
       "pergunta": "Reservatórios, bandeira tarifária e apagões",
-      "nivel": "amarelo",
-      "valor": "Reservatórios do Sudeste e Centro-Oeste em 60,4% (10/12), subindo 2,4 pontos em 7 dias. Bandeira verde em dezembro.",
-      "resumo": "As hidrelétricas do Sudeste estão enchendo com a chuva e não há risco de racionamento. O indicador segue em amarelo pela rede de distribuição: o aviso laranja do Inmet para a capital neste sábado fala em risco de corte de energia e queda de árvores, e há aviso amarelo de tempestade no Vale até terça (15/12). O monitor não encontrou corte generalizado no Vale do Paraíba.",
+      "nivel": "verde",
+      "valor": "Reservatórios do Sudeste e Centro-Oeste em 61,0% (12/12), subindo 2,6 pontos em 7 dias. Bandeira verde em dezembro.",
+      "resumo": "As hidrelétricas do Sudeste estão enchendo com a chuva e não há risco de racionamento. O aviso laranja que falava em risco de corte de luz na capital acabou no sábado; o aviso amarelo de terça fala em risco baixo de corte de energia. O monitor não encontrou corte generalizado no Vale ou na capital, e o indicador volta ao verde.",
       "casa": "Lanterna, carregador portátil carregado e geladeira fechada ao máximo se a luz cair por temporal.",
-      "atualizado": "2026-12-12",
+      "atualizado": "2026-12-14",
       "eventos": [
         {
           "data": "2026-12-12",
@@ -4179,7 +4179,7 @@
           "url": "https://apiprevmet3.inmet.gov.br/aviso/getByID/56675",
           "fonte": "Inmet",
           "tipo": "oficial",
-          "novo": true
+          "novo": false
         },
         {
           "data": "2026-12-09",
@@ -4206,7 +4206,7 @@
           "novo": false
         },
         {
-          "data": "2026-12-06",
+          "data": "2026-12-12",
           "titulo": "Energia armazenada nos reservatórios por subsistema",
           "url": "https://www.ons.org.br/paginas/energia-agora/reservatorios",
           "fonte": "ONS",
@@ -4228,10 +4228,10 @@
       "nome": "Clima espacial e nuclear",
       "pergunta": "Tempestade solar e usinas em zona de guerra",
       "nivel": "verde",
-      "valor": "Índice Kp máximo de 3,7 nas últimas 24 horas (tempestade forte começa em 7).",
-      "resumo": "Sem tempestade geomagnética, que é o que pode afetar GPS, rádio e rede elétrica. Na quinta (03/12), um acidente durante manutenção numa área não nuclear do centro de pesquisa nuclear de Sarov, na Rússia, matou 5 pessoas; o centro diz que não houve ameaça a materiais físseis, às pessoas ou ao ambiente. Nenhuma notícia nova de incidente na usina de Zaporizhzhia, na Ucrânia.",
+      "valor": "Índice Kp máximo de 2,7 nas últimas 24 horas (tempestade forte começa em 7).",
+      "resumo": "Sem tempestade geomagnética, que é o que pode afetar GPS, rádio e rede elétrica. Nenhuma notícia nova de incidente na usina de Zaporizhzhia, na Ucrânia, nem no centro nuclear de Sarov, na Rússia, depois do acidente de 03/12.",
       "casa": "Nada a fazer além do kit de sempre.",
-      "atualizado": "2026-12-12",
+      "atualizado": "2026-12-14",
       "eventos": [
         {
           "data": "2026-12-04",
@@ -4241,7 +4241,7 @@
           "tipo": "imprensa"
         },
         {
-          "data": "2026-12-04",
+          "data": "2026-12-14",
           "titulo": "Planetary K-index",
           "url": "https://www.swpc.noaa.gov/products/planetary-k-index",
           "fonte": "NOAA Space Weather Prediction Center",
@@ -4261,18 +4261,26 @@
       "nome": "Ordem pública e dinheiro",
       "pergunta": "Pix, bancos, remédios e segurança em SP",
       "nivel": "verde",
-      "valor": "Pix e bancos funcionando; sem ataques coordenados em SP; sem falta de remédio comum.",
-      "resumo": "Nenhuma notícia de Pix ou bancos fora do ar, de ataques coordenados em São Paulo ou de falta de remédio de uso contínuo nas últimas 48 horas. Na quarta (09/12), o Copom manteve a Selic em 13,75% ao ano pela segunda vez seguida, citando a guerra no Oriente Médio, o El Niño e o dólar; os juros do crédito seguem altos.",
+      "valor": "Pix e bancos funcionando; sem ataques coordenados em SP; sem falta de remédio comum. Desvio de R$ 140 milhões de uma conta interna da Caixa, sem perda para clientes.",
+      "resumo": "Criminosos desviaram cerca de R$ 140 milhões por Pix de uma conta interna da Caixa; o banco recuperou cerca de 90%, diz que clientes não perderam dinheiro nem dados, e o Pix não saiu do ar. Por isso o indicador segue verde. A Selic segue em 13,75% ao ano e os juros do crédito seguem altos.",
       "casa": "Um pouco de dinheiro em espécie e 30 dias de remédio de uso contínuo.",
-      "atualizado": "2026-12-12",
+      "atualizado": "2026-12-14",
       "eventos": [
+        {
+          "data": "2026-12-11",
+          "titulo": "Hackers invadem sistemas da Caixa e transferem R$ 140 milhões por meio de Pix",
+          "url": "https://timesbrasil.com.br/brasil/hackers-invadem-sistemas-da-caixa-e-transferem-r-140-milhoes-por-meio-de-pix/",
+          "fonte": "Times Brasil (CNBC)",
+          "tipo": "imprensa",
+          "novo": true
+        },
         {
           "data": "2026-12-09",
           "titulo": "Copom mantém juros básicos em 13,75% ao ano pela segunda vez seguida",
           "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/copom-mantem-juros-basicos-em-1375-ao-ano-por-segunda-vez-seguida",
           "fonte": "Agência Brasil",
           "tipo": "imprensa",
-          "novo": true
+          "novo": false
         },
         {
           "data": "2026-12-07",
