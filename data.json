@@ -1,6 +1,6 @@
 {
-  "atualizado": "2026-12-15",
-  "hora": "17:33",
+  "atualizado": "2026-12-16",
+  "hora": "06:03",
   "criterios": {
     "verde": "Nada novo, ou só repercussão de orientações antigas.",
     "amarelo": "Orientação nova ou ampliada (país novo, prazo maior, lei aprovada), incidente relevante de infraestrutura, ou algo que afete abastecimento ou energia no Brasil.",
@@ -309,6 +309,15 @@
       "intensidade": "moderado",
       "motivo": "O nível segue amarelo porque o solo continua encharcado no Vale do Paraíba e a chuva piora: o Inmet subiu para laranja o aviso de tempestade desta quarta (16/12), do meio-dia à meia-noite, no Vale, no Litoral Norte e na capital, com 50 a 100 mm no dia, ventos de 60 a 100 km/h e granizo, e estendeu os avisos amarelos até sábado (19/12). O Cemaden, órgão federal de alertas de desastre, mantém alertas moderados de cheia em São José dos Campos e em Campos do Jordão, e de cheia e deslizamento em Caraguatatuba. Na capital, a chuva da noite de segunda matou duas mulheres arrastadas por enxurrada, na Raposo Tavares e na Vila Guilherme, deixou três feridos e 18 desalojados, segundo a Defesa Civil de SP. Lá fora, o Irã voltou a atacar navios em Ormuz na segunda, e a Nova Zelândia passou a orientar estoque para pelo menos três dias por causa do risco de ciberataques. Rússia e Ucrânia começaram nesta terça a maior troca de prisioneiros da guerra.",
       "brasil": "O Inmet emitiu aviso laranja de tempestade para esta quarta (16/12), das 12h às 23h59, no Vale do Paraíba, no Litoral Norte e na capital, com chuva de 50 a 100 mm no dia, ventos de 60 a 100 km/h, granizo e risco de falta de luz, queda de árvores e alagamentos; os avisos amarelos de tempestade seguem até sábado (19/12). O Cemaden tem alertas moderados de risco hidrológico em São José dos Campos e Campos do Jordão desde a meia-noite, e de risco hidrológico e de deslizamento em Caraguatatuba desde a noite de segunda; são 18 alertas em vigor no estado. Na capital, o CGE pôs toda a cidade em estado de atenção para alagamentos às 22h05 de segunda e a Defesa Civil mandou alerta pelo celular às 22h34; pouco depois, duas mulheres morreram arrastadas por enxurrada, na Raposo Tavares e na Vila Guilherme, um muro caiu sobre três casas na Freguesia do Ó e um deslizamento derrubou duas casas na Brasilândia, com três feridos e 18 desalojados no total, segundo a Defesa Civil de SP; a cidade teve 1.806 raios em 24 horas. Aparecida segue em situação de emergência. Pelo InfoDengue, a dengue está no nível 3 de 4 em São José dos Campos e na capital. Os reservatórios das hidrelétricas do Sudeste estão em 60%. A isenção federal sobre gasolina e etanol vale até 31/12. Não há ataque cibernético novo a bancos, Pix, energia ou água no Brasil. A orientação de kit de 72 horas da Defesa Civil Nacional não mudou. A Defesa Civil orienta não atravessar ruas alagadas nem trechos com correnteza, ficar longe de córregos e encostas, buscar abrigo fechado durante raios e ativar os alertas gratuitos pelo SMS 40199 com o CEP.",
+      "guerra": "alta",
+      "ciber": "alta"
+    },
+    {
+      "data": "2026-12-16",
+      "nivel": "amarelo",
+      "intensidade": "moderado",
+      "motivo": "O nível segue amarelo porque o solo continua encharcado no Vale do Paraíba e hoje vem a chuva mais forte da semana: o Inmet mantém o aviso laranja de tempestade desta quarta (16/12), do meio-dia à meia-noite, no Vale, no Litoral Norte e na capital, com 50 a 100 mm no dia, ventos de 60 a 100 km/h e granizo, e segue com avisos amarelos até sábado (19/12). A Defesa Civil de SP prevê de 50 a 100 mm entre quarta e quinta no Vale e na capital com a passagem de uma frente fria, e alerta para alagamentos, enxurradas e deslizamentos. O Cemaden, órgão federal de alertas de desastre, mantém alerta moderado de deslizamento em Caraguatatuba; os alertas de São José dos Campos e de Campos do Jordão saíram do painel. Lá fora, mísseis russos mataram sete pessoas em Kiev na noite de terça, com a troca de prisioneiros em andamento, e na Espanha a Redsys, rede que processa os pagamentos com cartão dos bancos, confirmou o vazamento de dados de cerca de 500 mil cartões.",
+      "brasil": "O Inmet mantém o aviso laranja de tempestade para esta quarta (16/12), das 12h às 23h59, no Vale do Paraíba, no Litoral Norte e na capital, com chuva de 50 a 100 mm no dia, ventos de 60 a 100 km/h, granizo e risco de falta de luz, queda de árvores e alagamentos; os avisos amarelos de tempestade seguem até sábado (19/12). A Defesa Civil de SP alerta para chuva intensa entre quarta e quinta (17/12) com a passagem de uma frente fria: de 50 a 100 mm em dois dias no Vale do Paraíba, na capital, na Grande São Paulo e em outras regiões do leste e do centro do estado, com raios, rajadas de vento, granizo isolado e queda de temperatura. O Cemaden mantém alerta moderado de deslizamento em Caraguatatuba; os alertas de cheia em São José dos Campos e em Campos do Jordão não aparecem mais no painel, e há 7 alertas em vigor no estado. Na capital, a chuva da noite de segunda matou duas mulheres arrastadas por enxurrada, segundo a Defesa Civil de SP. Aparecida segue em situação de emergência. Pelo InfoDengue, a dengue está no nível 3 de 4 em São José dos Campos e na capital. Os reservatórios das hidrelétricas do Sudeste estão em 61%. A isenção federal sobre gasolina e etanol vale até 31/12. Não há ataque cibernético novo a bancos, Pix, energia ou água no Brasil. A orientação de kit de 72 horas da Defesa Civil Nacional não mudou. A Defesa Civil orienta não atravessar ruas alagadas nem trechos com correnteza, recolher objetos soltos de quintais e sacadas, ficar longe de árvores, postes e encostas, observar rachaduras no solo e nas paredes, buscar abrigo fechado durante raios e ativar os alertas gratuitos pelo SMS 40199 com o CEP; emergência pelo 199 ou pelos Bombeiros no 193.",
       "guerra": "alta",
       "ciber": "alta"
     }
@@ -686,7 +695,7 @@
           "url": "https://www.aljazeera.com/news/2026/12/15/qatar-lng-gas-carrier-hit-by-unidentified-object-in-strait-of-hormuz",
           "fonte": "Al Jazeera",
           "tipo": "imprensa",
-          "novo": true
+          "novo": false
         },
         {
           "data": "2026-12-14",
@@ -694,7 +703,7 @@
           "url": "https://maritime-executive.com/article/product-tanker-burns-after-suspected-drone-boat-attack-in-strait-of-hormuz",
           "fonte": "The Maritime Executive",
           "tipo": "imprensa",
-          "novo": true
+          "novo": false
         },
         {
           "data": "2026-12-14",
@@ -1027,16 +1036,24 @@
         "804"
       ],
       "desde": "2022-02-24",
-      "resumo": "Guerra em curso. O cessar-fogo local de 6 dias em Kherson (Oleshky) terminou em 01/11/2026, depois da retirada de cerca de 800 civis. Em 02/11, um ataque russo a um ponto de ajuda em Komyshuvakha (Zaporíjia) matou mais de 40 pessoas. A Rússia segue atacando a rede de energia (9 regiões atingidas na noite de 05/11). Em 05/11, Trump recebeu o enviado de Putin, Kirill Dmitriev, e disse que um acordo está muito perto, sem dar termos. Conversas de paz em Abu Dhabi seguem previstas para 10 e 11/11. Em 07/11, mísseis balísticos russos danificaram a Ponte Norte de Kiev; a Rússia levará o vice-chanceler Ryabkov às conversas de Abu Dhabi (10-11/11) e a Alemanha disse que não tem mais Patriot para enviar por ora. Em 09/11, drones ucranianos atingiram a refinaria Kirishi, a 2ª maior da Rússia, e a usina nuclear de Zaporíjia ficou cerca de 10 horas sem energia externa (AIEA). UE, OTAN, Alemanha, França e Reino Unido vão participar das conversas de Abu Dhabi (10-11/11). Em 10/11 começaram dois dias de conversas entre EUA, Rússia e Ucrânia em Abu Dhabi; um funcionário dos EUA vê \"um pouco de flexibilidade\" sobre território. No mesmo dia, a Rússia atacou a energia em 8 regiões (cortes de emergência em Kiev) e drones ucranianos deixaram toda a Crimeia ocupada sem luz. Em 11/11, o 2º dia das conversas de Abu Dhabi terminou em menos de duas horas, sem avanço; drones ucranianos provocaram incêndio no porto de Ust-Luga, no Báltico, e dois mísseis de cruzeiro russos entraram no espaço aéreo da Moldávia durante um ataque à Ucrânia que deixou oito regiões com cortes de energia. Em 16-17/11, depois de um ataque russo com mísseis balísticos que atingiu duas pontes de Kiev, a Ucrânia derrubou parte da ponte da Crimeia. Sete drones russos entraram no espaço aéreo da Moldávia, um deles sobre Chisinau. Trump diz que pode conversar com Putin em separado na China, e Zelensky anunciou conversas em Berlim com os EUA e aliados europeus. Na cúpula de 19/11 na China não houve acordo sobre a Ucrânia. Em 21/11, drones atingiram no Golfo da Finlândia o Sparta II, cargueiro de uma empresa que atende o Ministério da Defesa russo, a caminho de Kaliningrado; a tripulação foi retirada e o navio pegou fogo. O exército finlandês diz que o ataque foi provavelmente da Ucrânia. Em 22/11, drones navais ucranianos afundaram a corveta russa Merkury na base naval de Benghazi, na Líbia, e atingiram o cargueiro Angara; Zelensky confirmou em 23/11. Na mesma noite, um ataque russo derrubou parte de um prédio em Dymer, perto de Kiev, e matou ao menos 11 pessoas. Em 20/11, durante um grande ataque russo à Ucrânia, três mísseis de cruzeiro russos Kh-101 caíram em três pontos do sudeste da Polônia, perto da fronteira, sem feridos nem danos à infraestrutura; um caiu perto de onde tropas da Coalizão dos Dispostos faziam exercício. O governo polonês diz que não foi acidente, a OTAN mandou um avião-radar AWACS para a Polônia e a Rússia nega que os mísseis fossem seus. A Polônia planeja uma zona de exclusão aérea na fronteira leste. Em 01/12, a Rússia fez um raro ataque em massa de dia contra Kiev, com mísseis de cruzeiro, balísticos e drones: todas as pontes da capital foram fechadas, um prédio e um hospital no distrito de Obolon foram atingidos, ao menos 2 pessoas morreram e 11 ficaram feridas, e muita gente se abrigou no metrô. Em 01/12, um raro ataque russo de dia contra Kiev e Cherkasy matou ao menos 5 pessoas, danificou a residência do embaixador britânico e mirou uma ponte sobre o rio Dnipro. Em 02/12, um míssil russo atingiu a rodoviária de Kharkiv e matou ao menos 6 pessoas; a Rússia diz ter derrubado mais de 850 drones ucranianos na mesma noite. Ainda em 02/12, ataques russos com drones e mísseis mataram ao menos 25 pessoas no país, 10 delas em Kiev, onde a fachada da embaixada da Alemanha foi danificada, sem feridos entre os funcionários. Em 03/12, terceiro dia seguido de ataques russos de dia contra Kiev, o teto de um shopping no bairro de Obolon foi atingido e ao menos 4 pessoas morreram; o ataque veio minutos depois do fim do alerta aéreo. Na noite de 04/12, mísseis balísticos e drones russos atingiram seis prédios residenciais no distrito de Dniprovskyi, em Kiev, e mataram ao menos 2 pessoas; o alerta digital chegou só um minuto antes das explosões. No mesmo dia, Europa, Ucrânia e EUA se reuniram para alinhar posições antes de novas conversas com a Rússia. Em 08/12, a BBC informou que o secretário de Defesa dos EUA preparou uma ordem para suspender o apoio à Ucrânia e retirar tropas da Europa se o governo americano parar por falta de orçamento depois de sexta (11/12); a medida é vista como pressão sobre o Congresso. Em 09/12, a Câmara dos EUA aprovou um orçamento provisório até março para evitar a paralisação do governo, que ainda depende do Senado antes do prazo de sexta (11/12). Nesta sexta (11/12), 29 pessoas morreram em ataques na Ucrânia: um ataque russo a um ônibus em Zaporíjia matou 20, outro a um micro-ônibus matou 5, e um carro-bomba em Kiev matou quatro pessoas, entre elas três militares de alta patente. Depois de falar com Putin, Trump disse que a Rússia aceitou uma trégua de 31/12 a 02/01 e de 06 a 08/01; o Kremlin disse que a proposta partiu de Putin. Zelensky disse que a Ucrânia apoia as tréguas propostas pelos EUA, sem confirmar que já estão acertadas, e citou as datas em discussão: 24 a 26/12, 31/12 a 02/01 e 06 a 08/01. Trump também anunciou uma troca de 3.404 prisioneiros, 1.702 de cada lado, que Zelensky chamou de a maior da guerra. Nesta segunda (14/12), o Ministério da Defesa russo anunciou, a pedido de Trump, uma terceira trégua, de 24 a 26/12, para o Natal católico e protestante, somada às de 31/12 a 02/01 e de 06 a 08/01; as conversas por um cessar-fogo completo seguem paradas. Nesta terça (15/12), Rússia e Ucrânia começaram em Belarus a maior troca de prisioneiros da guerra: 500 de cada lado no primeiro dia, com mais trocas na quarta, num total esperado de mais de 3.000; Zelensky disse que há feridos graves e doentes entre os ucranianos libertados.",
+      "resumo": "Guerra em curso. O cessar-fogo local de 6 dias em Kherson (Oleshky) terminou em 01/11/2026, depois da retirada de cerca de 800 civis. Em 02/11, um ataque russo a um ponto de ajuda em Komyshuvakha (Zaporíjia) matou mais de 40 pessoas. A Rússia segue atacando a rede de energia (9 regiões atingidas na noite de 05/11). Em 05/11, Trump recebeu o enviado de Putin, Kirill Dmitriev, e disse que um acordo está muito perto, sem dar termos. Conversas de paz em Abu Dhabi seguem previstas para 10 e 11/11. Em 07/11, mísseis balísticos russos danificaram a Ponte Norte de Kiev; a Rússia levará o vice-chanceler Ryabkov às conversas de Abu Dhabi (10-11/11) e a Alemanha disse que não tem mais Patriot para enviar por ora. Em 09/11, drones ucranianos atingiram a refinaria Kirishi, a 2ª maior da Rússia, e a usina nuclear de Zaporíjia ficou cerca de 10 horas sem energia externa (AIEA). UE, OTAN, Alemanha, França e Reino Unido vão participar das conversas de Abu Dhabi (10-11/11). Em 10/11 começaram dois dias de conversas entre EUA, Rússia e Ucrânia em Abu Dhabi; um funcionário dos EUA vê \"um pouco de flexibilidade\" sobre território. No mesmo dia, a Rússia atacou a energia em 8 regiões (cortes de emergência em Kiev) e drones ucranianos deixaram toda a Crimeia ocupada sem luz. Em 11/11, o 2º dia das conversas de Abu Dhabi terminou em menos de duas horas, sem avanço; drones ucranianos provocaram incêndio no porto de Ust-Luga, no Báltico, e dois mísseis de cruzeiro russos entraram no espaço aéreo da Moldávia durante um ataque à Ucrânia que deixou oito regiões com cortes de energia. Em 16-17/11, depois de um ataque russo com mísseis balísticos que atingiu duas pontes de Kiev, a Ucrânia derrubou parte da ponte da Crimeia. Sete drones russos entraram no espaço aéreo da Moldávia, um deles sobre Chisinau. Trump diz que pode conversar com Putin em separado na China, e Zelensky anunciou conversas em Berlim com os EUA e aliados europeus. Na cúpula de 19/11 na China não houve acordo sobre a Ucrânia. Em 21/11, drones atingiram no Golfo da Finlândia o Sparta II, cargueiro de uma empresa que atende o Ministério da Defesa russo, a caminho de Kaliningrado; a tripulação foi retirada e o navio pegou fogo. O exército finlandês diz que o ataque foi provavelmente da Ucrânia. Em 22/11, drones navais ucranianos afundaram a corveta russa Merkury na base naval de Benghazi, na Líbia, e atingiram o cargueiro Angara; Zelensky confirmou em 23/11. Na mesma noite, um ataque russo derrubou parte de um prédio em Dymer, perto de Kiev, e matou ao menos 11 pessoas. Em 20/11, durante um grande ataque russo à Ucrânia, três mísseis de cruzeiro russos Kh-101 caíram em três pontos do sudeste da Polônia, perto da fronteira, sem feridos nem danos à infraestrutura; um caiu perto de onde tropas da Coalizão dos Dispostos faziam exercício. O governo polonês diz que não foi acidente, a OTAN mandou um avião-radar AWACS para a Polônia e a Rússia nega que os mísseis fossem seus. A Polônia planeja uma zona de exclusão aérea na fronteira leste. Em 01/12, a Rússia fez um raro ataque em massa de dia contra Kiev, com mísseis de cruzeiro, balísticos e drones: todas as pontes da capital foram fechadas, um prédio e um hospital no distrito de Obolon foram atingidos, ao menos 2 pessoas morreram e 11 ficaram feridas, e muita gente se abrigou no metrô. Em 01/12, um raro ataque russo de dia contra Kiev e Cherkasy matou ao menos 5 pessoas, danificou a residência do embaixador britânico e mirou uma ponte sobre o rio Dnipro. Em 02/12, um míssil russo atingiu a rodoviária de Kharkiv e matou ao menos 6 pessoas; a Rússia diz ter derrubado mais de 850 drones ucranianos na mesma noite. Ainda em 02/12, ataques russos com drones e mísseis mataram ao menos 25 pessoas no país, 10 delas em Kiev, onde a fachada da embaixada da Alemanha foi danificada, sem feridos entre os funcionários. Em 03/12, terceiro dia seguido de ataques russos de dia contra Kiev, o teto de um shopping no bairro de Obolon foi atingido e ao menos 4 pessoas morreram; o ataque veio minutos depois do fim do alerta aéreo. Na noite de 04/12, mísseis balísticos e drones russos atingiram seis prédios residenciais no distrito de Dniprovskyi, em Kiev, e mataram ao menos 2 pessoas; o alerta digital chegou só um minuto antes das explosões. No mesmo dia, Europa, Ucrânia e EUA se reuniram para alinhar posições antes de novas conversas com a Rússia. Em 08/12, a BBC informou que o secretário de Defesa dos EUA preparou uma ordem para suspender o apoio à Ucrânia e retirar tropas da Europa se o governo americano parar por falta de orçamento depois de sexta (11/12); a medida é vista como pressão sobre o Congresso. Em 09/12, a Câmara dos EUA aprovou um orçamento provisório até março para evitar a paralisação do governo, que ainda depende do Senado antes do prazo de sexta (11/12). Nesta sexta (11/12), 29 pessoas morreram em ataques na Ucrânia: um ataque russo a um ônibus em Zaporíjia matou 20, outro a um micro-ônibus matou 5, e um carro-bomba em Kiev matou quatro pessoas, entre elas três militares de alta patente. Depois de falar com Putin, Trump disse que a Rússia aceitou uma trégua de 31/12 a 02/01 e de 06 a 08/01; o Kremlin disse que a proposta partiu de Putin. Zelensky disse que a Ucrânia apoia as tréguas propostas pelos EUA, sem confirmar que já estão acertadas, e citou as datas em discussão: 24 a 26/12, 31/12 a 02/01 e 06 a 08/01. Trump também anunciou uma troca de 3.404 prisioneiros, 1.702 de cada lado, que Zelensky chamou de a maior da guerra. Nesta segunda (14/12), o Ministério da Defesa russo anunciou, a pedido de Trump, uma terceira trégua, de 24 a 26/12, para o Natal católico e protestante, somada às de 31/12 a 02/01 e de 06 a 08/01; as conversas por um cessar-fogo completo seguem paradas. Nesta terça (15/12), Rússia e Ucrânia começaram em Belarus a maior troca de prisioneiros da guerra: 500 de cada lado no primeiro dia, com mais trocas na quarta, num total esperado de mais de 3.000; Zelensky disse que há feridos graves e doentes entre os ucranianos libertados. Na noite de terça (15/12), mísseis balísticos russos mataram sete pessoas e feriram 20 em Kiev, entre elas quatro crianças, enquanto a troca seguia; Zelensky acusou Moscou de atrapalhar a paz, e os enviados dos EUA Witkoff e Kushner foram à fronteira com Belarus para acompanhar a troca.",
       "impacto": "Pressão sobre energia na Europa e risco de incidentes no flanco leste da OTAN.",
       "eventos": [
+        {
+          "data": "2026-12-15",
+          "titulo": "Ataque russo com mísseis balísticos mata 7 e fere 20 em Kiev durante a troca de prisioneiros",
+          "url": "https://kyivindependent.com/russian-ballistic-missiles-slam-kyiv-in-massive-attack-as-prisoner-exchange-underway/",
+          "fonte": "The Kyiv Independent",
+          "tipo": "imprensa",
+          "novo": true
+        },
         {
           "data": "2026-12-15",
           "titulo": "Rússia e Ucrânia começam a maior troca de prisioneiros da guerra (500 de cada lado no 1º dia)",
           "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo",
           "fonte": "BBC News",
           "tipo": "imprensa",
-          "novo": true
+          "novo": false
         },
         {
           "data": "2026-12-14",
@@ -2789,8 +2806,32 @@
     "critico": "Ataque que interrompe serviço essencial (energia, água, saúde, alimento, transporte, telecomunicação ou pagamento)."
   },
   "regra_ciber": "Os ataques cibernéticos não mudam o nível do dia sozinhos. Sobem para AMARELO quando afetam energia, água, pagamento (PIX, bancos) ou abastecimento no Brasil, e para VERMELHO quando há ataque em larga escala a infraestrutura no Brasil ou serviço essencial fora do ar em SP ou no Vale do Paraíba.",
-  "ciber_resumo": "Muitos ataques nas últimas semanas: o maior roubo de cripto já registrado (Binance, atribuído pelo FBI à Coreia do Norte) e geladeiras de supermercados aquecidas à distância em pelo menos 11 países da Europa, com a 1ª onda atribuída pela França ao IRGC iraniano. Em 17/11, a Equinor, maior fornecedora de gás da Europa, informou um ciberataque em curso contra parte dos seus sistemas de TI, sem efeito na produção segundo a imprensa. No Brasil, o Porto de Santos ficou sem sistemas de TI desde 06/11, mas operou normalmente, e a Caixa Vida e Previdência (subsidiária da Caixa, não o banco) revelou o vazamento de nome e CPF de 7,6 milhões de clientes. Em 19/11, a Comissão Europeia informou um ciberataque que deixou sistemas fora do ar por quase dez dias, e o iFood confirmou uma invasão que expôs dados de clientes e entregadores; nos EUA, o FBI investiga uma suspeita de invasão na sua base nacional criminal. Nada derrubou bancos, PIX, energia ou água no Brasil. Em 23/11, o Wall Street Journal revelou que os EUA investigam o Irã por ciberataques contra até 50 navios de energia e carga perigosa. Em 30/11, o banco central de Gana limitou saques em bancos e carteiras de celular depois de ataques ao sistema financeiro; no Japão, a geradora JERA confirmou uma invasão sem efeito conhecido no fornecimento, e a Tchéquia tirou do ar portais do governo. À noite, o governo do Canadá disse que detectou invasão nas suas redes, aparentemente feita com ferramentas de inteligência artificial, e que pode tirar alguns serviços online do ar por precaução. No Reino Unido, um ciberataque deixou fora do ar desde 26/11 os serviços online de aposentadorias e benefícios sociais; em 30/11, o primeiro-ministro disse que o ataque provavelmente foi feito com inteligência artificial, sem indício de roubo de dados. Em 02/12, depois do ataque aos serviços de aposentadoria, o ministro de IA do Reino Unido sugeriu que as pessoas tenham uma segunda conta bancária, como já recomendava o órgão regulador financeiro britânico, para não ficar sem acesso ao dinheiro se um banco sair do ar. No domingo (06/12), a LG Energy Solution, maior fabricante de baterias da Coreia do Sul, parou suas fábricas no mundo depois de um ciberataque e retomou a produção nesta segunda; no Japão, a WHI Holdings adiou a maior estreia na bolsa do ano depois de ter dados roubados. Na sexta (04/12), a Transnet, que opera os portos da África do Sul, parou 5 terminais de contêiner por um ciberataque e diz que já se recupera; nesta terça (08/12), a Woolworths, maior rede de supermercados da Austrália, tirou do ar as compras online depois de um novo ataque, com as lojas abertas. Nesta quarta (09/12), um ataque de negação de serviço deixou fora do ar por horas o internet banking do NAB, um dos quatro grandes bancos da Austrália, que diz não haver dados comprometidos. Nos EUA, a Principal, grande administradora de planos de aposentadoria, mantém o acesso dos clientes às contas limitado desde 03/12, depois de detectar atividade suspeita nos seus sistemas; a empresa diz que o dinheiro segue aplicado. No Brasil, criminosos desviaram cerca de R$ 140 milhões por Pix de uma conta interna da Caixa, revelado em 11/12; o banco recuperou cerca de 90%, diz que clientes não perderam nada e o Pix seguiu funcionando. Nesta segunda (14/12), o Reino Unido atribuiu ao FSB russo um ciberataque de junho ao seu setor de energia, de efeito limitado, e anunciou sanções. Na mesma segunda, a União Europeia puniu a unidade cibernética iraniana culpada pelo ataque às geladeiras de supermercados na França, e, nos EUA, ataques com inteligência artificial atingiram os sistemas de seguro-desemprego de 17 estados, sete deles fora do ar.",
+  "ciber_resumo": "Muitos ataques nas últimas semanas: o maior roubo de cripto já registrado (Binance, atribuído pelo FBI à Coreia do Norte) e geladeiras de supermercados aquecidas à distância em pelo menos 11 países da Europa, com a 1ª onda atribuída pela França ao IRGC iraniano. Em 17/11, a Equinor, maior fornecedora de gás da Europa, informou um ciberataque em curso contra parte dos seus sistemas de TI, sem efeito na produção segundo a imprensa. No Brasil, o Porto de Santos ficou sem sistemas de TI desde 06/11, mas operou normalmente, e a Caixa Vida e Previdência (subsidiária da Caixa, não o banco) revelou o vazamento de nome e CPF de 7,6 milhões de clientes. Em 19/11, a Comissão Europeia informou um ciberataque que deixou sistemas fora do ar por quase dez dias, e o iFood confirmou uma invasão que expôs dados de clientes e entregadores; nos EUA, o FBI investiga uma suspeita de invasão na sua base nacional criminal. Nada derrubou bancos, PIX, energia ou água no Brasil. Em 23/11, o Wall Street Journal revelou que os EUA investigam o Irã por ciberataques contra até 50 navios de energia e carga perigosa. Em 30/11, o banco central de Gana limitou saques em bancos e carteiras de celular depois de ataques ao sistema financeiro; no Japão, a geradora JERA confirmou uma invasão sem efeito conhecido no fornecimento, e a Tchéquia tirou do ar portais do governo. À noite, o governo do Canadá disse que detectou invasão nas suas redes, aparentemente feita com ferramentas de inteligência artificial, e que pode tirar alguns serviços online do ar por precaução. No Reino Unido, um ciberataque deixou fora do ar desde 26/11 os serviços online de aposentadorias e benefícios sociais; em 30/11, o primeiro-ministro disse que o ataque provavelmente foi feito com inteligência artificial, sem indício de roubo de dados. Em 02/12, depois do ataque aos serviços de aposentadoria, o ministro de IA do Reino Unido sugeriu que as pessoas tenham uma segunda conta bancária, como já recomendava o órgão regulador financeiro britânico, para não ficar sem acesso ao dinheiro se um banco sair do ar. No domingo (06/12), a LG Energy Solution, maior fabricante de baterias da Coreia do Sul, parou suas fábricas no mundo depois de um ciberataque e retomou a produção nesta segunda; no Japão, a WHI Holdings adiou a maior estreia na bolsa do ano depois de ter dados roubados. Na sexta (04/12), a Transnet, que opera os portos da África do Sul, parou 5 terminais de contêiner por um ciberataque e diz que já se recupera; nesta terça (08/12), a Woolworths, maior rede de supermercados da Austrália, tirou do ar as compras online depois de um novo ataque, com as lojas abertas. Nesta quarta (09/12), um ataque de negação de serviço deixou fora do ar por horas o internet banking do NAB, um dos quatro grandes bancos da Austrália, que diz não haver dados comprometidos. Nos EUA, a Principal, grande administradora de planos de aposentadoria, mantém o acesso dos clientes às contas limitado desde 03/12, depois de detectar atividade suspeita nos seus sistemas; a empresa diz que o dinheiro segue aplicado. No Brasil, criminosos desviaram cerca de R$ 140 milhões por Pix de uma conta interna da Caixa, revelado em 11/12; o banco recuperou cerca de 90%, diz que clientes não perderam nada e o Pix seguiu funcionando. Nesta segunda (14/12), o Reino Unido atribuiu ao FSB russo um ciberataque de junho ao seu setor de energia, de efeito limitado, e anunciou sanções. Na mesma segunda, a União Europeia puniu a unidade cibernética iraniana culpada pelo ataque às geladeiras de supermercados na França, e, nos EUA, ataques com inteligência artificial atingiram os sistemas de seguro-desemprego de 17 estados, sete deles fora do ar. Nesta terça (15/12), a Redsys, rede que processa os pagamentos com cartão dos bancos da Espanha, confirmou o vazamento de dados de cerca de 500 mil cartões na época da Black Friday, sem interromper os pagamentos.",
   "ciber": [
+    {
+      "id": "redsys",
+      "nome": "Vazamento de cartões na Redsys (Espanha)",
+      "nivel": "grave",
+      "data": "2026-12-15",
+      "alvo": "Rede de processamento de pagamentos com cartão usada pelos bancos espanhóis",
+      "ator": "Desconhecido",
+      "atribuicao": "desconhecida",
+      "paises": [
+        "724"
+      ],
+      "resumo": "A Redsys, empresa dos próprios bancos espanhóis que processa os pagamentos com cartão no país, reconheceu na segunda (14/12) que sofreu um ciberataque no fim de novembro, na época da Black Friday. Segundo a empresa, os dados de cerca de 500 mil cartões foram levados, menos de 0,34% dos que passam pelo sistema; fontes bancárias citadas pela imprensa falam em 2 a 3 milhões. A Redsys diz que detectou e barrou a invasão em 30/11.",
+      "impacto": "Os bancos espanhóis reforçaram a vigilância contra fraude e podem ter de trocar cartões. Os pagamentos seguiram funcionando. Nenhum efeito no Brasil.",
+      "eventos": [
+        {
+          "data": "2026-12-15",
+          "titulo": "Redsys confirma um ciberataque: unas 500.000 tarjetas bancarias potencialmente afectadas en España",
+          "url": "https://www.xataka.com/seguridad/redsys-confirma-ciberataque-unas-500-000-tarjetas-bancarias-potencialmente-afectadas-espana",
+          "fonte": "Xataka",
+          "tipo": "imprensa",
+          "novo": true
+        }
+      ]
+    },
     {
       "id": "seguro-desemprego-eua",
       "nome": "Sistemas de seguro-desemprego de 17 estados dos EUA",
@@ -4097,7 +4138,7 @@
       "valor": "São José dos Campos segue no nível 3 de 4 de dengue na semana 48 (444 casos estimados, 61,2 por 100 mil habitantes); as outras 8 cidades acompanhadas seguem em nível 1 ou 2. A capital também está no nível 3.",
       "resumo": "Pelo InfoDengue, São José dos Campos segue com transmissão sustentada de dengue, sem epidemia declarada no Vale. O calor e a chuva do El Niño favorecem o mosquito, e o Vale teve calor de 35 graus na segunda antes da chuva.",
       "casa": "Repelente, soro de reidratação oral e uma volta semanal pela casa para tirar água parada de pratos de vaso, calhas e baldes.",
-      "atualizado": "2026-12-15",
+      "atualizado": "2026-12-16",
       "eventos": [
         {
           "data": "2026-12-09",
@@ -4133,7 +4174,7 @@
       "valor": "Sem falta nos postos nem greve convocada. Isenção federal sobre gasolina e etanol vale até 31/12. Ormuz segue fechado e o Irã voltou a atacar navios na segunda (14/12).",
       "resumo": "Não há notícia de falta de combustível nos postos do Vale nem de greve de caminhoneiros ou petroleiros marcada. Os novos ataques a navios em Ormuz mantêm o risco no preço do diesel. A isenção de PIS, Cofins e Cide na gasolina e no etanol segura o preço na bomba até 31 de dezembro.",
       "casa": "Manter o tanque acima da metade enquanto Ormuz estiver fechado.",
-      "atualizado": "2026-12-15",
+      "atualizado": "2026-12-16",
       "eventos": [
         {
           "data": "2026-12-10",
@@ -4166,18 +4207,26 @@
       "nome": "Deslizamento e cheia",
       "pergunta": "Alertas do Cemaden e o rio Paraíba do Sul",
       "nivel": "amarelo",
-      "valor": "Alertas moderados do Cemaden em São José dos Campos e Campos do Jordão (cheia) e em Caraguatatuba (cheia e deslizamento); 18 alertas no estado. Inmet com aviso laranja de tempestade no Vale e na capital nesta quarta (16/12) e amarelo até sábado (19/12).",
-      "resumo": "Com o solo ainda encharcado, o Cemaden mantém alertas moderados no Vale e no Litoral Norte. O Inmet subiu para laranja o aviso de tempestade de quarta à tarde e à noite, com até 100 mm no dia, e a chuva segue em amarelo até sábado. Na capital, a chuva da noite de segunda deixou duas mortes por enxurrada, e Aparecida continua em situação de emergência.",
+      "valor": "Alerta moderado do Cemaden de deslizamento em Caraguatatuba; os de cheia em São José dos Campos e Campos do Jordão saíram do painel; 7 alertas no estado. Inmet com aviso laranja de tempestade no Vale e na capital nesta quarta (16/12) e amarelo até sábado (19/12).",
+      "resumo": "Com o solo ainda encharcado, a chuva mais forte da semana chega nesta quarta à tarde e à noite, com até 100 mm no dia pelo Inmet. A Defesa Civil de SP prevê de 50 a 100 mm em dois dias no Vale e na capital com a frente fria e alerta para alagamentos, enxurradas e deslizamentos. Aparecida continua em situação de emergência.",
       "casa": "Quem mora em encosta ou beira de córrego: mochila pronta e o alerta por SMS ativo (CEP para 40199).",
-      "atualizado": "2026-12-15",
+      "atualizado": "2026-12-16",
       "eventos": [
+        {
+          "data": "2026-12-15",
+          "titulo": "Defesa Civil alerta para risco de chuvas intensas no estado entre quarta (16) e quinta-feira (17)",
+          "url": "https://www.agenciasp.sp.gov.br/defesa-civil/defesa-civil-alerta-para-risco-de-chuvas-intensas-no-estado-entre-quarta-16-e-quinta-feira-17/",
+          "fonte": "Defesa Civil do Estado de São Paulo (Agência SP)",
+          "tipo": "oficial",
+          "novo": true
+        },
         {
           "data": "2026-12-15",
           "titulo": "Inmet: aviso laranja de tempestade no Vale, no Litoral Norte e na capital em 16/12, das 12h às 23h59",
           "url": "https://apiprevmet3.inmet.gov.br/aviso/getByID/56722",
           "fonte": "Inmet",
           "tipo": "oficial",
-          "novo": true
+          "novo": false
         },
         {
           "data": "2026-12-15",
@@ -4185,7 +4234,7 @@
           "url": "https://www.agenciasp.sp.gov.br/defesa-civil/defesa-civil-alerta-para-chuva-forte-em-todas-as-regioes-do-estado-de-sao-paulo-nesta-terca-feira-15/",
           "fonte": "Defesa Civil do Estado de São Paulo (Agência SP)",
           "tipo": "oficial",
-          "novo": true
+          "novo": false
         },
         {
           "data": "2026-12-15",
@@ -4193,7 +4242,7 @@
           "url": "https://painelalertas.cemaden.gov.br/",
           "fonte": "Cemaden",
           "tipo": "oficial",
-          "novo": true
+          "novo": false
         },
         {
           "data": "2026-12-14",
@@ -4282,10 +4331,10 @@
       "nome": "Energia",
       "pergunta": "Reservatórios, bandeira tarifária e apagões",
       "nivel": "verde",
-      "valor": "Reservatórios do Sudeste e Centro-Oeste em 60,3% (14/12), subindo 1,0 ponto em 7 dias. Bandeira verde em dezembro.",
-      "resumo": "As hidrelétricas do Sudeste estão enchendo com a chuva e não há risco de racionamento. Na noite de segunda houve relatos de falta de luz em alguns bairros da capital durante a chuva, sem corte generalizado; o aviso amarelo do Inmet fala em risco baixo de corte de energia.",
+      "valor": "Reservatórios do Sudeste e Centro-Oeste em 61,3% (14/12), subindo 1,9 ponto em 7 dias. Bandeira verde em dezembro.",
+      "resumo": "As hidrelétricas do Sudeste estão enchendo com a chuva e não há risco de racionamento. O aviso laranja do Inmet para esta quarta fala em risco de corte de energia por causa do vento e da queda de árvores, então pode faltar luz em bairros do Vale e da capital durante o temporal.",
       "casa": "Lanterna, carregador portátil carregado e geladeira fechada ao máximo se a luz cair por temporal.",
-      "atualizado": "2026-12-15",
+      "atualizado": "2026-12-16",
       "eventos": [
         {
           "data": "2026-12-14",
@@ -4293,7 +4342,7 @@
           "url": "https://www.estadao.com.br/sao-paulo/chuva-sp-estado-atencao-alagamentos-14-12-2026-npr/",
           "fonte": "Estadão",
           "tipo": "imprensa",
-          "novo": true
+          "novo": false
         },
         {
           "data": "2026-12-12",
@@ -4353,7 +4402,7 @@
       "valor": "Índice Kp máximo de 3,7 nas últimas 24 horas (tempestade forte começa em 7).",
       "resumo": "Sem tempestade geomagnética, que é o que pode afetar GPS, rádio e rede elétrica. Nenhuma notícia nova de incidente na usina de Zaporizhzhia, na Ucrânia, nem no centro nuclear de Sarov, na Rússia, depois do acidente de 03/12.",
       "casa": "Nada a fazer além do kit de sempre.",
-      "atualizado": "2026-12-15",
+      "atualizado": "2026-12-16",
       "eventos": [
         {
           "data": "2026-12-04",
@@ -4386,7 +4435,7 @@
       "valor": "Pix e bancos funcionando; sem ataques coordenados em SP; sem falta de remédio comum.",
       "resumo": "Não há notícia de Pix ou bancos fora do ar. O desvio de cerca de R$ 140 milhões de uma conta interna da Caixa, revelado na semana passada, não atingiu clientes, e o banco recuperou cerca de 90%. A Selic segue em 13,75% ao ano.",
       "casa": "Um pouco de dinheiro em espécie e 30 dias de remédio de uso contínuo.",
-      "atualizado": "2026-12-15",
+      "atualizado": "2026-12-16",
       "eventos": [
         {
           "data": "2026-12-11",
