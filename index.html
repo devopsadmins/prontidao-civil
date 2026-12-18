@@ -347,6 +347,24 @@ section, #placard { scroll-margin-top: 64px; }
 .empty { color: var(--muted); padding: 16px; border: 1px dashed var(--line); }
 
 /* Gráficos */
+.ig { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; font-weight: 600; color: var(--ink) !important; padding: 6px 10px; border: 1px solid var(--line); background: var(--panel); text-decoration: none; }
+.ig:hover { border-color: var(--ink); }
+.hist-box { background: var(--panel); border: 1px solid var(--line); padding: 18px; display: grid; gap: 14px; min-width: 0; }
+.hist-box p.note { margin: 0; font-size: 13px; color: var(--muted); }
+.hist-faixa svg { display: block; width: 100%; height: auto; overflow: visible; }
+.hist-faixa text { fill: var(--muted); font-family: var(--font-mono); font-size: 11px; }
+.hist-faixa rect.dia { cursor: pointer; outline: none; }
+.hist-faixa rect.dia:focus-visible, .hist-faixa rect.sel { stroke: var(--ink); stroke-width: 2.5; }
+.hist-dia { border-top: 1px dashed var(--line); padding-top: 14px; display: grid; gap: 10px; }
+.hist-dia .topo { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; }
+.hist-dia .topo strong { font-size: 17px; }
+.hist-dia p { margin: 0; max-width: 78ch; }
+.hist-nav { display: flex; gap: 8px; flex-wrap: wrap; }
+.hist-mud h3 { margin: 0 0 8px; font-size: 15px; }
+.hist-mud ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; }
+.hist-mud button { all: unset; box-sizing: border-box; cursor: pointer; display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; width: 100%; min-height: 40px; padding: 6px 0; border-bottom: 1px solid var(--line); font-size: 14px; }
+.hist-mud button:hover, .hist-mud button:focus-visible { color: var(--accent); }
+.hist-mud .mono { color: var(--muted); }
 .charts { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: 16px; }
 .chart { background: var(--panel); border: 1px solid var(--line); padding: 18px; min-width: 0; display: flex; flex-direction: column; gap: 10px; }
 .chart p.note { margin: 0; font-size: 13px; color: var(--muted); }
@@ -409,6 +427,7 @@ footer .legal { flex-basis: 100%; font-size: 12px; }
     <div class="brand"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>Monitor de Prontidão Civil</div>
     <div class="top-r">
       <div class="eyebrow">Atualizado em <span id="upd" class="mono">—</span><span id="offline" hidden> · sem internet, dados salvos</span></div>
+      <a class="ig" href="https://www.instagram.com/prontidao.civil/" target="_blank" rel="noopener" aria-label="Siga no Instagram: @prontidao.civil"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.3" fill="currentColor"/></svg>@prontidao.civil</a>
       <button class="chip install" id="install" type="button" hidden>Instalar app</button>
     </div>
     <p class="ios-hint" id="ios-hint" hidden>Para instalar no iPhone: toque em Compartilhar e depois em “Adicionar à Tela de Início”.</p>
@@ -418,6 +437,7 @@ footer .legal { flex-basis: 100%; font-size: 12px; }
       <a class="nav-atual" id="nav-atual" href="#placard" aria-label="Seção atual"><span class="dot dot-hoje"></span><span id="nav-atual-t">Hoje</span></a>
       <ul class="nav-prim" id="nav">
         <li><a href="#placard"><span class="dot dot-hoje"></span>Hoje</a></li>
+        <li><a href="#historico">Histórico</a></li>
         <li><a href="#indicadores">Indicadores</a></li>
         <li><a href="#mapa">Mapa</a></li>
         <li><a href="#guerra">Guerra</a></li>
@@ -436,6 +456,7 @@ footer .legal { flex-basis: 100%; font-size: 12px; }
         <span class="eyebrow">Agora</span>
         <ul>
           <li><a href="#placard" data-curto="Hoje"><span class="dot dot-hoje"></span>Nível do dia</a></li>
+          <li><a href="#historico" data-curto="Histórico">Histórico do nível</a></li>
           <li><a href="#indicadores" data-curto="Indicadores">Indicadores<span class="nav-cont" id="nav-ind"></span></a></li>
           <li><a href="#mapa" data-curto="Mapa">Mapa do mundo</a></li>
           <li><a href="#brasil" data-br data-curto="Brasil">Brasil por estado</a></li>
@@ -465,6 +486,7 @@ footer .legal { flex-basis: 100%; font-size: 12px; }
         <ul>
           <li><a href="https://reservas.coderstudio.club/" target="_blank" rel="noopener">Reserva da Casa ↗</a></li>
           <li><a href="https://boatos.coderstudio.club/" target="_blank" rel="noopener">Monitor de Boatos ↗</a></li>
+          <li><a href="https://www.instagram.com/prontidao.civil/" target="_blank" rel="noopener">Vídeo do dia no Instagram ↗</a></li>
         </ul>
       </div>
     </div>
@@ -501,6 +523,19 @@ footer .legal { flex-basis: 100%; font-size: 12px; }
     <div class="inmet-filtro"><label for="inmet-local">Ver avisos de</label><select id="inmet-local"><option value="vale">Vale do Paraíba (principal)</option></select></div>
     <div class="inmet-lista" id="inmet-lista" aria-live="polite"></div>
     <p class="inmet-nota">Direto do <a href="https://avisos.inmet.gov.br" target="_blank" rel="noopener">Inmet</a>, atualizado a cada 5 minutos. Os avisos não mudam o nível do dia sozinhos: ele olha o Vale do Paraíba e é revisto duas vezes por dia com os critérios do método.</p>
+  </section>
+
+  <section id="historico" aria-labelledby="h-hist">
+    <div class="sec-head">
+      <h2 id="h-hist">Histórico do nível</h2>
+      <p>Toque num dia da faixa para ver o nível e o motivo daquele dia.</p>
+    </div>
+    <div class="hist-box">
+      <p class="note" id="hist-note">—</p>
+      <div class="hist-faixa" id="hist"></div>
+      <div class="hist-dia" id="hist-dia" aria-live="polite"></div>
+      <div class="hist-mud"><h3>Quando o nível mudou</h3><ol id="hist-mud"></ol></div>
+    </div>
   </section>
 
   <section id="indicadores" aria-labelledby="h-ind" hidden>
@@ -618,18 +653,13 @@ footer .legal { flex-basis: 100%; font-size: 12px; }
   <section id="graficos" aria-labelledby="h-graf">
     <div class="sec-head">
       <h2 id="h-graf">Números</h2>
-      <p>Quanto tempo cada governo pede que a casa aguente sozinha, e como o nível do dia variou.</p>
+      <p>Quanto tempo cada governo pede que a casa aguente sozinha.</p>
     </div>
-    <div class="charts">
+    <div class="charts" style="grid-template-columns:minmax(0,1fr)">
       <div class="chart">
         <h3>Dias de autonomia pedidos à população</h3>
         <p class="note">Barra cheia: mínimo pedido. Barra clara: prazo recomendado quando é maior. Países sem prazo definido ficam de fora.</p>
         <div id="bars"></div>
-      </div>
-      <div class="chart">
-        <h3>Nível do dia, últimos 30 dias</h3>
-        <p class="note" id="hist-note">—</p>
-        <div id="hist"></div>
       </div>
     </div>
   </section>
@@ -676,6 +706,7 @@ footer .legal { flex-basis: 100%; font-size: 12px; }
   <footer>
     <span>Monitor de Prontidão Civil · dados em <a href="data.json">data.json</a>, abertos para conferência</span>
     <span>Para preparar a sua casa: <a href="https://reservas.coderstudio.club/" target="_blank" rel="noopener">Reserva da Casa</a></span>
+    <span>Vídeo do dia no Instagram: <a href="https://www.instagram.com/prontidao.civil/" target="_blank" rel="noopener">@prontidao.civil</a></span>
     <span>Para conferir se é boato: <a href="https://boatos.coderstudio.club/" target="_blank" rel="noopener">Monitor de Boatos</a></span>
     <span>Clima e tempo no Brasil: <a href="https://www.gov.br/cemaden/pt-br" target="_blank" rel="noopener">Cemaden</a> · <a href="https://clima.cptec.inpe.br" target="_blank" rel="noopener">CPTEC/INPE</a> · <a href="https://www.ipmetradar.com.br" target="_blank" rel="noopener">IPMet (Unesp)</a> · <a href="https://portal.inmet.gov.br" target="_blank" rel="noopener">Inmet</a></span>
     <span>Panorama de conflitos para conferência: <a href="https://cfr.org/global-conflict-tracker" target="_blank" rel="noopener">CFR Global Conflict Tracker</a> · <a href="https://acleddata.com/series/conflict-watchlist-2026" target="_blank" rel="noopener">ACLED Watchlist 2026</a> · Contornos: Natural Earth via world-atlas</span>
@@ -1571,29 +1602,77 @@ footer .legal { flex-basis: 100%; font-size: 12px; }
         .attr("x", d => x(d.dias_ideal || d.dias_min) + 6).text(d => d.dias_ideal ? `${d.dias_min}–${d.dias_ideal}` : d.dias_min);
     }
 
-    // Faixa do histórico
+    // Histórico do nível: faixa de 30 dias clicável, o dia escolhido com o motivo e a lista de mudanças.
     const histEl = document.getElementById("hist");
-    const porData = new Map(data.dias.map(d => [d.data, d]));
+    const histDia = document.getElementById("hist-dia");
+    const diasOrd = data.dias.slice().sort((a, b) => a.data.localeCompare(b.data));
+    const porData = new Map(diasOrd.map(d => [d.data, d]));
+    let histSel = diasOrd.length ? diasOrd[diasOrd.length - 1].data : null;
+    const semana = d => new Date(d + "T12:00:00").toLocaleDateString("pt-BR", { weekday: "long" });
+    function mostrarDia(dt, foco) {
+      if (!porData.has(dt)) return;
+      histSel = dt;
+      const d = porData.get(dt), i = diasOrd.indexOf(d);
+      histDia.replaceChildren();
+      const topo = el("div", "topo");
+      topo.append(el("strong", null, `${semana(dt).replace(/^./, c => c.toUpperCase())}, ${fmt(dt)}`), pill(d.nivel));
+      if (d.intensidade) topo.append(el("span", "mono", "intensidade " + d.intensidade));
+      histDia.append(topo, el("p", null, d.motivo || ""));
+      const nav = el("div", "hist-nav");
+      const ant = el("button", "chip", "← Dia anterior"), prox = el("button", "chip", "Dia seguinte →");
+      ant.type = prox.type = "button";
+      ant.disabled = i <= 0; prox.disabled = i >= diasOrd.length - 1;
+      ant.onclick = () => mostrarDia(diasOrd[i - 1].data, true);
+      prox.onclick = () => mostrarDia(diasOrd[i + 1].data, true);
+      nav.append(ant, prox); histDia.append(nav);
+      d3.select(histEl).selectAll("rect.dia").classed("sel", x => x === dt);
+      if (foco) histEl.querySelector(`rect[data-d="${dt}"]`)?.focus({ preventScroll: true });
+    }
     function desenharHist() {
-      const fim = new Date(data.atualizado + "T12:00:00");
-      const dias = d3.range(29, -1, -1).map(i => { const d = new Date(fim); d.setDate(d.getDate() - i); return d.toISOString().slice(0, 10); });
-      const w = Math.max(260, histEl.clientWidth), gap = 3, cell = (w - gap * 29) / 30, h = cell * 2.2 + 24;
-      const s = d3.select(histEl).selectAll("svg").data([0]).join("svg").attr("viewBox", `0 0 ${w} ${h}`).attr("width", "100%");
+      const fim = new Date((data.atualizado || histSel) + "T12:00:00");
+      const w = Math.max(260, histEl.clientWidth), N = w < 520 ? 14 : 30;  // no celular, 14 dias para o quadro caber o dedo
+      const dias = d3.range(N - 1, -1, -1).map(i => { const d = new Date(fim); d.setDate(d.getDate() - i); return d.toISOString().slice(0, 10); });
+      const gap = 3, cell = (w - gap * (N - 1)) / N, hb = Math.min(cell * 2.2, 64), h = hb + 22;
+      const s = d3.select(histEl).selectAll("svg").data([0]).join("svg").attr("viewBox", `0 0 ${w} ${h}`).attr("width", "100%")
+        .attr("role", "group").attr("aria-label", `Nível de cada dia nos últimos ${N} dias`);
       s.selectAll("*").remove();
       s.append("g").selectAll("rect").data(dias).join("rect")
-        .attr("x", (d, i) => i * (cell + gap)).attr("y", 0).attr("width", cell).attr("height", cell * 2.2)
+        .attr("class", d => porData.has(d) ? "dia" : null).attr("data-d", d => d)
+        .attr("x", (d, i) => i * (cell + gap)).attr("y", 0).attr("width", cell).attr("height", hb)
         .style("fill", d => porData.has(d) ? lvlColor(porData.get(d).nivel) : "none")
-        .style("stroke", d => porData.has(d) ? "none" : css("--line")).attr("stroke-width", 1)
+        .style("stroke", d => porData.has(d) ? null : css("--line")).attr("stroke-width", 1)
+        .attr("tabindex", d => porData.has(d) ? 0 : null).attr("role", d => porData.has(d) ? "button" : null)
+        .attr("aria-label", d => porData.has(d) ? `${fmt(d)}: ${NOME[porData.get(d).nivel]}` : null)
+        .on("click", (e, d) => mostrarDia(d))
+        .on("keydown", (e, d) => {
+          if (e.key === "Enter" || e.key === " ") { e.preventDefault(); mostrarDia(d); }
+          const j = diasOrd.findIndex(x => x.data === histSel);
+          if (e.key === "ArrowLeft" && j > 0) { e.preventDefault(); mostrarDia(diasOrd[j - 1].data, true); }
+          if (e.key === "ArrowRight" && j < diasOrd.length - 1) { e.preventDefault(); mostrarDia(diasOrd[j + 1].data, true); }
+        })
         .append("title").text(d => `${fmt(d)}: ${porData.has(d) ? NOME[porData.get(d).nivel] : "sem leitura"}`);
       s.append("text").attr("x", 0).attr("y", h - 4).text(fmt(dias[0]));
-      s.append("text").attr("x", w).attr("y", h - 4).attr("text-anchor", "end").text(fmt(dias[29]));
-      const n = data.dias.length;
-      const cont = d3.rollup(data.dias, v => v.length, d => d.nivel);
+      s.append("text").attr("x", w).attr("y", h - 4).attr("text-anchor", "end").text(fmt(dias[N - 1]));
+      d3.select(histEl).selectAll("rect.dia").classed("sel", x => x === histSel);
+      const n = diasOrd.length;
+      const cont = d3.rollup(diasOrd, v => v.length, d => d.nivel);
       document.getElementById("hist-note").textContent =
-        `${n} ${n === 1 ? "dia" : "dias"} com leitura desde o início do monitor. ` +
+        `${n} ${n === 1 ? "dia" : "dias"} com leitura desde ${fmt(diasOrd[0]?.data || "")}. ` +
         ["vermelho", "amarelo", "verde"].filter(l => cont.get(l)).map(l => `${NOME[l]}: ${cont.get(l)}`).join(" · ") +
-        ". Quadros vazios são dias anteriores ao início.";
+        ". Quadro vazio é dia sem leitura.";
     }
+    // Mudanças de nível, da mais nova para a mais antiga
+    const mud = document.getElementById("hist-mud");
+    const mudancas = diasOrd.map((d, i) => ({ d, ant: diasOrd[i - 1] })).filter(x => x.ant && x.ant.nivel !== x.d.nivel).reverse().slice(0, 8);
+    if (!mudancas.length) mud.append(el("li", null, "O nível não mudou desde o início do monitor."));
+    mudancas.forEach(({ d, ant }) => {
+      const b = el("button"); b.type = "button";
+      const sobe = (RANK[d.nivel] || 0) > (RANK[ant.nivel] || 0);
+      b.append(el("span", "mono", fmt(d.data)), el("span", null, sobe ? "subiu para" : "desceu para"), pill(d.nivel));
+      if (d.intensidade) b.append(el("span", "mono", d.intensidade));
+      b.onclick = () => { mostrarDia(d.data); histEl.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "center" }); };
+      const li = el("li"); li.append(b); mud.append(li);
+    });
 
     // Critérios, sem novidade, fontes
     const crit = document.getElementById("crit");
@@ -1654,10 +1733,12 @@ footer .legal { flex-basis: 100%; font-size: 12px; }
     aplicarFiltro(false);
     desenharBarras();
     desenharHist();
+    mostrarDia(histSel);
     const redesenhar = () => { aplicarFiltro(false); rings.style("stroke", d => lvlColor(d.loc.nivel)); ringsG.style("stroke", d => lvlColor(d.war.nivel)); desenharBarras(); desenharHist(); };
     window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", redesenhar);
     new MutationObserver(redesenhar).observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
     let rt; new ResizeObserver(() => { clearTimeout(rt); rt = setTimeout(() => { desenharBarras(); desenharHist(); }, 120); }).observe(document.querySelector(".charts"));
+    let rh; new ResizeObserver(() => { clearTimeout(rh); rh = setTimeout(desenharHist, 120); }).observe(histEl);
   }).catch(err => {
     document.documentElement.classList.remove("carregando");
     document.getElementById("why").textContent = "Não foi possível carregar os dados do monitor. Recarregue a página; se continuar, os arquivos data.json ou geo/countries-110m.json não foram publicados junto.";
