@@ -1,6 +1,6 @@
 {
-  "atualizado": "2026-12-17",
-  "hora": "17:33",
+  "atualizado": "2026-12-18",
+  "hora": "06:02",
   "criterios": {
     "verde": "Nada novo, ou só repercussão de orientações antigas.",
     "amarelo": "Orientação nova ou ampliada (país novo, prazo maior, lei aprovada), incidente relevante de infraestrutura, ou algo que afete abastecimento ou energia no Brasil.",
@@ -327,6 +327,15 @@
       "intensidade": "moderado",
       "motivo": "O nível segue amarelo, em intensidade moderada, porque nesta quinta (17/12) não há alerta extremo em vigor: o único da semana foi o de quarta, na capital. O Inmet mantém aviso amarelo de tempestade no Vale do Paraíba e na capital, com até 50 mm no dia, e o Cemaden, órgão federal de alertas de desastre, tem alertas moderados de deslizamento na capital, em São José dos Campos, Ubatuba e Caraguatatuba, e de cheia em Campos do Jordão. A Defesa Civil de SP mantém o estado em ALERTA porque o solo está encharcado, e o Inmet tem avisos amarelos no Vale até domingo (20/12). Lá fora, o Irã atingiu ao menos oito petroleiros em 24 horas no Golfo, o maior número em um dia desde o início da guerra, e o Canadá passou a orientar a população a guardar dinheiro em espécie para o caso de ciberataque. Nada disso afeta o abastecimento no Brasil por enquanto.",
       "brasil": "Desde quarta (16/12), a Defesa Civil de SP mandou 61 alertas à população, 14 por mensagem direta no celular (13 severos e 1 extremo) e 47 por SMS. Até a tarde desta quinta, o estado tinha 131 pessoas desabrigadas e 112 desalojadas, a maior parte no Alto Tietê: 87 desabrigados em Itaquaquecetuba, 28 em Mogi das Cruzes e 16 em Suzano. Pelo balanço da Defesa Civil, as chuvas já deixaram 22 mortos no estado desde 15 de outubro, e a maior parte morreu arrastada por enxurrada. Na capital, a chuva de quarta fez transbordar rios, fechou a Marginal Tietê e deixou bairros da zona leste alagados. Para esta quinta, a Defesa Civil prevê pancadas moderadas a fortes, raios e rajadas de vento em todas as regiões e mantém o ALERTA por causa do solo saturado. O Cemaden tem alerta moderado de deslizamento na capital, em São José dos Campos, Ubatuba e Caraguatatuba, e de cheia em Campos do Jordão. No Vale do Paraíba, o Inmet tem aviso amarelo de tempestade hoje (até 50 mm no dia, ventos de 40 a 60 km/h e granizo) e outros avisos amarelos até domingo (20/12). Em Cunha, mais de 30 famílias do bairro Paiol Velho estavam isoladas por queda de barreiras até quarta, segundo a imprensa regional. Pelo InfoDengue, a dengue está no nível 3 de 4 em Jacareí e na capital e no nível 1 em São José dos Campos. Os reservatórios das hidrelétricas do Sudeste estão em 61,5%. Não há ataque cibernético novo a bancos, Pix, energia ou água no Brasil. A Defesa Civil orienta não atravessar ruas alagadas nem trechos com correnteza, ficar longe de rios, córregos, árvores e postes, sair de área de risco ao primeiro sinal de rachadura ou estalo e ativar os alertas gratuitos pelo SMS 40199 com o CEP; emergência pelo 199 ou pelos Bombeiros no 193.",
+      "guerra": "alta",
+      "ciber": "alta"
+    },
+    {
+      "data": "2026-12-18",
+      "nivel": "amarelo",
+      "intensidade": "moderado",
+      "motivo": "O nível segue amarelo, em intensidade moderada. Nesta sexta (18/12), o Inmet tem aviso laranja de tempestade no Vale do Paraíba, com 50 a 100 mm no dia e ventos de 60 a 100 km/h em São José dos Campos, Taubaté, Guaratinguetá e Campos do Jordão, e aviso amarelo no resto do Vale e na capital. O solo segue encharcado e o Cemaden, órgão federal de alertas de desastre, mantém alertas moderados de deslizamento em São José dos Campos, Ubatuba, Caraguatatuba e na capital. A Defesa Civil de SP prevê pancadas isoladas, mais fortes perto da divisa com Minas Gerais, e não há alerta extremo em vigor. Lá fora, a Guarda Revolucionária do Irã diz que mais quatro petroleiros bateram em minas em Ormuz, sem confirmação independente. Nada disso afeta o abastecimento no Brasil por enquanto.",
+      "brasil": "Para esta sexta, a Defesa Civil de SP prevê tempo instável, com pancadas isoladas, raios e rajadas de vento, principalmente nas regiões perto da divisa com Minas Gerais; nas outras áreas, a chuva deve ser fraca a moderada, e a temperatura sobe. No Vale do Paraíba, o Inmet tem aviso laranja de tempestade hoje em São José dos Campos, Taubaté, Guaratinguetá e Campos do Jordão (50 a 100 mm no dia, ventos de 60 a 100 km/h e granizo, com risco de queda de árvores, falta de luz e alagamento), aviso amarelo no resto do Vale e no Litoral Norte e outro aviso amarelo para sábado (19/12). Na capital, o aviso do Inmet é amarelo hoje e no sábado. O Cemaden mantém alertas moderados de deslizamento em São José dos Campos, Ubatuba, Caraguatatuba e na capital; o alerta de cheia de Campos do Jordão saiu do painel. Pelo balanço de quinta da Defesa Civil, o estado tinha 131 pessoas desabrigadas e 112 desalojadas, a maior parte no Alto Tietê, e o Fundo Social e a Defesa Civil mandaram cestas, kits de limpeza e água para Itaquaquecetuba, Cajamar, Guarulhos, Suzano e Cabreúva. Pelo InfoDengue, a dengue está no nível 3 de 4 em Jacareí e na capital. Os reservatórios das hidrelétricas do Sudeste estão em 61,5%. Não há ataque cibernético novo a bancos, Pix, energia ou água no Brasil. A Defesa Civil orienta não se abrigar debaixo de árvores, não atravessar ruas alagadas nem trechos com correnteza, sair de área de risco ao primeiro sinal de rachadura ou estalo e ativar os alertas gratuitos pelo SMS 40199 com o CEP; emergência pelo 199 ou pelos Bombeiros no 193.",
       "guerra": "alta",
       "ciber": "alta"
     }
@@ -4187,7 +4196,7 @@
       "valor": "Jacareí subiu para o nível 3 de 4 de dengue na semana 49 (118 casos estimados, 46,9 por 100 mil habitantes); São José dos Campos caiu para o nível 1 e as outras cidades acompanhadas estão no nível 1 ou 2. A capital segue no nível 3.",
       "resumo": "Pelo InfoDengue, Jacareí passou a ter transmissão sustentada de dengue, sem epidemia declarada no Vale; em São José dos Campos o nível caiu. O calor e a chuva do El Niño favorecem o mosquito, e a água parada depois dos temporais aumenta os criadouros.",
       "casa": "Repelente, soro de reidratação oral e uma volta semanal pela casa para tirar água parada de pratos de vaso, calhas e baldes.",
-      "atualizado": "2026-12-17",
+      "atualizado": "2026-12-18",
       "eventos": [
         {
           "data": "2026-12-17",
@@ -4195,7 +4204,7 @@
           "url": "https://info.dengue.mat.br/",
           "fonte": "InfoDengue (Fiocruz e FGV)",
           "tipo": "oficial",
-          "novo": true
+          "novo": false
         },
         {
           "data": "2026-12-16",
@@ -4236,10 +4245,10 @@
       "nome": "Combustível e abastecimento",
       "pergunta": "Diesel, gasolina, greves e a Via Dutra",
       "nivel": "verde",
-      "valor": "Sem falta nos postos nem greve convocada. Isenção federal sobre gasolina e etanol vale até 31/12. Ormuz segue fechado e o Irã voltou a atacar navios na segunda (14/12).",
+      "valor": "Sem falta nos postos nem greve convocada. Isenção federal sobre gasolina e etanol vale até 31/12. Ormuz segue fechado e o Irã diz ter atingido mais petroleiros nesta semana.",
       "resumo": "Não há notícia de falta de combustível nos postos do Vale nem de greve de caminhoneiros ou petroleiros marcada. Os novos ataques a navios em Ormuz mantêm o risco no preço do diesel. A isenção de PIS, Cofins e Cide na gasolina e no etanol segura o preço na bomba até 31 de dezembro.",
       "casa": "Manter o tanque acima da metade enquanto Ormuz estiver fechado.",
-      "atualizado": "2026-12-17",
+      "atualizado": "2026-12-18",
       "eventos": [
         {
           "data": "2026-12-10",
@@ -4272,18 +4281,42 @@
       "nome": "Deslizamento e cheia",
       "pergunta": "Alertas do Cemaden e o rio Paraíba do Sul",
       "nivel": "amarelo",
-      "valor": "Alertas moderados do Cemaden de deslizamento na capital, em São José dos Campos, Ubatuba e Caraguatatuba, e de cheia em Campos do Jordão; 18 alertas no estado. Inmet com aviso amarelo de tempestade no Vale hoje.",
-      "resumo": "O Cemaden pôs São José dos Campos em alerta moderado de deslizamento nesta manhã e Campos do Jordão em alerta moderado de cheia à tarde; a capital segue em alerta moderado de deslizamento. A Defesa Civil de SP mantém o estado em ALERTA porque o solo está saturado; desde quarta, 131 pessoas ficaram desabrigadas no estado, a maior parte no Alto Tietê. No Vale, há avisos amarelos do Inmet até domingo (20/12).",
+      "valor": "Inmet com aviso laranja de tempestade hoje em São José dos Campos, Taubaté, Guaratinguetá e Campos do Jordão (50 a 100 mm no dia). Cemaden com alertas moderados de deslizamento em São José dos Campos, Ubatuba, Caraguatatuba e na capital; 16 alertas no estado.",
+      "resumo": "O solo segue encharcado depois da chuva da semana, e o Inmet pôs parte do Vale em aviso laranja de tempestade nesta sexta, com risco de alagamento e queda de árvores. O Cemaden mantém alertas moderados de deslizamento em São José dos Campos, Ubatuba, Caraguatatuba e na capital; o alerta de cheia de Campos do Jordão saiu do painel. Há aviso amarelo no Vale também no sábado (19/12).",
       "casa": "Quem mora em encosta ou beira de córrego: mochila pronta, alerta por SMS ativo (CEP para 40199) e sair ao primeiro sinal de risco.",
-      "atualizado": "2026-12-17",
+      "atualizado": "2026-12-18",
       "eventos": [
+        {
+          "data": "2026-12-18",
+          "titulo": "Inmet: aviso laranja de tempestade em São José dos Campos, Taubaté, Guaratinguetá e Campos do Jordão em 18/12",
+          "url": "https://apiprevmet3.inmet.gov.br/aviso/getByID/56741",
+          "fonte": "Inmet",
+          "tipo": "oficial",
+          "novo": true
+        },
+        {
+          "data": "2026-12-18",
+          "titulo": "Cemaden: alerta moderado de deslizamento em São José dos Campos, Ubatuba, Caraguatatuba e na capital",
+          "url": "https://painelalertas.cemaden.gov.br/",
+          "fonte": "Cemaden",
+          "tipo": "oficial",
+          "novo": true
+        },
+        {
+          "data": "2026-12-17",
+          "titulo": "Previsão do tempo para sexta-feira (18), em SP: tempo instável, pancadas mais fortes perto da divisa com Minas",
+          "url": "https://www.agenciasp.sp.gov.br/defesa-civil/previsao-do-tempo-para-sexta-feira-18-em-sp-tempo-instavel/",
+          "fonte": "Defesa Civil do Estado de São Paulo (Agência SP)",
+          "tipo": "oficial",
+          "novo": true
+        },
         {
           "data": "2026-12-17",
           "titulo": "Governo de SP mobiliza ajuda: 61 alertas desde quarta, 131 desabrigados e 112 desalojados no estado",
           "url": "https://www.agenciasp.sp.gov.br/defesa-civil/governo-de-sp-mobiliza-ajuda-para-municipios-afetados-pelas-chuvas/",
           "fonte": "Defesa Civil do Estado de São Paulo (Agência SP)",
           "tipo": "oficial",
-          "novo": true
+          "novo": false
         },
         {
           "data": "2026-12-17",
@@ -4292,14 +4325,6 @@
           "fonte": "Defesa Civil do Estado de São Paulo (Agência SP)",
           "tipo": "oficial",
           "novo": false
-        },
-        {
-          "data": "2026-12-17",
-          "titulo": "Cemaden: alerta moderado de deslizamento na capital e em São José dos Campos e de cheia em Campos do Jordão",
-          "url": "https://painelalertas.cemaden.gov.br/",
-          "fonte": "Cemaden",
-          "tipo": "oficial",
-          "novo": true
         },
         {
           "data": "2026-12-17",
@@ -4324,22 +4349,6 @@
           "fonte": "Metrovale Notícias",
           "tipo": "imprensa",
           "novo": false
-        },
-        {
-          "data": "2026-12-15",
-          "titulo": "Defesa Civil alerta para risco de chuvas intensas no estado entre quarta (16) e quinta-feira (17)",
-          "url": "https://www.agenciasp.sp.gov.br/defesa-civil/defesa-civil-alerta-para-risco-de-chuvas-intensas-no-estado-entre-quarta-16-e-quinta-feira-17/",
-          "fonte": "Defesa Civil do Estado de São Paulo (Agência SP)",
-          "tipo": "oficial",
-          "novo": false
-        },
-        {
-          "data": "2026-12-15",
-          "titulo": "Defesa Civil de SP: 56 alertas no estado; duas mortes por enxurrada na capital, 3 feridos e 18 desalojados",
-          "url": "https://www.agenciasp.sp.gov.br/defesa-civil/defesa-civil-alerta-para-chuva-forte-em-todas-as-regioes-do-estado-de-sao-paulo-nesta-terca-feira-15/",
-          "fonte": "Defesa Civil do Estado de São Paulo (Agência SP)",
-          "tipo": "oficial",
-          "novo": false
         }
       ]
     },
@@ -4348,11 +4357,19 @@
       "nome": "Energia",
       "pergunta": "Reservatórios, bandeira tarifária e apagões",
       "nivel": "verde",
-      "valor": "Reservatórios do Sudeste e Centro-Oeste em 61,3% (15/12), subindo 1,7 ponto em 7 dias. Bandeira verde em dezembro.",
-      "resumo": "As hidrelétricas do Sudeste estão enchendo com a chuva e não há risco de racionamento. O aviso amarelo do Inmet para hoje fala em baixo risco de corte de energia; nos temporais desta semana, a queda de árvores deixou bairros sem luz, e isso pode se repetir enquanto a chuva continuar.",
+      "valor": "Reservatórios do Sudeste e Centro-Oeste em 61,5% (16/12), subindo 1,4 ponto em 7 dias. Bandeira verde em dezembro.",
+      "resumo": "As hidrelétricas do Sudeste estão enchendo com a chuva e não há risco de racionamento. O aviso laranja do Inmet para parte do Vale nesta sexta fala em risco de corte de energia por queda de árvores e vento forte; falta de luz localizada pode acontecer enquanto a chuva continuar.",
       "casa": "Lanterna, carregador portátil carregado e geladeira fechada ao máximo se a luz cair por temporal.",
-      "atualizado": "2026-12-17",
+      "atualizado": "2026-12-18",
       "eventos": [
+        {
+          "data": "2026-12-18",
+          "titulo": "Inmet: aviso laranja de tempestade no Vale, com risco de corte de energia elétrica",
+          "url": "https://apiprevmet3.inmet.gov.br/aviso/getByID/56741",
+          "fonte": "Inmet",
+          "tipo": "oficial",
+          "novo": true
+        },
         {
           "data": "2026-12-16",
           "titulo": "Defesa Civil de SP emite alerta extremo após fortes chuvas e mortes",
@@ -4395,7 +4412,7 @@
       "valor": "Índice Kp máximo de 2,3 nas últimas 24 horas (tempestade forte começa em 7).",
       "resumo": "Sem tempestade geomagnética, que é o que pode afetar GPS, rádio e rede elétrica. Nenhuma notícia nova de incidente na usina de Zaporizhzhia, na Ucrânia, nem no centro nuclear de Sarov, na Rússia, depois do acidente de 03/12.",
       "casa": "Nada a fazer além do kit de sempre.",
-      "atualizado": "2026-12-17",
+      "atualizado": "2026-12-18",
       "eventos": [
         {
           "data": "2026-12-04",
@@ -4428,7 +4445,7 @@
       "valor": "Pix e bancos funcionando; sem ataques coordenados em SP; sem falta de remédio comum.",
       "resumo": "Não há notícia de Pix ou bancos fora do ar. O desvio de cerca de R$ 140 milhões de uma conta interna da Caixa, revelado na semana passada, não atingiu clientes, e o banco recuperou cerca de 90%. A Selic segue em 13,75% ao ano.",
       "casa": "Um pouco de dinheiro em espécie e 30 dias de remédio de uso contínuo.",
-      "atualizado": "2026-12-17",
+      "atualizado": "2026-12-18",
       "eventos": [
         {
           "data": "2026-12-11",
