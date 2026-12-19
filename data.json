@@ -1,6 +1,6 @@
 {
-  "atualizado": "2026-12-18",
-  "hora": "17:34",
+  "atualizado": "2026-12-19",
+  "hora": "06:03",
   "criterios": {
     "verde": "Nada novo, ou só repercussão de orientações antigas.",
     "amarelo": "Orientação nova ou ampliada (país novo, prazo maior, lei aprovada), incidente relevante de infraestrutura, ou algo que afete abastecimento ou energia no Brasil.",
@@ -336,6 +336,15 @@
       "intensidade": "moderado",
       "motivo": "O nível segue amarelo, em intensidade moderada. Nesta sexta (18/12), o Inmet mantém aviso laranja de tempestade no Vale do Paraíba, com 50 a 100 mm no dia e ventos de 60 a 100 km/h em São José dos Campos, Taubaté, Guaratinguetá, Campos do Jordão, Caçapava e Pindamonhangaba, e aviso amarelo no resto do Vale e na capital, agora estendido até domingo (20/12). O solo segue encharcado e o Cemaden, órgão federal de alertas de desastre, mantém alertas moderados de deslizamento em São José dos Campos, Ubatuba, Caraguatatuba e na capital. O governo de SP mobilizou o gabinete da Operação El Niño porque a Defesa Civil prevê pancadas isoladas com raios e rajadas no sábado e no domingo, sem descartar temporais localizados. Não há alerta extremo em vigor. Lá fora, um ciberataque com ransomware parou pagamentos em postos da petroleira polonesa Orlen em quatro países da Europa. Nada disso afeta o abastecimento no Brasil por enquanto.",
       "brasil": "Para o fim de semana, a Defesa Civil de SP prevê calor, abafamento e pancadas isoladas em todo o estado, com raios e rajadas de vento e possibilidade de temporais localizados; no domingo (20/12), os maiores volumes devem ficar nas regiões de Itapeva, Sorocaba e Registro. Como o solo está encharcado, o risco de alagamento, enxurrada e deslizamento continua mesmo com chuva pouca, e o governo mobilizou o gabinete da Operação El Niño. No Vale do Paraíba, o Inmet mantém aviso laranja de tempestade até o fim desta sexta em São José dos Campos, Taubaté, Guaratinguetá, Campos do Jordão, Caçapava e Pindamonhangaba (50 a 100 mm no dia, ventos de 60 a 100 km/h e granizo, com risco de queda de árvores, falta de luz e alagamento), e aviso amarelo no resto do Vale e no Litoral Norte hoje, no sábado e no domingo. Na capital, o aviso do Inmet é amarelo de hoje a domingo. O Cemaden mantém alertas moderados de deslizamento em São José dos Campos, Ubatuba, Caraguatatuba e na capital. Na capital, o Jardim Pantanal, na zona leste, enfrenta enchentes e recebe nesta sexta cestas, água e kits de higiene e de dormitório da Defesa Civil e do Fundo Social; desde o início de dezembro, o estado já mandou cerca de 17 mil itens de ajuda humanitária às cidades atingidas. Pelo InfoDengue, a dengue está no nível 3 de 4 em Jacareí e na capital. Os reservatórios das hidrelétricas do Sudeste estão em 61,6%. Não há ataque cibernético novo a bancos, Pix, energia ou água no Brasil. A Defesa Civil orienta não atravessar ruas, pontes ou vias alagadas, a pé ou de carro, ficar longe de árvores, postes e placas durante rajadas, deixar o local ao ver rachaduras, árvores ou postes inclinados ou ouvir estalos, beber água com frequência no calor e ativar os alertas gratuitos pelo SMS 40199 com o CEP; emergência pelo 199 ou pelos Bombeiros no 193.",
+      "guerra": "alta",
+      "ciber": "alta"
+    },
+    {
+      "data": "2026-12-19",
+      "nivel": "amarelo",
+      "intensidade": "moderado",
+      "motivo": "O nível segue amarelo, em intensidade moderada. Neste sábado (19/12), o aviso laranja de tempestade do Inmet no Vale do Paraíba terminou, e fica o aviso amarelo de tempestade no Vale, no Litoral Norte e na capital hoje e no domingo (20/12), com até 50 mm no dia, ventos de 40 a 60 km/h e granizo. O solo segue encharcado e o Cemaden, órgão federal de alertas de desastre, mantém alertas moderados de deslizamento em São José dos Campos, Ubatuba, Caraguatatuba e na capital. A Defesa Civil de SP prevê calor e pancadas isoladas com raios e rajadas, mais fortes perto da divisa com Minas Gerais, e o gabinete da Operação El Niño segue mobilizado. Não há alerta extremo em vigor. Lá fora, o Reino Unido soma vazamentos de dados: o fisco britânico admitiu que hackers levaram nome e endereço de 8,5 milhões de pessoas, e mais de 20 marcas avisaram clientes em dez dias.",
+      "brasil": "Neste sábado (19/12), a Defesa Civil de SP prevê um cavado e umidade do oceano mantendo o tempo instável, com pancadas isoladas de chuva, raios e rajadas de vento, de intensidade moderada a forte, com destaque para as regiões perto da divisa com Minas Gerais, e temperatura em alta, com abafamento à tarde; na capital, entre 20 °C e 31 °C. No Vale do Paraíba, o aviso laranja de tempestade do Inmet acabou na sexta, e segue o aviso amarelo de tempestade no Vale, no Litoral Norte e na capital hoje e no domingo (até 50 mm no dia, ventos de 40 a 60 km/h e granizo, com baixo risco de queda de galhos, falta de luz e alagamento). O Cemaden mantém alertas moderados de deslizamento em São José dos Campos, Ubatuba, Caraguatatuba e na capital. Na capital, o CGE da prefeitura pôs a cidade em estado de atenção para alagamentos na noite de sexta e encerrou às 20h52; a subprefeitura de São Miguel Paulista, na zona leste, segue em estado de alerta pelo transbordamento no Jardim Helena desde quarta (16/12), e o CGE prevê chuva moderada a forte entre a tarde e a noite de sábado e domingo, com risco de alagamento e queda de árvores. O Ministério da Saúde entregou a SP 3 mil frascos de vacina contra a mpox; o estado concentra o maior número de casos do país. Pelo InfoDengue, a dengue está no nível 3 de 4 em Jacareí e na capital. Os reservatórios das hidrelétricas do Sudeste estão em 61,5%. Não há ataque cibernético novo a bancos, Pix, energia ou água no Brasil. A Defesa Civil orienta não atravessar ruas, pontes ou vias alagadas, a pé ou de carro, não se abrigar debaixo de árvores nem perto de torres e placas durante rajadas, deixar o local ao ver rachaduras, árvores ou postes inclinados ou ouvir estalos, beber água com frequência no calor e ativar os alertas gratuitos pelo SMS 40199 com o CEP; emergência pelo 199 ou pelos Bombeiros no 193.",
       "guerra": "alta",
       "ciber": "alta"
     }
@@ -2843,6 +2852,38 @@
   "ciber_resumo": "Muitos ataques nas últimas semanas: o maior roubo de cripto já registrado (Binance, atribuído pelo FBI à Coreia do Norte) e geladeiras de supermercados aquecidas à distância em pelo menos 11 países da Europa, com a 1ª onda atribuída pela França ao IRGC iraniano. Em 17/11, a Equinor, maior fornecedora de gás da Europa, informou um ciberataque em curso contra parte dos seus sistemas de TI, sem efeito na produção segundo a imprensa. No Brasil, o Porto de Santos ficou sem sistemas de TI desde 06/11, mas operou normalmente, e a Caixa Vida e Previdência (subsidiária da Caixa, não o banco) revelou o vazamento de nome e CPF de 7,6 milhões de clientes. Em 19/11, a Comissão Europeia informou um ciberataque que deixou sistemas fora do ar por quase dez dias, e o iFood confirmou uma invasão que expôs dados de clientes e entregadores; nos EUA, o FBI investiga uma suspeita de invasão na sua base nacional criminal. Nada derrubou bancos, PIX, energia ou água no Brasil. Em 23/11, o Wall Street Journal revelou que os EUA investigam o Irã por ciberataques contra até 50 navios de energia e carga perigosa. Em 30/11, o banco central de Gana limitou saques em bancos e carteiras de celular depois de ataques ao sistema financeiro; no Japão, a geradora JERA confirmou uma invasão sem efeito conhecido no fornecimento, e a Tchéquia tirou do ar portais do governo. À noite, o governo do Canadá disse que detectou invasão nas suas redes, aparentemente feita com ferramentas de inteligência artificial, e que pode tirar alguns serviços online do ar por precaução. No Reino Unido, um ciberataque deixou fora do ar desde 26/11 os serviços online de aposentadorias e benefícios sociais; em 30/11, o primeiro-ministro disse que o ataque provavelmente foi feito com inteligência artificial, sem indício de roubo de dados. Em 02/12, depois do ataque aos serviços de aposentadoria, o ministro de IA do Reino Unido sugeriu que as pessoas tenham uma segunda conta bancária, como já recomendava o órgão regulador financeiro britânico, para não ficar sem acesso ao dinheiro se um banco sair do ar. No domingo (06/12), a LG Energy Solution, maior fabricante de baterias da Coreia do Sul, parou suas fábricas no mundo depois de um ciberataque e retomou a produção nesta segunda; no Japão, a WHI Holdings adiou a maior estreia na bolsa do ano depois de ter dados roubados. Na sexta (04/12), a Transnet, que opera os portos da África do Sul, parou 5 terminais de contêiner por um ciberataque e diz que já se recupera; nesta terça (08/12), a Woolworths, maior rede de supermercados da Austrália, tirou do ar as compras online depois de um novo ataque, com as lojas abertas. Nesta quarta (09/12), um ataque de negação de serviço deixou fora do ar por horas o internet banking do NAB, um dos quatro grandes bancos da Austrália, que diz não haver dados comprometidos. Nos EUA, a Principal, grande administradora de planos de aposentadoria, mantém o acesso dos clientes às contas limitado desde 03/12, depois de detectar atividade suspeita nos seus sistemas; a empresa diz que o dinheiro segue aplicado. No Brasil, criminosos desviaram cerca de R$ 140 milhões por Pix de uma conta interna da Caixa, revelado em 11/12; o banco recuperou cerca de 90%, diz que clientes não perderam nada e o Pix seguiu funcionando. Nesta segunda (14/12), o Reino Unido atribuiu ao FSB russo um ciberataque de junho ao seu setor de energia, de efeito limitado, e anunciou sanções. Na mesma segunda, a União Europeia puniu a unidade cibernética iraniana culpada pelo ataque às geladeiras de supermercados na França, e, nos EUA, ataques com inteligência artificial atingiram os sistemas de seguro-desemprego de 17 estados, sete deles fora do ar. Nesta terça (15/12), a Redsys, rede que processa os pagamentos com cartão dos bancos da Espanha, confirmou o vazamento de dados de cerca de 500 mil cartões na época da Black Friday, sem interromper os pagamentos.",
   "ciber": [
     {
+      "id": "reino-unido-vazamentos",
+      "nome": "Vazamentos no fisco britânico e onda de ataques a marcas no Reino Unido",
+      "nivel": "grave",
+      "data": "2026-12-18",
+      "alvo": "HMRC, o fisco do Reino Unido (nome e endereço de 8,5 milhões de pessoas), e ao menos 22 marcas que operam no país, muitas por falha em fornecedores de tecnologia",
+      "ator": "Desconhecido",
+      "atribuicao": "desconhecida",
+      "paises": [
+        "826"
+      ],
+      "resumo": "O regulador de dados britânico repreendeu o HMRC por não ter corrigido uma falha antiga num servidor; hackers a usaram em 2023 e levaram nome e endereço de 8,5 milhões de pessoas, que ainda não foram avisadas. Em dez dias, ao menos 22 marcas no Reino Unido avisaram clientes de incidentes, entre elas dados de cerca de 575 mil passageiros de companhias aéreas expostos numa plataforma de pagamento.",
+      "impacto": "O HMRC diz que nenhuma conta de contribuinte foi acessada e que não houve perda financeira; o risco é de golpes por e-mail e mensagem com os dados vazados. Nenhum efeito no Brasil.",
+      "eventos": [
+        {
+          "data": "2026-12-18",
+          "titulo": "British tax agency was hacked and never told 8.5 million people their data was stolen",
+          "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+          "fonte": "The Record",
+          "tipo": "imprensa",
+          "novo": true
+        },
+        {
+          "data": "2026-12-18",
+          "titulo": "More than 20 brands hit in 10 days as Britain's Christmas cyber breach wave spreads",
+          "url": "https://therecord.media/british-brands-report-wave-of-christmas-breaches",
+          "fonte": "The Record",
+          "tipo": "imprensa",
+          "novo": true
+        }
+      ]
+    },
+    {
       "id": "orlen-polonia",
       "nome": "Ransomware na Orlen e ataque à Tauron (Polônia)",
       "nivel": "grave",
@@ -4220,11 +4261,19 @@
       "nome": "Saúde e epidemias",
       "pergunta": "Dengue, chikungunya e surtos no Vale e no mundo",
       "nivel": "amarelo",
-      "valor": "Jacareí subiu para o nível 3 de 4 de dengue na semana 49 (118 casos estimados, 46,9 por 100 mil habitantes); São José dos Campos caiu para o nível 1 e as outras cidades acompanhadas estão no nível 1 ou 2. A capital segue no nível 3.",
-      "resumo": "Pelo InfoDengue, Jacareí passou a ter transmissão sustentada de dengue, sem epidemia declarada no Vale; em São José dos Campos o nível caiu. O calor e a chuva do El Niño favorecem o mosquito, e a água parada depois dos temporais aumenta os criadouros.",
+      "valor": "Jacareí segue no nível 3 de 4 de dengue na semana 49 (118 casos estimados, 46,9 por 100 mil habitantes); São José dos Campos está no nível 1 e as outras cidades acompanhadas no nível 1 ou 2. A capital segue no nível 3.",
+      "resumo": "Pelo InfoDengue, Jacareí tem transmissão sustentada de dengue, sem epidemia declarada no Vale. O calor e a chuva do El Niño favorecem o mosquito, e a água parada depois dos temporais aumenta os criadouros. O Ministério da Saúde entregou a SP 3 mil frascos de vacina contra a mpox, porque o estado concentra o maior número de casos do país; o Brasil teve 3.185 casos e 5 mortes em 2026.",
       "casa": "Repelente, soro de reidratação oral e uma volta semanal pela casa para tirar água parada de pratos de vaso, calhas e baldes.",
-      "atualizado": "2026-12-18",
+      "atualizado": "2026-12-19",
       "eventos": [
+        {
+          "data": "2026-12-18",
+          "titulo": "Ministério da Saúde entrega a SP 3 mil frascos de vacina contra mpox",
+          "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/ministerio-da-saude-entrega-sp-3-mil-frascos-de-vacina-contra-mpox",
+          "fonte": "Agência Brasil (cita o Ministério da Saúde)",
+          "tipo": "imprensa",
+          "novo": true
+        },
         {
           "data": "2026-12-17",
           "titulo": "InfoDengue: Jacareí em nível 3 de 4 e São José dos Campos em nível 1 (semana epidemiológica 49)",
@@ -4275,7 +4324,7 @@
       "valor": "Sem falta nos postos nem greve convocada. Isenção federal sobre gasolina e etanol vale até 31/12. Ormuz segue fechado e o Irã diz ter atingido mais petroleiros nesta semana.",
       "resumo": "Não há notícia de falta de combustível nos postos do Vale nem de greve de caminhoneiros ou petroleiros marcada. Os novos ataques a navios em Ormuz mantêm o risco no preço do diesel. A isenção de PIS, Cofins e Cide na gasolina e no etanol segura o preço na bomba até 31 de dezembro.",
       "casa": "Manter o tanque acima da metade enquanto Ormuz estiver fechado.",
-      "atualizado": "2026-12-18",
+      "atualizado": "2026-12-19",
       "eventos": [
         {
           "data": "2026-12-10",
@@ -4308,18 +4357,42 @@
       "nome": "Deslizamento e cheia",
       "pergunta": "Alertas do Cemaden e o rio Paraíba do Sul",
       "nivel": "amarelo",
-      "valor": "Inmet com aviso laranja de tempestade até o fim desta sexta em São José dos Campos, Taubaté, Guaratinguetá, Campos do Jordão, Caçapava e Pindamonhangaba (50 a 100 mm no dia) e amarelo no Vale e na capital até domingo (20/12). Cemaden com alertas moderados de deslizamento em São José dos Campos, Ubatuba, Caraguatatuba e na capital; 16 alertas no estado.",
-      "resumo": "O solo segue encharcado depois da chuva da semana, e o Inmet pôs parte do Vale em aviso laranja de tempestade nesta sexta, com risco de alagamento e queda de árvores. O Cemaden mantém alertas moderados de deslizamento em São José dos Campos, Ubatuba, Caraguatatuba e na capital; o alerta de cheia de Campos do Jordão saiu do painel. Há aviso amarelo no Vale também no sábado (19/12).",
+      "valor": "Inmet com aviso amarelo de tempestade no Vale, no Litoral Norte e na capital hoje e no domingo (até 50 mm no dia); o laranja de sexta terminou. Cemaden com alertas moderados de deslizamento em São José dos Campos, Ubatuba, Caraguatatuba e na capital; 16 alertas no estado.",
+      "resumo": "O solo segue encharcado depois da chuva da semana, e por isso até pancadas isoladas podem causar alagamento e deslizamento. O Cemaden mantém alertas moderados de deslizamento em São José dos Campos, Ubatuba, Caraguatatuba e na capital. O aviso laranja do Inmet acabou, e o amarelo de tempestade vale no sábado e no domingo (20/12).",
       "casa": "Quem mora em encosta ou beira de córrego: mochila pronta, alerta por SMS ativo (CEP para 40199) e sair ao primeiro sinal de risco.",
-      "atualizado": "2026-12-18",
+      "atualizado": "2026-12-19",
       "eventos": [
+        {
+          "data": "2026-12-18",
+          "titulo": "Inmet: aviso amarelo de tempestade no Vale, no Litoral Norte e na capital em 19/12",
+          "url": "https://apiprevmet3.inmet.gov.br/aviso/getByID/56762",
+          "fonte": "Inmet",
+          "tipo": "oficial",
+          "novo": true
+        },
+        {
+          "data": "2026-12-18",
+          "titulo": "Previsão do tempo para sábado (19), em SP: tempo segue instável",
+          "url": "https://www.agenciasp.sp.gov.br/defesa-civil/previsao-do-tempo-para-sabado-19-em-sp-tempo-segue-instavel/",
+          "fonte": "Defesa Civil do Estado de São Paulo (Agência SP)",
+          "tipo": "oficial",
+          "novo": true
+        },
+        {
+          "data": "2026-12-19",
+          "titulo": "Cemaden: alerta moderado de deslizamento em São José dos Campos, Ubatuba, Caraguatatuba e na capital",
+          "url": "https://painelalertas.cemaden.gov.br/",
+          "fonte": "Cemaden",
+          "tipo": "oficial",
+          "novo": false
+        },
         {
           "data": "2026-12-18",
           "titulo": "Governo de SP mobiliza gabinete da Operação El Niño com alerta de mais chuvas no fim de semana",
           "url": "https://www.agenciasp.sp.gov.br/defesa-civil/defesa-civil-alerta-para-elevacao-das-temperaturas-e-pancadas-de-chuva-durante-o-fim-de-semana-em-sao-paulo/",
           "fonte": "Defesa Civil de SP (Agência SP)",
           "tipo": "oficial",
-          "novo": true
+          "novo": false
         },
         {
           "data": "2026-12-18",
@@ -4327,36 +4400,12 @@
           "url": "https://apiprevmet3.inmet.gov.br/aviso/getByID/56741",
           "fonte": "Inmet",
           "tipo": "oficial",
-          "novo": true
-        },
-        {
-          "data": "2026-12-18",
-          "titulo": "Cemaden: alerta moderado de deslizamento em São José dos Campos, Ubatuba, Caraguatatuba e na capital",
-          "url": "https://painelalertas.cemaden.gov.br/",
-          "fonte": "Cemaden",
-          "tipo": "oficial",
-          "novo": true
+          "novo": false
         },
         {
           "data": "2026-12-17",
           "titulo": "Previsão do tempo para sexta-feira (18), em SP: tempo instável, pancadas mais fortes perto da divisa com Minas",
           "url": "https://www.agenciasp.sp.gov.br/defesa-civil/previsao-do-tempo-para-sexta-feira-18-em-sp-tempo-instavel/",
-          "fonte": "Defesa Civil do Estado de São Paulo (Agência SP)",
-          "tipo": "oficial",
-          "novo": true
-        },
-        {
-          "data": "2026-12-17",
-          "titulo": "Governo de SP mobiliza ajuda: 61 alertas desde quarta, 131 desabrigados e 112 desalojados no estado",
-          "url": "https://www.agenciasp.sp.gov.br/defesa-civil/governo-de-sp-mobiliza-ajuda-para-municipios-afetados-pelas-chuvas/",
-          "fonte": "Defesa Civil do Estado de São Paulo (Agência SP)",
-          "tipo": "oficial",
-          "novo": false
-        },
-        {
-          "data": "2026-12-17",
-          "titulo": "Previsão do tempo para quinta-feira (17), em SP: tempo continua bastante instável",
-          "url": "https://www.agenciasp.sp.gov.br/defesa-civil/previsao-do-tempo-para-quinta-feira-17-em-sp-tempo-continua-bastante-instavel/",
           "fonte": "Defesa Civil do Estado de São Paulo (Agência SP)",
           "tipo": "oficial",
           "novo": false
@@ -4368,15 +4417,15 @@
       "nome": "Energia",
       "pergunta": "Reservatórios, bandeira tarifária e apagões",
       "nivel": "verde",
-      "valor": "Reservatórios do Sudeste e Centro-Oeste em 61,6% (17/12), subindo 1,2 ponto em 7 dias. Bandeira verde em dezembro.",
-      "resumo": "As hidrelétricas do Sudeste estão enchendo com a chuva e não há risco de racionamento. O aviso laranja do Inmet para parte do Vale nesta sexta fala em risco de corte de energia por queda de árvores e vento forte; falta de luz localizada pode acontecer enquanto a chuva continuar.",
+      "valor": "Reservatórios do Sudeste e Centro-Oeste em 61,5% (17/12), subindo 1,1 ponto em 7 dias. Bandeira verde em dezembro.",
+      "resumo": "As hidrelétricas do Sudeste estão enchendo com a chuva e não há risco de racionamento. O aviso amarelo do Inmet no Vale e na capital neste fim de semana fala em baixo risco de corte de energia por queda de galhos e vento; falta de luz localizada pode acontecer durante temporais.",
       "casa": "Lanterna, carregador portátil carregado e geladeira fechada ao máximo se a luz cair por temporal.",
-      "atualizado": "2026-12-18",
+      "atualizado": "2026-12-19",
       "eventos": [
         {
           "data": "2026-12-18",
-          "titulo": "Inmet: aviso laranja de tempestade no Vale, com risco de corte de energia elétrica",
-          "url": "https://apiprevmet3.inmet.gov.br/aviso/getByID/56741",
+          "titulo": "Inmet: aviso amarelo de tempestade com baixo risco de corte de energia em 19/12",
+          "url": "https://apiprevmet3.inmet.gov.br/aviso/getByID/56762",
           "fonte": "Inmet",
           "tipo": "oficial",
           "novo": true
@@ -4420,10 +4469,10 @@
       "nome": "Clima espacial e nuclear",
       "pergunta": "Tempestade solar e usinas em zona de guerra",
       "nivel": "verde",
-      "valor": "Índice Kp máximo de 2,3 nas últimas 24 horas (tempestade forte começa em 7).",
+      "valor": "Índice Kp máximo de 1,7 nas últimas 24 horas (tempestade forte começa em 7).",
       "resumo": "Sem tempestade geomagnética, que é o que pode afetar GPS, rádio e rede elétrica. Nenhuma notícia nova de incidente na usina de Zaporizhzhia, na Ucrânia, nem no centro nuclear de Sarov, na Rússia, depois do acidente de 03/12.",
       "casa": "Nada a fazer além do kit de sempre.",
-      "atualizado": "2026-12-18",
+      "atualizado": "2026-12-19",
       "eventos": [
         {
           "data": "2026-12-04",
@@ -4456,7 +4505,7 @@
       "valor": "Pix e bancos funcionando; sem ataques coordenados em SP; sem falta de remédio comum.",
       "resumo": "Não há notícia de Pix ou bancos fora do ar. O desvio de cerca de R$ 140 milhões de uma conta interna da Caixa, revelado na semana passada, não atingiu clientes, e o banco recuperou cerca de 90%. A Selic segue em 13,75% ao ano.",
       "casa": "Um pouco de dinheiro em espécie e 30 dias de remédio de uso contínuo.",
-      "atualizado": "2026-12-18",
+      "atualizado": "2026-12-19",
       "eventos": [
         {
           "data": "2026-12-11",
