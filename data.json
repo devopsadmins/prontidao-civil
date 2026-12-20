@@ -1,6 +1,6 @@
 {
-  "atualizado": "2026-12-19",
-  "hora": "17:32",
+  "atualizado": "2026-12-20",
+  "hora": "06:02",
   "criterios": {
     "verde": "Nada novo, ou só repercussão de orientações antigas.",
     "amarelo": "Orientação nova ou ampliada (país novo, prazo maior, lei aprovada), incidente relevante de infraestrutura, ou algo que afete abastecimento ou energia no Brasil.",
@@ -345,6 +345,15 @@
       "intensidade": "moderado",
       "motivo": "O nível segue amarelo, em intensidade moderada. Na tarde deste sábado (19/12), a Defesa Civil de SP enviou alerta severo de tempestade para a capital, e o CGE da prefeitura pôs a cidade inteira em estado de atenção para alagamentos desde as 14h05. O Inmet mantém aviso amarelo de tempestade no Vale do Paraíba, no Litoral Norte e na capital hoje e no domingo (20/12), com até 50 mm no dia, ventos de 40 a 60 km/h e granizo, e já estendeu o aviso para segunda (21/12) no Vale. O solo segue encharcado e o Cemaden, órgão federal de alertas de desastre, mantém alerta moderado de deslizamento em São José dos Campos e de deslizamento e cheia na capital. Não há alerta extremo em vigor. Lá fora, a Romênia, país da OTAN, acusa a Rússia de atacar com drones três navios de carga em suas águas no Mar Negro.",
       "brasil": "Neste sábado (19/12), a Defesa Civil de SP enviou à tarde alerta severo de tempestade para as zonas oeste e central da capital, e o CGE da prefeitura pôs toda a cidade em estado de atenção para alagamentos a partir das 14h05, com risco de temporal até o início da noite; a subprefeitura de São Miguel Paulista, na zona leste, segue em estado de alerta pelo transbordamento no Jardim Helena desde quarta (16/12). No Vale do Paraíba, no Litoral Norte e na capital, vale o aviso amarelo de tempestade do Inmet hoje e no domingo (até 50 mm no dia, ventos de 40 a 60 km/h e granizo, com baixo risco de queda de galhos, falta de luz e alagamento), e um novo aviso amarelo já cobre o Vale e o Litoral Norte na segunda (21/12). O Cemaden mantém alerta moderado de deslizamento em São José dos Campos e, na capital, de deslizamento e de cheia; Ubatuba e Caraguatatuba saíram do painel. O Ministério da Saúde entregou a SP 3 mil frascos de vacina contra a mpox; o estado concentra o maior número de casos do país. Pelo InfoDengue, a dengue está no nível 3 de 4 em Jacareí e na capital. Os reservatórios das hidrelétricas do Sudeste estão em 61,6%. Não há ataque cibernético novo a bancos, Pix, energia ou água no Brasil. A Defesa Civil orienta não atravessar ruas, pontes ou vias alagadas, a pé ou de carro, não se abrigar debaixo de árvores nem perto de torres e placas durante rajadas, deixar o local ao ver rachaduras, árvores ou postes inclinados ou ouvir estalos e ativar os alertas gratuitos pelo SMS 40199 com o CEP; emergência pelo 199 ou pelos Bombeiros no 193.",
+      "guerra": "alta",
+      "ciber": "alta"
+    },
+    {
+      "data": "2026-12-20",
+      "nivel": "amarelo",
+      "intensidade": "moderado",
+      "motivo": "O nível segue amarelo, em intensidade moderada. O Inmet mantém aviso amarelo de tempestade no Vale do Paraíba, no Litoral Norte e na capital neste domingo (20/12), com até 50 mm no dia, ventos de 40 a 60 km/h e granizo, e no Vale e no Litoral Norte também na segunda (21/12). O solo segue encharcado e o Cemaden, órgão federal de alertas de desastre, mantém alerta moderado de deslizamento em São José dos Campos e na capital. A madrugada foi sem chuva na capital, segundo o CGE da prefeitura, e não há alerta extremo em vigor. Lá fora, a Austrália, no meio de uma onda de ciberataques, teve serviços online do próprio ministério responsável pela segurança cibernética tirados do ar.",
+      "brasil": "Neste domingo (20/12), vale o aviso amarelo de tempestade do Inmet no Vale do Paraíba, no Litoral Norte e na capital (até 50 mm no dia, ventos de 40 a 60 km/h e granizo, com baixo risco de queda de galhos, falta de luz e alagamento), e um novo aviso amarelo cobre o Vale e o Litoral Norte na segunda (21/12). Na capital, o CGE da prefeitura informou madrugada sem chuva e nenhum ponto de alagamento ativo, depois do alerta severo e do estado de atenção da tarde de sábado. O Cemaden mantém alerta moderado de deslizamento em São José dos Campos e na capital, onde o alerta de cheia saiu do painel. Pelo InfoDengue, a dengue está no nível 3 de 4 em Jacareí e na capital. Os reservatórios das hidrelétricas do Sudeste estão em 61,6%. Não há ataque cibernético novo a bancos, Pix, energia ou água no Brasil. A Defesa Civil orienta não atravessar ruas, pontes ou vias alagadas, a pé ou de carro, não se abrigar debaixo de árvores nem perto de torres e placas durante rajadas, deixar o local ao ver rachaduras, árvores ou postes inclinados ou ouvir estalos e ativar os alertas gratuitos pelo SMS 40199 com o CEP; emergência pelo 199 ou pelos Bombeiros no 193.",
       "guerra": "alta",
       "ciber": "alta"
     }
@@ -2868,6 +2877,38 @@
   "ciber_resumo": "Muitos ataques nas últimas semanas: o maior roubo de cripto já registrado (Binance, atribuído pelo FBI à Coreia do Norte) e geladeiras de supermercados aquecidas à distância em pelo menos 11 países da Europa, com a 1ª onda atribuída pela França ao IRGC iraniano. Em 17/11, a Equinor, maior fornecedora de gás da Europa, informou um ciberataque em curso contra parte dos seus sistemas de TI, sem efeito na produção segundo a imprensa. No Brasil, o Porto de Santos ficou sem sistemas de TI desde 06/11, mas operou normalmente, e a Caixa Vida e Previdência (subsidiária da Caixa, não o banco) revelou o vazamento de nome e CPF de 7,6 milhões de clientes. Em 19/11, a Comissão Europeia informou um ciberataque que deixou sistemas fora do ar por quase dez dias, e o iFood confirmou uma invasão que expôs dados de clientes e entregadores; nos EUA, o FBI investiga uma suspeita de invasão na sua base nacional criminal. Nada derrubou bancos, PIX, energia ou água no Brasil. Em 23/11, o Wall Street Journal revelou que os EUA investigam o Irã por ciberataques contra até 50 navios de energia e carga perigosa. Em 30/11, o banco central de Gana limitou saques em bancos e carteiras de celular depois de ataques ao sistema financeiro; no Japão, a geradora JERA confirmou uma invasão sem efeito conhecido no fornecimento, e a Tchéquia tirou do ar portais do governo. À noite, o governo do Canadá disse que detectou invasão nas suas redes, aparentemente feita com ferramentas de inteligência artificial, e que pode tirar alguns serviços online do ar por precaução. No Reino Unido, um ciberataque deixou fora do ar desde 26/11 os serviços online de aposentadorias e benefícios sociais; em 30/11, o primeiro-ministro disse que o ataque provavelmente foi feito com inteligência artificial, sem indício de roubo de dados. Em 02/12, depois do ataque aos serviços de aposentadoria, o ministro de IA do Reino Unido sugeriu que as pessoas tenham uma segunda conta bancária, como já recomendava o órgão regulador financeiro britânico, para não ficar sem acesso ao dinheiro se um banco sair do ar. No domingo (06/12), a LG Energy Solution, maior fabricante de baterias da Coreia do Sul, parou suas fábricas no mundo depois de um ciberataque e retomou a produção nesta segunda; no Japão, a WHI Holdings adiou a maior estreia na bolsa do ano depois de ter dados roubados. Na sexta (04/12), a Transnet, que opera os portos da África do Sul, parou 5 terminais de contêiner por um ciberataque e diz que já se recupera; nesta terça (08/12), a Woolworths, maior rede de supermercados da Austrália, tirou do ar as compras online depois de um novo ataque, com as lojas abertas. Nesta quarta (09/12), um ataque de negação de serviço deixou fora do ar por horas o internet banking do NAB, um dos quatro grandes bancos da Austrália, que diz não haver dados comprometidos. Nos EUA, a Principal, grande administradora de planos de aposentadoria, mantém o acesso dos clientes às contas limitado desde 03/12, depois de detectar atividade suspeita nos seus sistemas; a empresa diz que o dinheiro segue aplicado. No Brasil, criminosos desviaram cerca de R$ 140 milhões por Pix de uma conta interna da Caixa, revelado em 11/12; o banco recuperou cerca de 90%, diz que clientes não perderam nada e o Pix seguiu funcionando. Nesta segunda (14/12), o Reino Unido atribuiu ao FSB russo um ciberataque de junho ao seu setor de energia, de efeito limitado, e anunciou sanções. Na mesma segunda, a União Europeia puniu a unidade cibernética iraniana culpada pelo ataque às geladeiras de supermercados na França, e, nos EUA, ataques com inteligência artificial atingiram os sistemas de seguro-desemprego de 17 estados, sete deles fora do ar. Nesta terça (15/12), a Redsys, rede que processa os pagamentos com cartão dos bancos da Espanha, confirmou o vazamento de dados de cerca de 500 mil cartões na época da Black Friday, sem interromper os pagamentos.",
   "ciber": [
     {
+      "id": "australia-onda-ia",
+      "nome": "Onda de ciberataques na Austrália",
+      "nivel": "grave",
+      "data": "2026-12-20",
+      "alvo": "Dezenas de empresas e órgãos públicos, entre eles o Ministério do Interior (Home Affairs), a geradora de energia Origin, a polícia e o sistema prisional de Nova Gales do Sul",
+      "ator": "Desconhecido (uso de ferramentas de IA, segundo a polícia)",
+      "atribuicao": "desconhecida",
+      "paises": [
+        "036"
+      ],
+      "resumo": "A Austrália enfrenta uma onda de ciberataques há semanas, com redes de supermercados, os Correios, o banco NAB e órgãos do governo atingidos. Neste domingo (20/12), o Ministério do Interior, responsável pela segurança cibernética do país, informou um incidente que afeta um número limitado de serviços online e tirou do ar, por precaução, alguns formulários e portais. O ministro Tony Burke disse que os ataques acontecem num ritmo nunca visto e pediu que as pessoas comprem só o necessário no Natal, para evitar compras de pânico.",
+      "impacto": "Serviços públicos online fora do ar e vazamento de dados; prateleiras vazias em alguns estados por causa do ataque à Woolworths, cujas compras online voltam só no ano que vem. Não há notícia de falta de energia. Nenhum efeito no Brasil.",
+      "eventos": [
+        {
+          "data": "2026-12-20",
+          "titulo": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+          "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o",
+          "fonte": "BBC",
+          "tipo": "imprensa",
+          "novo": true
+        },
+        {
+          "data": "2026-12-16",
+          "titulo": "Australia grapples with dozens of cyberattacks as PM blames AI",
+          "url": "https://therecord.media/australia-grapples-with-cyberattacks-as-pm-blames-ai",
+          "fonte": "The Record",
+          "tipo": "imprensa",
+          "novo": false
+        }
+      ]
+    },
+    {
       "id": "reino-unido-vazamentos",
       "nome": "Vazamentos no fisco britânico e onda de ataques a marcas no Reino Unido",
       "nivel": "grave",
@@ -2923,30 +2964,6 @@
           "fonte": "The Record",
           "tipo": "imprensa",
           "novo": true
-        }
-      ]
-    },
-    {
-      "id": "australia-onda-ia",
-      "nome": "Onda de ciberataques na Austrália",
-      "nivel": "grave",
-      "data": "2026-12-16",
-      "alvo": "Ao menos 30 empresas e órgãos públicos, entre eles a geradora de energia Origin, a polícia, a assistência jurídica e o sistema prisional de Nova Gales do Sul",
-      "ator": "Desconhecido (uso de ferramentas de IA, segundo a polícia)",
-      "atribuicao": "desconhecida",
-      "paises": [
-        "036"
-      ],
-      "resumo": "Pelo menos 30 empresas e órgãos públicos da Austrália sofreram ciberataques em duas semanas, 14 deles entre domingo e quarta (13 a 16/12). A geradora de energia Origin informou invasões na segunda e na quarta, e a polícia de Nova Gales do Sul tirou do ar parte dos serviços online. O primeiro-ministro Anthony Albanese culpou o uso de inteligência artificial e convocou uma reunião de emergência do gabinete nacional para a semana que vem.",
-      "impacto": "Vazamento de dados e serviços públicos online fora do ar; não há notícia de falta de energia. As compras online da rede Woolworths ficam fora do ar até o fim do ano. Nenhum efeito no Brasil.",
-      "eventos": [
-        {
-          "data": "2026-12-16",
-          "titulo": "Australia grapples with dozens of cyberattacks as PM blames AI",
-          "url": "https://therecord.media/australia-grapples-with-cyberattacks-as-pm-blames-ai",
-          "fonte": "The Record",
-          "tipo": "imprensa",
-          "novo": false
         }
       ]
     },
@@ -4280,7 +4297,7 @@
       "valor": "Jacareí segue no nível 3 de 4 de dengue na semana 49 (118 casos estimados, 46,9 por 100 mil habitantes); São José dos Campos está no nível 1 e as outras cidades acompanhadas no nível 1 ou 2. A capital segue no nível 3.",
       "resumo": "Pelo InfoDengue, Jacareí tem transmissão sustentada de dengue, sem epidemia declarada no Vale. O calor e a chuva do El Niño favorecem o mosquito, e a água parada depois dos temporais aumenta os criadouros. O Ministério da Saúde entregou a SP 3 mil frascos de vacina contra a mpox, porque o estado concentra o maior número de casos do país; o Brasil teve 3.185 casos e 5 mortes em 2026.",
       "casa": "Repelente, soro de reidratação oral e uma volta semanal pela casa para tirar água parada de pratos de vaso, calhas e baldes.",
-      "atualizado": "2026-12-19",
+      "atualizado": "2026-12-20",
       "eventos": [
         {
           "data": "2026-12-18",
@@ -4340,7 +4357,7 @@
       "valor": "Sem falta nos postos nem greve convocada. Isenção federal sobre gasolina e etanol vale até 31/12. Ormuz segue fechado e o Irã diz ter atingido mais petroleiros nesta semana.",
       "resumo": "Não há notícia de falta de combustível nos postos do Vale nem de greve de caminhoneiros ou petroleiros marcada. Os novos ataques a navios em Ormuz mantêm o risco no preço do diesel. A isenção de PIS, Cofins e Cide na gasolina e no etanol segura o preço na bomba até 31 de dezembro.",
       "casa": "Manter o tanque acima da metade enquanto Ormuz estiver fechado.",
-      "atualizado": "2026-12-19",
+      "atualizado": "2026-12-20",
       "eventos": [
         {
           "data": "2026-12-10",
@@ -4373,16 +4390,32 @@
       "nome": "Deslizamento e cheia",
       "pergunta": "Alertas do Cemaden e o rio Paraíba do Sul",
       "nivel": "amarelo",
-      "valor": "Inmet com aviso amarelo de tempestade no Vale, no Litoral Norte e na capital hoje e no domingo (até 50 mm no dia) e no Vale também na segunda (21/12). Cemaden com alerta moderado de deslizamento em São José dos Campos e de deslizamento e cheia na capital; 14 alertas no estado.",
-      "resumo": "O solo segue encharcado depois da chuva da semana, e por isso até pancadas isoladas podem causar alagamento e deslizamento. O Cemaden mantém alerta moderado em São José dos Campos e na capital, que ganhou alerta de cheia na tarde de sábado; Ubatuba e Caraguatatuba saíram do painel. A capital entrou em estado de atenção para alagamentos às 14h05, com alerta severo da Defesa Civil.",
+      "valor": "Inmet com aviso amarelo de tempestade no Vale, no Litoral Norte e na capital neste domingo (até 50 mm no dia) e no Vale e no Litoral Norte também na segunda (21/12). Cemaden com alerta moderado de deslizamento em São José dos Campos e na capital; 10 alertas no estado.",
+      "resumo": "O solo segue encharcado depois da chuva da semana, e por isso até pancadas isoladas podem causar alagamento e deslizamento. O Cemaden mantém alerta moderado de deslizamento em São José dos Campos e na capital, onde o alerta de cheia saiu do painel. A capital teve madrugada sem chuva e sem ponto de alagamento, segundo o CGE.",
       "casa": "Quem mora em encosta ou beira de córrego: mochila pronta, alerta por SMS ativo (CEP para 40199) e sair ao primeiro sinal de risco.",
-      "atualizado": "2026-12-19",
+      "atualizado": "2026-12-20",
       "eventos": [
         {
-          "data": "2026-12-19",
-          "titulo": "Inmet: aviso amarelo de tempestade no Vale, no Litoral Norte e na capital em 19/12",
-          "url": "https://apiprevmet3.inmet.gov.br/aviso/getByID/56771",
+          "data": "2026-12-20",
+          "titulo": "Inmet: aviso amarelo de tempestade no Vale, no Litoral Norte e na capital em 20/12",
+          "url": "https://apiprevmet3.inmet.gov.br/aviso/getByID/56773",
           "fonte": "Inmet",
+          "tipo": "oficial",
+          "novo": true
+        },
+        {
+          "data": "2026-12-20",
+          "titulo": "CGE: madrugada de domingo sem chuva e sem pontos de alagamento na capital",
+          "url": "https://www.cgesp.org/v3/",
+          "fonte": "CGE da Prefeitura de São Paulo",
+          "tipo": "oficial",
+          "novo": true
+        },
+        {
+          "data": "2026-12-20",
+          "titulo": "Cemaden: alerta moderado de deslizamento em São José dos Campos e na capital",
+          "url": "https://painelalertas.cemaden.gov.br/",
+          "fonte": "Cemaden",
           "tipo": "oficial",
           "novo": true
         },
@@ -4392,22 +4425,6 @@
           "url": "https://apiprevmet3.inmet.gov.br/aviso/getByID/56774",
           "fonte": "Inmet",
           "tipo": "oficial",
-          "novo": true
-        },
-        {
-          "data": "2026-12-19",
-          "titulo": "CGE: toda a capital em estado de atenção para alagamentos desde as 14h05",
-          "url": "https://www.cgesp.org/v3/",
-          "fonte": "CGE da Prefeitura de São Paulo",
-          "tipo": "oficial",
-          "novo": true
-        },
-        {
-          "data": "2026-12-19",
-          "titulo": "Cemaden: alerta moderado de deslizamento em São José dos Campos e de deslizamento e cheia na capital",
-          "url": "https://painelalertas.cemaden.gov.br/",
-          "fonte": "Cemaden",
-          "tipo": "oficial",
           "novo": false
         },
         {
@@ -4416,7 +4433,7 @@
           "url": "https://www.folhape.com.br/noticias/defesa-civil-emite-alerta-severo-para-tempestade-nas-zonas-oeste-e/530818/",
           "fonte": "Folha de Pernambuco",
           "tipo": "imprensa",
-          "novo": true
+          "novo": false
         },
         {
           "data": "2026-12-18",
@@ -4442,9 +4459,9 @@
       "pergunta": "Reservatórios, bandeira tarifária e apagões",
       "nivel": "verde",
       "valor": "Reservatórios do Sudeste e Centro-Oeste em 61,6% (18/12), subindo 0,9 ponto em 7 dias. Bandeira verde em dezembro.",
-      "resumo": "As hidrelétricas do Sudeste estão enchendo com a chuva e não há risco de racionamento. O aviso amarelo do Inmet no Vale e na capital neste fim de semana fala em baixo risco de corte de energia por queda de galhos e vento; falta de luz localizada pode acontecer durante temporais.",
+      "resumo": "As hidrelétricas do Sudeste estão enchendo com a chuva e não há risco de racionamento. O aviso amarelo do Inmet no Vale e na capital neste domingo fala em baixo risco de corte de energia por queda de galhos e vento; falta de luz localizada pode acontecer durante temporais.",
       "casa": "Lanterna, carregador portátil carregado e geladeira fechada ao máximo se a luz cair por temporal.",
-      "atualizado": "2026-12-19",
+      "atualizado": "2026-12-20",
       "eventos": [
         {
           "data": "2026-12-19",
@@ -4496,7 +4513,7 @@
       "valor": "Índice Kp máximo de 2,7 nas últimas 24 horas (tempestade forte começa em 7).",
       "resumo": "Sem tempestade geomagnética, que é o que pode afetar GPS, rádio e rede elétrica. Nenhuma notícia nova de incidente na usina de Zaporizhzhia, na Ucrânia, nem no centro nuclear de Sarov, na Rússia, depois do acidente de 03/12.",
       "casa": "Nada a fazer além do kit de sempre.",
-      "atualizado": "2026-12-19",
+      "atualizado": "2026-12-20",
       "eventos": [
         {
           "data": "2026-12-04",
@@ -4529,7 +4546,7 @@
       "valor": "Pix e bancos funcionando; sem ataques coordenados em SP; sem falta de remédio comum.",
       "resumo": "Não há notícia de Pix ou bancos fora do ar. O desvio de cerca de R$ 140 milhões de uma conta interna da Caixa, revelado na semana passada, não atingiu clientes, e o banco recuperou cerca de 90%. A Selic segue em 13,75% ao ano.",
       "casa": "Um pouco de dinheiro em espécie e 30 dias de remédio de uso contínuo.",
-      "atualizado": "2026-12-19",
+      "atualizado": "2026-12-20",
       "eventos": [
         {
           "data": "2026-12-11",
