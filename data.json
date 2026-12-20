@@ -1,6 +1,6 @@
 {
   "atualizado": "2026-12-20",
-  "hora": "06:02",
+  "hora": "17:30",
   "criterios": {
     "verde": "Nada novo, ou só repercussão de orientações antigas.",
     "amarelo": "Orientação nova ou ampliada (país novo, prazo maior, lei aprovada), incidente relevante de infraestrutura, ou algo que afete abastecimento ou energia no Brasil.",
@@ -352,8 +352,8 @@
       "data": "2026-12-20",
       "nivel": "amarelo",
       "intensidade": "moderado",
-      "motivo": "O nível segue amarelo, em intensidade moderada. O Inmet mantém aviso amarelo de tempestade no Vale do Paraíba, no Litoral Norte e na capital neste domingo (20/12), com até 50 mm no dia, ventos de 40 a 60 km/h e granizo, e no Vale e no Litoral Norte também na segunda (21/12). O solo segue encharcado e o Cemaden, órgão federal de alertas de desastre, mantém alerta moderado de deslizamento em São José dos Campos e na capital. A madrugada foi sem chuva na capital, segundo o CGE da prefeitura, e não há alerta extremo em vigor. Lá fora, a Austrália, no meio de uma onda de ciberataques, teve serviços online do próprio ministério responsável pela segurança cibernética tirados do ar.",
-      "brasil": "Neste domingo (20/12), vale o aviso amarelo de tempestade do Inmet no Vale do Paraíba, no Litoral Norte e na capital (até 50 mm no dia, ventos de 40 a 60 km/h e granizo, com baixo risco de queda de galhos, falta de luz e alagamento), e um novo aviso amarelo cobre o Vale e o Litoral Norte na segunda (21/12). Na capital, o CGE da prefeitura informou madrugada sem chuva e nenhum ponto de alagamento ativo, depois do alerta severo e do estado de atenção da tarde de sábado. O Cemaden mantém alerta moderado de deslizamento em São José dos Campos e na capital, onde o alerta de cheia saiu do painel. Pelo InfoDengue, a dengue está no nível 3 de 4 em Jacareí e na capital. Os reservatórios das hidrelétricas do Sudeste estão em 61,6%. Não há ataque cibernético novo a bancos, Pix, energia ou água no Brasil. A Defesa Civil orienta não atravessar ruas, pontes ou vias alagadas, a pé ou de carro, não se abrigar debaixo de árvores nem perto de torres e placas durante rajadas, deixar o local ao ver rachaduras, árvores ou postes inclinados ou ouvir estalos e ativar os alertas gratuitos pelo SMS 40199 com o CEP; emergência pelo 199 ou pelos Bombeiros no 193.",
+      "motivo": "O nível segue amarelo, em intensidade moderada. O Inmet mantém aviso amarelo de tempestade no Vale do Paraíba e na capital neste domingo (20/12), com até 50 mm no dia, ventos de 40 a 60 km/h e granizo, e no Vale e no Litoral Norte também na segunda (21/12). O solo ainda guarda a chuva da semana, mas o Cemaden, órgão federal de alertas de desastre, tirou nesta tarde os alertas de deslizamento de São José dos Campos e da capital e não tem alerta em vigor no estado. A tarde foi de sol e calor na capital, sem ponto de alagamento, segundo o CGE da prefeitura, e não há alerta extremo em vigor. Lá fora, a Austrália, no meio de uma onda de ciberataques, teve serviços online do próprio ministério responsável pela segurança cibernética tirados do ar.",
+      "brasil": "Neste domingo (20/12), vale o aviso amarelo de tempestade do Inmet no Vale do Paraíba e na capital (até 50 mm no dia, ventos de 40 a 60 km/h e granizo, com baixo risco de queda de galhos, falta de luz e alagamento), e outro aviso amarelo cobre o Vale e o Litoral Norte na segunda (21/12). Na capital, o CGE da prefeitura registrou tarde de sol, 31 °C e nenhum ponto de alagamento no dia. O Cemaden tirou do painel os alertas de deslizamento de São José dos Campos e da capital e, no fim da tarde, não tinha alerta em vigor no estado de São Paulo. Pelo InfoDengue, a dengue está no nível 3 de 4 em Jacareí e na capital. Os reservatórios das hidrelétricas do Sudeste estão em 61,7%. Não há ataque cibernético novo a bancos, Pix, energia ou água no Brasil. A Defesa Civil orienta não atravessar ruas, pontes ou vias alagadas, a pé ou de carro, não se abrigar debaixo de árvores nem perto de torres e placas durante rajadas, deixar o local ao ver rachaduras, árvores ou postes inclinados ou ouvir estalos e ativar os alertas gratuitos pelo SMS 40199 com o CEP; emergência pelo 199 ou pelos Bombeiros no 193.",
       "guerra": "alta",
       "ciber": "alta"
     }
@@ -4390,40 +4390,40 @@
       "nome": "Deslizamento e cheia",
       "pergunta": "Alertas do Cemaden e o rio Paraíba do Sul",
       "nivel": "amarelo",
-      "valor": "Inmet com aviso amarelo de tempestade no Vale, no Litoral Norte e na capital neste domingo (até 50 mm no dia) e no Vale e no Litoral Norte também na segunda (21/12). Cemaden com alerta moderado de deslizamento em São José dos Campos e na capital; 10 alertas no estado.",
-      "resumo": "O solo segue encharcado depois da chuva da semana, e por isso até pancadas isoladas podem causar alagamento e deslizamento. O Cemaden mantém alerta moderado de deslizamento em São José dos Campos e na capital, onde o alerta de cheia saiu do painel. A capital teve madrugada sem chuva e sem ponto de alagamento, segundo o CGE.",
+      "valor": "Inmet com aviso amarelo de tempestade no Vale e na capital neste domingo (até 50 mm no dia) e no Vale e no Litoral Norte na segunda (21/12). Cemaden sem alerta em vigor no estado de São Paulo nesta tarde.",
+      "resumo": "O Cemaden tirou os alertas moderados de deslizamento de São José dos Campos e da capital, e o painel não tem alerta em SP. O indicador segue amarelo pelo aviso de tempestade do Inmet: o solo ainda guarda a chuva da semana, e pancadas fortes podem causar alagamento e deslizamento. A capital teve tarde de sol e nenhum ponto de alagamento, segundo o CGE.",
       "casa": "Quem mora em encosta ou beira de córrego: mochila pronta, alerta por SMS ativo (CEP para 40199) e sair ao primeiro sinal de risco.",
       "atualizado": "2026-12-20",
       "eventos": [
         {
           "data": "2026-12-20",
-          "titulo": "Inmet: aviso amarelo de tempestade no Vale, no Litoral Norte e na capital em 20/12",
-          "url": "https://apiprevmet3.inmet.gov.br/aviso/getByID/56773",
+          "titulo": "Inmet: aviso amarelo de tempestade no Vale e no Litoral Norte em 21/12",
+          "url": "https://apiprevmet3.inmet.gov.br/aviso/getByID/56774",
           "fonte": "Inmet",
           "tipo": "oficial",
           "novo": true
         },
         {
           "data": "2026-12-20",
-          "titulo": "CGE: madrugada de domingo sem chuva e sem pontos de alagamento na capital",
-          "url": "https://www.cgesp.org/v3/",
-          "fonte": "CGE da Prefeitura de São Paulo",
-          "tipo": "oficial",
-          "novo": true
-        },
-        {
-          "data": "2026-12-20",
-          "titulo": "Cemaden: alerta moderado de deslizamento em São José dos Campos e na capital",
+          "titulo": "Cemaden: nenhum alerta de deslizamento ou cheia em vigor no estado de São Paulo (fim da tarde)",
           "url": "https://painelalertas.cemaden.gov.br/",
           "fonte": "Cemaden",
           "tipo": "oficial",
           "novo": true
         },
         {
-          "data": "2026-12-19",
-          "titulo": "Inmet: aviso amarelo de tempestade no Vale e no Litoral Norte em 21/12",
-          "url": "https://apiprevmet3.inmet.gov.br/aviso/getByID/56774",
+          "data": "2026-12-20",
+          "titulo": "Inmet: aviso amarelo de tempestade no Vale, no Litoral Norte e na capital em 20/12",
+          "url": "https://apiprevmet3.inmet.gov.br/aviso/getByID/56773",
           "fonte": "Inmet",
+          "tipo": "oficial",
+          "novo": false
+        },
+        {
+          "data": "2026-12-20",
+          "titulo": "CGE: madrugada de domingo sem chuva e sem pontos de alagamento na capital",
+          "url": "https://www.cgesp.org/v3/",
+          "fonte": "CGE da Prefeitura de São Paulo",
           "tipo": "oficial",
           "novo": false
         },
@@ -4442,14 +4442,6 @@
           "fonte": "Defesa Civil do Estado de São Paulo (Agência SP)",
           "tipo": "oficial",
           "novo": false
-        },
-        {
-          "data": "2026-12-18",
-          "titulo": "Governo de SP mobiliza gabinete da Operação El Niño com alerta de mais chuvas no fim de semana",
-          "url": "https://www.agenciasp.sp.gov.br/defesa-civil/defesa-civil-alerta-para-elevacao-das-temperaturas-e-pancadas-de-chuva-durante-o-fim-de-semana-em-sao-paulo/",
-          "fonte": "Defesa Civil de SP (Agência SP)",
-          "tipo": "oficial",
-          "novo": false
         }
       ]
     },
@@ -4458,7 +4450,7 @@
       "nome": "Energia",
       "pergunta": "Reservatórios, bandeira tarifária e apagões",
       "nivel": "verde",
-      "valor": "Reservatórios do Sudeste e Centro-Oeste em 61,6% (18/12), subindo 0,9 ponto em 7 dias. Bandeira verde em dezembro.",
+      "valor": "Reservatórios do Sudeste e Centro-Oeste em 61,7% (19/12), subindo 0,7 ponto em 7 dias. Bandeira verde em dezembro.",
       "resumo": "As hidrelétricas do Sudeste estão enchendo com a chuva e não há risco de racionamento. O aviso amarelo do Inmet no Vale e na capital neste domingo fala em baixo risco de corte de energia por queda de galhos e vento; falta de luz localizada pode acontecer durante temporais.",
       "casa": "Lanterna, carregador portátil carregado e geladeira fechada ao máximo se a luz cair por temporal.",
       "atualizado": "2026-12-20",
@@ -4510,7 +4502,7 @@
       "nome": "Clima espacial e nuclear",
       "pergunta": "Tempestade solar e usinas em zona de guerra",
       "nivel": "verde",
-      "valor": "Índice Kp máximo de 2,7 nas últimas 24 horas (tempestade forte começa em 7).",
+      "valor": "Índice Kp máximo de 2,0 nas últimas 24 horas (tempestade forte começa em 7).",
       "resumo": "Sem tempestade geomagnética, que é o que pode afetar GPS, rádio e rede elétrica. Nenhuma notícia nova de incidente na usina de Zaporizhzhia, na Ucrânia, nem no centro nuclear de Sarov, na Rússia, depois do acidente de 03/12.",
       "casa": "Nada a fazer além do kit de sempre.",
       "atualizado": "2026-12-20",
