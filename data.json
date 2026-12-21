@@ -1,6 +1,6 @@
 {
   "atualizado": "2026-12-21",
-  "hora": "06:02",
+  "hora": "17:32",
   "criterios": {
     "verde": "Nada novo, ou só repercussão de orientações antigas.",
     "amarelo": "Orientação nova ou ampliada (país novo, prazo maior, lei aprovada), incidente relevante de infraestrutura, ou algo que afete abastecimento ou energia no Brasil.",
@@ -361,8 +361,8 @@
       "data": "2026-12-21",
       "nivel": "amarelo",
       "intensidade": "moderado",
-      "motivo": "O nível segue amarelo, em intensidade moderada. O verão começa nesta segunda (21/12), e a Defesa Civil de SP prevê uma estação mais quente e mais chuvosa que a média, por influência do El Niño, com risco de chuva persistente por vários dias. Hoje vale o aviso amarelo de tempestade do Inmet em boa parte do Vale do Paraíba, com até 50 mm no dia, ventos de 40 a 60 km/h e granizo. O Cemaden, órgão federal de alertas de desastre, não tem alerta de deslizamento ou cheia em vigor no estado, e a capital passou a madrugada sem alteração, segundo o CGE da prefeitura. Não há alerta extremo em vigor.",
-      "brasil": "Nesta segunda (21/12), vale o aviso amarelo de tempestade do Inmet em São José dos Campos, Taubaté, Pindamonhangaba, Guaratinguetá, Lorena, Campos do Jordão e Ubatuba, entre outras cidades do Vale e da Serra da Mantiqueira, com até 50 mm no dia, ventos de 40 a 60 km/h e granizo, e baixo risco de queda de galhos, falta de luz e alagamento. Para terça (22/12), o Inmet não tem aviso para o Vale. Na capital, o CGE prevê máxima de 32 °C e pancadas isoladas à tarde. O Rio Tietê baixou e a Barragem da Penha começou a abrir as comportas aos poucos, e o estado segue mandando ajuda às famílias do Jardim Pantanal. O Cemaden não tem alerta em vigor no estado de São Paulo. A Defesa Civil de SP prevê verão mais quente e chuvoso que a média, com possíveis episódios de ZCAS, a faixa de chuva que fica parada por dias sobre o Sudeste. Pelo InfoDengue, a dengue está no nível 3 de 4 em Jacareí e na capital. Os reservatórios das hidrelétricas do Sudeste estão em 61,7%. O governo federal editou uma medida provisória para proteger os depósitos judiciais no BRB, o banco de Brasília; Pix e bancos funcionam normalmente. Não há ataque cibernético novo a bancos, Pix, energia ou água no Brasil. A Defesa Civil orienta não atravessar ruas, pontes ou vias alagadas, não se abrigar debaixo de árvores nem perto de torres e placas durante rajadas e ativar os alertas gratuitos pelo SMS 40199 com o CEP; emergência pelo 199 ou pelos Bombeiros no 193.",
+      "motivo": "O nível segue amarelo, em intensidade moderada. Na tarde desta segunda (21/12), o Inmet subiu para laranja o aviso de tempestade em São José dos Campos, Taubaté, Pindamonhangaba, Guaratinguetá, Lorena e Campos do Jordão até as 23h59, com 50 a 100 mm no dia e ventos de 60 a 100 km/h, e a Defesa Civil mandou alerta severo aos celulares de Taubaté e Tremembé pedindo que a população busque abrigo. O Cemaden, órgão federal de alertas de desastre, abriu alertas moderados de cheia e de deslizamento em São José dos Campos. Não há alerta extremo em vigor.",
+      "brasil": "Nesta segunda (21/12), o Inmet tem aviso laranja de tempestade até as 23h59 em São José dos Campos, Taubaté, Pindamonhangaba, Guaratinguetá, Lorena e Campos do Jordão, com 50 a 100 mm no dia, ventos de 60 a 100 km/h, granizo e risco de falta de luz, queda de árvores e alagamento; no resto do Vale, no Litoral Norte e na capital, o aviso é amarelo. À tarde, a Defesa Civil enviou alerta severo aos celulares de Taubaté e Tremembé por chuva forte com raios, rajadas e granizo. O Cemaden tem alertas moderados de cheia e de deslizamento em São José dos Campos. Para terça (22/12) e quarta (23/12), o Inmet mantém aviso amarelo de tempestade no Vale e na capital, com até 50 mm no dia; a Defesa Civil de SP prevê pancadas à tarde em quase todo o estado, com temporais isolados, e máxima de 34 °C na capital. Entre sexta e segunda, o estado mandou 15 mil litros de água e 4,2 mil itens de ajuda a famílias atingidas pela chuva, inclusive em São Luiz do Paraitinga e no Jardim Pantanal. Pelo InfoDengue, a dengue está no nível 3 de 4 em Jacareí e na capital. Os reservatórios das hidrelétricas do Sudeste estão em 61,8%. Pix e bancos funcionam normalmente, e não há ataque cibernético novo a bancos, Pix, energia ou água no Brasil. A Defesa Civil orienta buscar abrigo durante o temporal, não atravessar ruas ou pontes alagadas, ficar longe de árvores e fios e ativar os alertas gratuitos pelo SMS 40199 com o CEP; emergência pelo 199 ou pelos Bombeiros no 193.",
       "guerra": "alta",
       "ciber": "alta"
     }
@@ -4399,25 +4399,33 @@
       "nome": "Deslizamento e cheia",
       "pergunta": "Alertas do Cemaden e o rio Paraíba do Sul",
       "nivel": "amarelo",
-      "valor": "Inmet com aviso amarelo de tempestade hoje (21/12) em boa parte do Vale, com até 50 mm no dia; sem aviso para o Vale na terça. Cemaden sem alerta em vigor no estado de São Paulo.",
-      "resumo": "O Cemaden não tem alerta de deslizamento ou cheia em vigor em SP. O indicador segue amarelo pelo aviso de tempestade do Inmet no Vale nesta segunda: pancadas fortes podem causar alagamento e deslizamento onde o solo ainda está úmido. A Defesa Civil de SP prevê verão mais chuvoso que a média, com risco de chuva por vários dias seguidos.",
+      "valor": "Cemaden com 2 alertas moderados em São José dos Campos (cheia e deslizamento) desde a tarde de 21/12. Inmet com aviso laranja de tempestade até as 23h59 em parte do Vale, com 50 a 100 mm no dia.",
+      "resumo": "O Cemaden abriu nesta segunda alertas moderados de cheia e de deslizamento em São José dos Campos, e o Inmet subiu para laranja o aviso de tempestade em seis cidades do Vale. O indicador segue amarelo: não há alerta alto do Cemaden. O Inmet mantém aviso amarelo no Vale na terça e na quarta, e o solo encharcado aumenta o risco onde voltar a chover forte.",
       "casa": "Quem mora em encosta ou beira de córrego: mochila pronta, alerta por SMS ativo (CEP para 40199) e sair ao primeiro sinal de risco.",
       "atualizado": "2026-12-21",
       "eventos": [
         {
           "data": "2026-12-21",
-          "titulo": "Inmet: aviso amarelo de tempestade no Vale e no Litoral Norte em 21/12",
-          "url": "https://apiprevmet3.inmet.gov.br/aviso/getByID/56774",
+          "titulo": "Inmet: aviso laranja de tempestade em São José dos Campos, Taubaté e outras cidades do Vale em 21/12",
+          "url": "https://apiprevmet3.inmet.gov.br/aviso/getByID/56786",
           "fonte": "Inmet",
           "tipo": "oficial",
           "novo": true
         },
         {
           "data": "2026-12-21",
-          "titulo": "Cemaden: nenhum alerta de deslizamento ou cheia em vigor no estado de São Paulo",
+          "titulo": "Cemaden: alertas moderados de cheia e de deslizamento em São José dos Campos",
           "url": "https://painelalertas.cemaden.gov.br/",
           "fonte": "Cemaden",
           "tipo": "oficial",
+          "novo": true
+        },
+        {
+          "data": "2026-12-21",
+          "titulo": "Defesa Civil emite alerta severo para chuva em Taubaté e Tremembé",
+          "url": "https://sampi.net.br/ovale/noticias/3026814/nossa-regiao/2026/12/defesa-civil-emite-alerta-severo-para-chuva-em-taubate-e-tremembe",
+          "fonte": "OVALE",
+          "tipo": "imprensa",
           "novo": true
         },
         {
@@ -4426,7 +4434,7 @@
           "url": "https://www.agenciasp.sp.gov.br/defesa-civil/defesa-civil-preve-verao-mais-quente-e-chuvoso-que-a-media-historica-em-sao-paulo/",
           "fonte": "Defesa Civil do Estado de São Paulo (Agência SP)",
           "tipo": "oficial",
-          "novo": true
+          "novo": false
         },
         {
           "data": "2026-12-20",
@@ -4459,8 +4467,8 @@
       "nome": "Energia",
       "pergunta": "Reservatórios, bandeira tarifária e apagões",
       "nivel": "verde",
-      "valor": "Reservatórios do Sudeste e Centro-Oeste em 61,7% (19/12), subindo 0,7 ponto em 7 dias. Bandeira verde em dezembro.",
-      "resumo": "As hidrelétricas do Sudeste estão enchendo com a chuva e não há risco de racionamento. O aviso amarelo do Inmet no Vale nesta segunda fala em baixo risco de corte de energia por queda de galhos e vento; falta de luz localizada pode acontecer durante temporais.",
+      "valor": "Reservatórios do Sudeste e Centro-Oeste em 61,8% (20/12), subindo 0,6 ponto em 7 dias. Bandeira verde em dezembro.",
+      "resumo": "As hidrelétricas do Sudeste estão enchendo com a chuva e não há risco de racionamento. O aviso laranja do Inmet em parte do Vale nesta segunda fala em risco de corte de energia por queda de árvores e vento forte; falta de luz localizada pode acontecer durante temporais.",
       "casa": "Lanterna, carregador portátil carregado e geladeira fechada ao máximo se a luz cair por temporal.",
       "atualizado": "2026-12-21",
       "eventos": [
