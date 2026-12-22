@@ -1,6 +1,6 @@
 {
   "atualizado": "2026-12-22",
-  "hora": "06:02",
+  "hora": "17:33",
   "criterios": {
     "verde": "Nada novo, ou só repercussão de orientações antigas.",
     "amarelo": "Orientação nova ou ampliada (país novo, prazo maior, lei aprovada), incidente relevante de infraestrutura, ou algo que afete abastecimento ou energia no Brasil.",
@@ -370,8 +370,8 @@
       "data": "2026-12-22",
       "nivel": "amarelo",
       "intensidade": "moderado",
-      "motivo": "O nível segue amarelo, em intensidade moderada. O Inmet tem aviso amarelo de tempestade nesta terça (22/12) e na quarta (23/12) no Vale do Paraíba e na capital, com até 50 mm no dia, ventos de 40 a 60 km/h e granizo. O aviso laranja de segunda expirou; o temporal derrubou muro, árvore e poste em Taubaté, sem feridos. O Cemaden, órgão federal de alertas de desastre, mantém alertas moderados de cheia e de deslizamento em São José dos Campos. Não há alerta extremo em vigor.",
-      "brasil": "Nesta terça (22/12), o Inmet tem aviso amarelo de tempestade no Vale do Paraíba, no Litoral Norte e na capital, com chuva de até 50 mm no dia, ventos de 40 a 60 km/h e granizo; o aviso segue na quarta (23/12). A Defesa Civil de SP prevê sol entre nuvens, calor e abafamento, com pancadas à tarde que podem trazer raios, rajadas e granizo; não espera grandes acumulados, mas não descarta temporais isolados, e a capital vai de 21 °C a 34 °C. Na tarde de segunda, o temporal com granizo em Taubaté derrubou muro, árvore e poste no bairro Santa Tereza, sem feridos, segundo o g1. O Cemaden mantém alertas moderados de cheia e de deslizamento em São José dos Campos. Pelo InfoDengue da semana 50, Ubatuba está no nível 3 de 4 de dengue; Jacareí desceu para o nível 2 e a capital para o nível 1. Os reservatórios das hidrelétricas do Sudeste estão em 61,8%. Pix e bancos funcionam normalmente, e não há ataque cibernético novo a bancos, Pix, energia ou água no Brasil. A Defesa Civil orienta buscar abrigo durante o temporal, não atravessar ruas ou pontes alagadas, ficar longe de árvores e fios e ativar os alertas gratuitos pelo SMS 40199 com o CEP; emergência pelo 199 ou pelos Bombeiros no 193.",
+      "motivo": "O nível segue amarelo, em intensidade moderada. A capital teve nesta terça (22/12) o dia mais quente do ano, com 35,5 °C, e a tarde terminou em temporal, com alerta severo da Defesa Civil e a cidade toda em atenção para alagamentos. Uma falha numa subestação de transmissão afetou cerca de 600 mil clientes da Enel na Grande São Paulo. No Vale do Paraíba houve alerta severo de chuva em São José dos Campos, Caçapava e Taubaté, sem falta de energia ou água. O Inmet mantém aviso amarelo de tempestade no Vale e na capital até a quinta (24/12), e a Defesa Civil prevê onda de calor de quarta a domingo. Não há alerta extremo em vigor.",
+      "brasil": "Nesta terça (22/12), a capital registrou 35,5 °C em Interlagos, a maior temperatura de 2026, e a Defesa Civil de SP prevê onda de calor de quarta (23/12) a domingo (27/12), com até 39 °C em partes do interior. À tarde, a Defesa Civil enviou alerta severo de tempestade para as zonas sul, norte e central da capital, e o CGE pôs todas as regiões em atenção para alagamentos às 16h05, com pontos intransitáveis na zona leste. A Enel informou que uma ocorrência na Subestação Terminal Leste, da ISA Energia Brasil, afetou cerca de 600 mil clientes; às 16h eram 480 mil sem luz, 154 mil na capital e os demais em Santo André e Mauá. No Vale do Paraíba, a Defesa Civil emitiu alerta severo de chuva forte com raios e ventos para São José dos Campos, Caçapava e Taubaté; Taubaté ainda limpava os estragos do granizo de segunda, sem feridos. O Inmet tem aviso amarelo de tempestade no Vale, no Litoral Norte e na capital até quinta (24/12), com até 50 mm no dia, ventos de 40 a 60 km/h e granizo. O Cemaden mantém alerta moderado de deslizamento em São José dos Campos. Pelo InfoDengue da semana 50, Ubatuba está no nível 3 de 4 de dengue. Os reservatórios das hidrelétricas do Sudeste estão em 61,7%. Pix e bancos funcionam normalmente, e não há ataque cibernético novo a bancos, Pix, energia ou água no Brasil. A Defesa Civil orienta beber água mesmo sem sede, evitar o sol forte, nunca deixar crianças ou animais em carro fechado, buscar abrigo durante o temporal e ativar os alertas gratuitos pelo SMS 40199 com o CEP; emergência pelo 199 ou pelos Bombeiros no 193.",
       "guerra": "alta",
       "ciber": "alta"
     }
@@ -4424,18 +4424,34 @@
       "nome": "Deslizamento e cheia",
       "pergunta": "Alertas do Cemaden e o rio Paraíba do Sul",
       "nivel": "amarelo",
-      "valor": "Cemaden com 2 alertas moderados em São José dos Campos (cheia e deslizamento) desde a tarde de 21/12. Inmet com aviso amarelo de tempestade no Vale nesta terça e na quarta, com até 50 mm no dia.",
-      "resumo": "O aviso laranja do Inmet de segunda expirou, e o temporal em Taubaté derrubou muro, árvore e poste, sem feridos. O indicador segue amarelo: o Cemaden mantém alertas moderados em São José dos Campos, sem alerta alto. O solo encharcado aumenta o risco onde voltar a chover forte nas pancadas da tarde.",
+      "valor": "Cemaden com 1 alerta moderado de deslizamento em São José dos Campos desde a tarde de 21/12; o de cheia saiu. Inmet com aviso amarelo de tempestade no Vale até quinta (24/12), com até 50 mm no dia.",
+      "resumo": "A Defesa Civil emitiu nesta terça alerta severo de chuva forte com raios e ventos para São José dos Campos, Caçapava e Taubaté. O indicador segue amarelo: o Cemaden mantém alerta moderado de deslizamento em São José dos Campos, sem alerta alto. O solo encharcado aumenta o risco onde voltar a chover forte nas pancadas da tarde.",
       "casa": "Quem mora em encosta ou beira de córrego: mochila pronta, alerta por SMS ativo (CEP para 40199) e sair ao primeiro sinal de risco.",
       "atualizado": "2026-12-22",
       "eventos": [
+        {
+          "data": "2026-12-22",
+          "titulo": "Inmet: aviso amarelo de tempestade no Vale do Paraíba e na capital de 23 a 24/12",
+          "url": "https://apiprevmet3.inmet.gov.br/aviso/getByID/56807",
+          "fonte": "Inmet",
+          "tipo": "oficial",
+          "novo": true
+        },
+        {
+          "data": "2026-12-22",
+          "titulo": "Defesa Civil emite alerta severo de chuva para São José, Caçapava e Taubaté",
+          "url": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/22/defesa-civil-emite-alerta-severo-de-chuva-para-sao-jose-cacapava-e-taubate-apos-calor-acima-de-30c.ghtml",
+          "fonte": "g1 Vale do Paraíba",
+          "tipo": "imprensa",
+          "novo": true
+        },
         {
           "data": "2026-12-22",
           "titulo": "Inmet: aviso amarelo de tempestade no Vale do Paraíba e na capital em 22/12",
           "url": "https://apiprevmet3.inmet.gov.br/aviso/getByID/56789",
           "fonte": "Inmet",
           "tipo": "oficial",
-          "novo": true
+          "novo": false
         },
         {
           "data": "2026-12-21",
@@ -4443,7 +4459,7 @@
           "url": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/21/chuva-de-granizo-e-com-ventos-fortes-provoca-queda-de-muro-e-arvore-em-taubate.ghtml",
           "fonte": "g1 Vale do Paraíba",
           "tipo": "imprensa",
-          "novo": true
+          "novo": false
         },
         {
           "data": "2026-12-21",
@@ -4507,12 +4523,28 @@
       "id": "energia",
       "nome": "Energia",
       "pergunta": "Reservatórios, bandeira tarifária e apagões",
-      "nivel": "verde",
-      "valor": "Reservatórios do Sudeste e Centro-Oeste em 61,8% (20/12), subindo 0,6 ponto em 7 dias. Bandeira verde em dezembro.",
-      "resumo": "As hidrelétricas do Sudeste estão enchendo com a chuva e não há risco de racionamento. O aviso amarelo do Inmet desta terça fala em baixo risco de corte de energia; falta de luz localizada pode acontecer durante temporais, como a queda de poste em Taubaté na segunda.",
-      "casa": "Lanterna, carregador portátil carregado e geladeira fechada ao máximo se a luz cair por temporal.",
+      "nivel": "amarelo",
+      "valor": "Cerca de 600 mil clientes da Enel afetados na Grande SP nesta terça (22/12) por falha numa subestação de transmissão. Reservatórios do Sudeste e Centro-Oeste em 61,7% (21/12), subindo 0,5 ponto em 7 dias.",
+      "resumo": "Uma ocorrência na Subestação Terminal Leste, da ISA Energia Brasil, deixou sem luz parte da capital, Santo André e Mauá na tarde de terça, durante o temporal; às 16h eram 480 mil clientes sem energia, segundo a Enel. O indicador vai a amarelo pelo incidente na rede da Grande SP; não houve falta de energia relatada no Vale do Paraíba. As hidrelétricas seguem enchendo e não há risco de racionamento.",
+      "casa": "Lanterna, carregador portátil carregado e geladeira fechada ao máximo se a luz cair; no calor, água gelada guardada ajuda a segurar a temperatura da geladeira.",
       "atualizado": "2026-12-22",
       "eventos": [
+        {
+          "data": "2026-12-22",
+          "titulo": "Em dia de calor recorde, chuva alaga ruas de SP e deixa imóveis sem luz na região metropolitana (Enel: cerca de 600 mil clientes afetados)",
+          "url": "https://www.terra.com.br/noticias/brasil/cidades/em-dia-de-calor-recorde-chuva-alaga-ruas-de-sp-e-deixa-imoveis-sem-luz-na-regiao-metropolitana,6f56342a46e4a17c63bb98a252197655hgemffdz.html",
+          "fonte": "Terra (Estadão Conteúdo, cita a Enel e o CGE)",
+          "tipo": "imprensa",
+          "novo": true
+        },
+        {
+          "data": "2026-12-22",
+          "titulo": "Falha em subestação deixa mais de 286 mil imóveis sem energia no Grande ABC",
+          "url": "https://ncnews.com.br/2026/12/22/apagao-grande-abc-falha-subestacao-enel/",
+          "fonte": "NCNews (cita a Enel e o Metrópoles)",
+          "tipo": "imprensa",
+          "novo": true
+        },
         {
           "data": "2026-12-19",
           "titulo": "Inmet: aviso amarelo de tempestade com baixo risco de corte de energia em 19/12",
