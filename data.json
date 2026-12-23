@@ -1,6 +1,6 @@
 {
   "atualizado": "2026-12-23",
-  "hora": "06:03",
+  "hora": "17:33",
   "criterios": {
     "verde": "Nada novo, ou só repercussão de orientações antigas.",
     "amarelo": "Orientação nova ou ampliada (país novo, prazo maior, lei aprovada), incidente relevante de infraestrutura, ou algo que afete abastecimento ou energia no Brasil.",
@@ -377,10 +377,10 @@
     },
     {
       "data": "2026-12-23",
-      "nivel": "amarelo",
-      "intensidade": "moderado",
-      "motivo": "O nível segue amarelo, em intensidade moderada. Começa nesta quarta (23/12) a onda de calor prevista pela Defesa Civil de SP até domingo (27/12), com até 39 °C em partes do interior, depois de a capital ter o dia mais quente do ano na terça, com 35,5 °C, e um temporal que deixou cerca de 600 mil clientes da Enel sem luz na Grande São Paulo. O Inmet mantém aviso amarelo de tempestade no Vale do Paraíba e na capital até quinta (24/12), e o Cemaden tem três alertas moderados no Vale, em São José dos Campos e Campos do Jordão. O Banco Central informou a exposição de dados cadastrais de 471 mil chaves Pix da Neon, sem efeito na movimentação de dinheiro. Não há alerta extremo em vigor.",
-      "brasil": "Começa nesta quarta (23/12) a onda de calor que a Defesa Civil de SP prevê até domingo (27/12), com até 39 °C em partes do interior; na quarta e na quinta, a previsão é de sol com pancadas isoladas, que podem vir fortes à tarde e à noite, com raios e rajadas de vento. Na terça (22/12), a capital teve 35,5 °C em Interlagos, a maior temperatura de 2026, e à tarde um temporal levou a cidade toda ao estado de atenção para alagamentos; segundo a Enel, uma ocorrência na Subestação Terminal Leste, da ISA Energia Brasil, afetou cerca de 600 mil clientes na capital, em Santo André e em Mauá. O Inmet mantém aviso amarelo de tempestade no Vale do Paraíba, no Litoral Norte e na capital até quinta (24/12), com até 50 mm no dia, ventos de 40 a 60 km/h e granizo. O Cemaden tem alerta moderado de deslizamento e de cheia em São José dos Campos e alerta moderado de cheia em Campos do Jordão, e alerta moderado de cheia na capital. Pelo InfoDengue da semana 50, Ubatuba está no nível 3 de 4 de dengue. Os reservatórios das hidrelétricas do Sudeste estão em 61,7%. O Banco Central informou na terça que dados cadastrais de 471.843 chaves Pix de clientes da Neon Pagamentos ficaram expostos de 1º de agosto a 27 de novembro, por falha nos sistemas da instituição; saldos, senhas e extratos não foram expostos, e o Pix funciona normalmente. A Defesa Civil orienta beber água mesmo sem sede, evitar o sol nos horários mais quentes, cuidar de crianças, idosos e animais, nunca deixar crianças ou animais em carro fechado, buscar abrigo durante o temporal e ativar os alertas gratuitos pelo SMS 40199 com o CEP; emergência pelo 199 ou pelos Bombeiros no 193.",
+      "nivel": "vermelho",
+      "intensidade": "leve",
+      "motivo": "O nível sobe para vermelho, em intensidade leve. Na tarde desta quarta (23/12), o Inmet emitiu aviso vermelho de onda de calor, de grande perigo, o nível mais alto da sua escala, para todo o Vale do Paraíba, o Litoral Norte e a capital, válido até segunda (28/12): a temperatura deve ficar 5 °C acima da média por mais de cinco dias, com risco à saúde. A capital bateu pelo segundo dia seguido o recorde de calor do ano, com 36 °C em Interlagos, e à tarde as zonas leste e sul entraram em estado de atenção para alagamentos, com alerta severo da Defesa Civil para a zona leste. O Inmet mantém aviso amarelo de tempestade no Vale e na capital hoje e de novo no Natal e no sábado. O Cemaden não tem alerta em vigor em São Paulo, e o monitor não encontrou relato de falta de água ou de luz no Vale.",
+      "brasil": "Na tarde desta quarta (23/12), o Inmet emitiu aviso vermelho de onda de calor, de grande perigo, para mais de 2 mil cidades de 16 estados e do Distrito Federal, entre elas todo o Vale do Paraíba, o Litoral Norte e a capital, válido até segunda (28/12), com temperatura 5 °C acima da média por mais de cinco dias e risco à saúde. A Defesa Civil de SP já previa a onda de calor até domingo (27/12), com até 39 °C em partes do interior. Às 15h, a capital registrou 36 °C em Interlagos, a maior temperatura do ano pelo segundo dia seguido, segundo o Inmet; às 16h15, as zonas leste e sul entraram em estado de atenção para alagamentos, e a Defesa Civil mandou alerta severo para a zona leste. O Inmet tem aviso amarelo de tempestade no Vale e na capital hoje, no Natal (25/12) e no sábado (26/12), com até 50 mm no dia, ventos de 40 a 60 km/h e granizo. Os alertas do Cemaden no Vale e na capital foram encerrados, e não há alerta em vigor no estado. Na Grande SP, um deslizamento de terra derrubou um sobrado em Franco da Rocha na madrugada desta quarta e matou duas pessoas. Na terça, uma falha numa subestação afetou cerca de 600 mil clientes da Enel na capital, em Santo André e em Mauá. Pelo InfoDengue da semana 50, Ubatuba está no nível 3 de 4 de dengue. Os reservatórios das hidrelétricas do Sudeste estão em 61,6%. O Banco Central informou na terça a exposição de dados cadastrais de 471.843 chaves Pix da Neon, sem saldos nem senhas, e o Pix funciona normalmente. A Defesa Civil orienta beber água mesmo sem sede, evitar o sol entre 10h e 16h, cuidar de crianças, idosos e animais, nunca deixar crianças ou animais em carro fechado, buscar abrigo durante o temporal e ativar os alertas gratuitos pelo SMS 40199 com o CEP; emergência pelo 199 ou pelos Bombeiros no 193.",
       "guerra": "alta",
       "ciber": "alta"
     }
@@ -762,11 +762,19 @@
       "eventos": [
         {
           "data": "2026-12-23",
+          "titulo": "Drones atacam três petroleiros perto do porto de Basra; fonte de segurança diz que o Iraque não conseguiu exportar petróleo nesta quarta",
+          "url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports",
+          "fonte": "Al Jazeera",
+          "tipo": "imprensa",
+          "novo": true
+        },
+        {
+          "data": "2026-12-23",
           "titulo": "Dois navios de gás natural liquefeito atacados perto de Ormuz na terça (22/12); preço do gás na Europa sobe até 2,6%",
           "url": "https://gcaptain.com/two-lng-tanker-attacks-near-hormuz-jolt-european-gas-market/",
           "fonte": "gCaptain (Bloomberg)",
           "tipo": "imprensa",
-          "novo": true
+          "novo": false
         },
         {
           "data": "2026-12-23",
@@ -774,7 +782,7 @@
           "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o",
           "fonte": "BBC",
           "tipo": "imprensa",
-          "novo": true
+          "novo": false
         },
         {
           "data": "2026-12-22",
@@ -1152,7 +1160,7 @@
       "eventos": [
         {
           "data": "2026-12-23",
-          "titulo": "Ataques russos matam ao menos 10 em Kiev, Zaporíjia e Dnipro na véspera da primeira de três tréguas de 48 horas",
+          "titulo": "Ataques russos matam ao menos 14 em Kiev, Zaporíjia e Dnipro na véspera da primeira de três tréguas de 48 horas",
           "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo",
           "fonte": "BBC",
           "tipo": "imprensa",
@@ -1433,9 +1441,17 @@
         "428",
         "440"
       ],
-      "resumo": "Drones desviados entram no espaço aéreo de Estônia e Letônia; caças da OTAN derrubaram drones em maio e junho de 2026. Os Bálticos atribuem o desvio à guerra eletrônica russa. Em 11/11, os países bálticos emitiram alertas de drone depois do ataque ucraniano ao porto russo de Ust-Luga, perto da fronteira da OTAN. Em 21/11, um cargueiro militar russo atingido por drones no Golfo da Finlândia derivou para águas finlandesas; o premiê da Finlândia disse que a guerra está transbordando para a vizinhança. Em 01/12, a Estônia fechou por pelo menos seis meses todas as passagens de fronteira com a Rússia (Narva na noite de 30/11, Luhamaa, Koidula e Saatse em 01/12), em resposta a uma tentativa de incêndio numa fábrica de drones perto de Tallinn que o governo atribui à inteligência militar russa. É uma medida de proteção, sem confronto armado.",
+      "resumo": "Drones desviados entram no espaço aéreo de Estônia e Letônia; caças da OTAN derrubaram drones em maio e junho de 2026. Os Bálticos atribuem o desvio à guerra eletrônica russa. Em 11/11, os países bálticos emitiram alertas de drone depois do ataque ucraniano ao porto russo de Ust-Luga, perto da fronteira da OTAN. Em 21/11, um cargueiro militar russo atingido por drones no Golfo da Finlândia derivou para águas finlandesas; o premiê da Finlândia disse que a guerra está transbordando para a vizinhança. Em 01/12, a Estônia fechou por pelo menos seis meses todas as passagens de fronteira com a Rússia (Narva na noite de 30/11, Luhamaa, Koidula e Saatse em 01/12), em resposta a uma tentativa de incêndio numa fábrica de drones perto de Tallinn que o governo atribui à inteligência militar russa. É uma medida de proteção, sem confronto armado. Em 23/12, caças da Finlândia derrubaram um objeto aéreo, provavelmente drone ou míssil, que cruzou a fronteira leste com a Rússia, sem feridos; o governo não disse de onde ele veio.",
       "impacto": "Risco de incidente direto entre OTAN e Rússia; é o principal motivo das campanhas de estoque na Europa.",
       "eventos": [
+        {
+          "data": "2026-12-23",
+          "titulo": "Finlândia derruba objeto aéreo que cruzou a fronteira leste com a Rússia, sem feridos",
+          "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro",
+          "fonte": "BBC",
+          "tipo": "imprensa",
+          "novo": true
+        },
         {
           "data": "2026-12-01",
           "titulo": "Estônia fecha todas as passagens de fronteira com a Rússia",
@@ -4354,10 +4370,18 @@
       "pergunta": "Dengue, chikungunya e surtos no Vale e no mundo",
       "nivel": "amarelo",
       "valor": "Ubatuba está no nível 3 de 4 de dengue na semana 50 (93 casos estimados, 95,5 por 100 mil habitantes). Jacareí desceu para o nível 2, São José dos Campos e Taubaté estão no nível 2, e a capital caiu para o nível 1.",
-      "resumo": "Pelo InfoDengue, Ubatuba, no Litoral Norte, tem transmissão sustentada de dengue, sem epidemia declarada na região; Jacareí e a capital saíram do nível 3. O calor e a chuva do El Niño favorecem o mosquito, e a água parada depois dos temporais aumenta os criadouros. O estado distribuiu 3 mil frascos de vacina contra a mpox, que tem o maior número de casos do país em São Paulo.",
-      "casa": "Repelente, soro de reidratação oral e uma volta semanal pela casa para tirar água parada de pratos de vaso, calhas e baldes.",
+      "resumo": "Pelo InfoDengue, Ubatuba, no Litoral Norte, tem transmissão sustentada de dengue, sem epidemia declarada na região; Jacareí e a capital saíram do nível 3. O aviso vermelho de onda de calor do Inmet, até 28/12, traz risco à saúde, sobretudo para idosos, crianças e quem tem doença crônica. O calor e a chuva do El Niño favorecem o mosquito, e a água parada depois dos temporais aumenta os criadouros.",
+      "casa": "Água sempre à mão, soro de reidratação oral, repelente e uma volta semanal pela casa para tirar água parada de pratos de vaso, calhas e baldes.",
       "atualizado": "2026-12-23",
       "eventos": [
+        {
+          "data": "2026-12-23",
+          "titulo": "Inmet: aviso vermelho (grande perigo) de onda de calor no Vale do Paraíba e na capital até 28/12, com risco à saúde",
+          "url": "https://apiprevmet3.inmet.gov.br/aviso/getByID/56826",
+          "fonte": "Inmet",
+          "tipo": "oficial",
+          "novo": true
+        },
         {
           "data": "2026-12-22",
           "titulo": "InfoDengue: Ubatuba em nível 3 de 4; Jacareí no nível 2 e capital no nível 1 (semana epidemiológica 50)",
@@ -4457,18 +4481,26 @@
       "nome": "Deslizamento e cheia",
       "pergunta": "Alertas do Cemaden e o rio Paraíba do Sul",
       "nivel": "amarelo",
-      "valor": "Cemaden com 3 alertas moderados no Vale: deslizamento e cheia em São José dos Campos e cheia em Campos do Jordão. Inmet com aviso amarelo de tempestade no Vale até quinta (24/12), com até 50 mm no dia.",
-      "resumo": "O indicador segue amarelo: o Cemaden tem alertas moderados de deslizamento e de cheia em São José dos Campos e de cheia em Campos do Jordão, sem alerta alto. O Inmet mantém aviso amarelo de tempestade no Vale até quinta, e a Defesa Civil prevê pancadas fortes à tarde e à noite durante a onda de calor. O solo encharcado aumenta o risco onde voltar a chover forte.",
+      "valor": "Nenhum alerta do Cemaden em vigor no Vale, no Litoral Norte ou na capital nesta tarde. Inmet com aviso amarelo de tempestade no Vale hoje, no Natal e no sábado, com até 50 mm no dia.",
+      "resumo": "Os alertas moderados do Cemaden em São José dos Campos, Campos do Jordão e na capital foram encerrados. O indicador segue amarelo pelos avisos de tempestade do Inmet durante a onda de calor, com pancadas fortes à tarde e à noite sobre solo ainda encharcado. Na Grande SP, um deslizamento derrubou um sobrado em Franco da Rocha na madrugada desta quarta e matou duas pessoas.",
       "casa": "Quem mora em encosta ou beira de córrego: mochila pronta, alerta por SMS ativo (CEP para 40199) e sair ao primeiro sinal de risco.",
       "atualizado": "2026-12-23",
       "eventos": [
+        {
+          "data": "2026-12-23",
+          "titulo": "Deslizamento de terra derruba sobrado de três andares em Franco da Rocha, na Grande SP, e mata duas pessoas",
+          "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/23/quem-sao-as-vitimas-do-deslizamento-de-terra-que-derrubou-sobrado-de-tres-andares-na-grande-sp.ghtml",
+          "fonte": "g1",
+          "tipo": "imprensa",
+          "novo": true
+        },
         {
           "data": "2026-12-23",
           "titulo": "Cemaden: alertas moderados de deslizamento e de cheia em São José dos Campos e de cheia em Campos do Jordão",
           "url": "https://painelalertas.cemaden.gov.br/",
           "fonte": "Cemaden",
           "tipo": "oficial",
-          "novo": true
+          "novo": false
         },
         {
           "data": "2026-12-22",
@@ -4565,8 +4597,8 @@
       "nome": "Energia",
       "pergunta": "Reservatórios, bandeira tarifária e apagões",
       "nivel": "amarelo",
-      "valor": "Cerca de 600 mil clientes da Enel foram afetados na Grande SP na terça (22/12) por falha numa subestação de transmissão. Reservatórios do Sudeste e Centro-Oeste em 61,7% (21/12), subindo 0,4 ponto em 7 dias.",
-      "resumo": "Uma ocorrência na Subestação Terminal Leste, da ISA Energia Brasil, deixou sem luz parte da capital, Santo André e Mauá na tarde de terça, durante o temporal; às 16h eram 480 mil clientes sem energia, segundo a Enel. O indicador segue amarelo pelo incidente na rede da Grande SP e pelos temporais previstos na onda de calor; não houve falta de energia relatada no Vale do Paraíba. As hidrelétricas seguem enchendo e não há risco de racionamento.",
+      "valor": "Cerca de 600 mil clientes da Enel foram afetados na Grande SP na terça (22/12) por falha numa subestação de transmissão. Reservatórios do Sudeste e Centro-Oeste em 61,6% (22/12), subindo 0,2 ponto em 7 dias.",
+      "resumo": "Uma ocorrência na Subestação Terminal Leste, da ISA Energia Brasil, deixou sem luz parte da capital, Santo André e Mauá na tarde de terça, durante o temporal. O indicador segue amarelo por esse incidente e pela onda de calor com temporais até domingo, que aumenta o uso de ar-condicionado e o risco de queda de energia; não houve falta de energia relatada no Vale do Paraíba. As hidrelétricas seguem enchendo e não há risco de racionamento.",
       "casa": "Lanterna, carregador portátil carregado e geladeira fechada ao máximo se a luz cair; no calor, água gelada guardada ajuda a segurar a temperatura da geladeira.",
       "atualizado": "2026-12-23",
       "eventos": [
@@ -4633,7 +4665,7 @@
       "nome": "Clima espacial e nuclear",
       "pergunta": "Tempestade solar e usinas em zona de guerra",
       "nivel": "verde",
-      "valor": "Índice Kp máximo de 1,0 nas últimas 24 horas (tempestade forte começa em 7).",
+      "valor": "Índice Kp máximo de 4,7 nas últimas 24 horas (tempestade forte começa em 7).",
       "resumo": "Sem tempestade geomagnética, que é o que pode afetar GPS, rádio e rede elétrica. Nenhuma notícia nova de incidente na usina de Zaporizhzhia, na Ucrânia, nem no centro nuclear de Sarov, na Rússia, depois do acidente de 03/12.",
       "casa": "Nada a fazer além do kit de sempre.",
       "atualizado": "2026-12-23",
@@ -4677,7 +4709,7 @@
           "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-comunica-exposicao-de-dados-de-471-mil-chaves-pix",
           "fonte": "Agência Brasil (cita o Banco Central)",
           "tipo": "imprensa",
-          "novo": true
+          "novo": false
         },
         {
           "data": "2026-12-20",
