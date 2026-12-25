@@ -1,6 +1,6 @@
 {
-  "atualizado": "2026-12-24",
-  "hora": "17:33",
+  "atualizado": "2026-12-25",
+  "hora": "06:03",
   "criterios": {
     "verde": "Nada novo, ou só repercussão de orientações antigas.",
     "amarelo": "Orientação nova ou ampliada (país novo, prazo maior, lei aprovada), incidente relevante de infraestrutura, ou algo que afete abastecimento ou energia no Brasil.",
@@ -392,6 +392,15 @@
       "brasil": "O aviso vermelho de onda de calor do Inmet, de grande perigo, segue valendo até segunda (28/12) em mais de 2 mil cidades de 16 estados e do Distrito Federal, entre elas todo o Vale do Paraíba, o Litoral Norte e a capital, com temperatura 5 °C acima da média por mais de cinco dias e risco à saúde; a Defesa Civil de SP prevê até 39 °C em partes do interior até domingo (27/12), com pancadas fortes entre a tarde e a noite. No Vale, a Defesa Civil estadual mandou alerta severo aos celulares às 16h34 desta quinta (24/12) para chuva forte com raios, vento e granizo em Taubaté, Aparecida, Pindamonhangaba e Lagoinha, com orientação para buscar abrigo. O temporal de quarta (23/12) derrubou árvores e postes em São José dos Campos e Jacareí e deixou bairros das duas cidades sem energia na véspera de Natal; moradores relataram perda de alimentos e dificuldade para conservar remédios na geladeira, e a EDP diz ter religado mais de 90% dos clientes, depois de mais de 2 mil ocorrências. A Represa do Jaguari, entre São José e Jacareí, chegou a 100% e abriu o vertedouro pela primeira vez desde 2024. O Inmet tem aviso amarelo de tempestade no Vale e na capital no Natal (25/12), no sábado (26/12) e no domingo (27/12), e na capital também na segunda (28/12), com até 50 mm no dia, ventos de 40 a 60 km/h e granizo. O Cemaden não tem alerta em vigor no estado. Pelo InfoDengue da semana 50, Ubatuba está no nível 3 de 4 de dengue. Os reservatórios das hidrelétricas do Sudeste estão em 61,4%, e a Aneel manteve a bandeira verde na conta de luz de janeiro. O Pix funciona normalmente. A Defesa Civil orienta beber água mesmo sem sede, evitar o sol entre 10h e 16h, cuidar de crianças, idosos e animais, nunca deixar ninguém em carro fechado, ficar longe de árvores e da rede elétrica no temporal e ativar os alertas gratuitos pelo SMS 40199 com o CEP; emergência pelo 199 ou pelos Bombeiros no 193.",
       "guerra": "alta",
       "ciber": "alta"
+    },
+    {
+      "data": "2026-12-25",
+      "nivel": "vermelho",
+      "intensidade": "leve",
+      "motivo": "O nível segue vermelho, em intensidade leve. Segue valendo o aviso vermelho de onda de calor do Inmet, de grande perigo, o nível mais alto da sua escala, para todo o Vale do Paraíba, o Litoral Norte e a capital até segunda (28/12), com temperatura 5 °C acima da média e risco à saúde. Na véspera de Natal, cinco cidades da região bateram o recorde de calor do ano, com 37,7 °C em Cachoeira Paulista e 36,2 °C em Taubaté, e a capital chegou a 36,9 °C. A Defesa Civil de SP prevê até 37 °C no Vale neste Natal, com pancadas isoladas entre a tarde e a noite. O Inmet tirou o aviso de tempestade de hoje, mas mantém aviso amarelo no Vale e na capital no sábado (26/12) e no domingo (27/12), e na capital também na segunda. O Cemaden não tem alerta em vigor em São Paulo.",
+      "brasil": "O aviso vermelho de onda de calor do Inmet, de grande perigo, segue valendo até segunda (28/12) em mais de 2 mil cidades de 16 estados e do Distrito Federal, entre elas todo o Vale do Paraíba, o Litoral Norte e a capital, com temperatura 5 °C acima da média e risco à saúde. Na quinta (24/12), todas as cinco cidades da região com estação do Inmet tiveram a maior temperatura de 2026: Cachoeira Paulista com 37,7 °C, Taubaté com 36,2 °C, São Luiz do Paraitinga com 34,4 °C, Bragança Paulista com 34,8 °C e Campos do Jordão com 29,4 °C; São José dos Campos marcou 36 °C no aeroporto. A Defesa Civil de SP prevê máximas de até 37 °C no Vale neste Natal, abafamento no sábado e queda da temperatura no domingo (27/12), com pancadas isoladas de chuva, raios e rajadas de vento no fim do dia. Na capital, que bateu o recorde do ano pelo terceiro dia seguido, com 36,9 °C em Interlagos, a Defesa Civil mandou alerta severo de chuva forte e granizo no fim da tarde de quinta; a Enel tinha 103 mil imóveis sem luz às 20h e a queda de uma estrutura metálica com o vento parou trechos das linhas 12-Safira e 13-Jade, que vai ao aeroporto de Guarulhos, onde o mau tempo já tinha cancelado voos. No Vale, a EDP disse ter religado mais de 90% dos clientes atingidos pelo temporal de quarta em São José dos Campos e Jacareí. O Inmet tirou o aviso de tempestade do Natal, mas mantém aviso amarelo no Vale e na capital no sábado (26/12) e no domingo (27/12), e na capital também na segunda (28/12), com até 50 mm no dia, ventos de 40 a 60 km/h e granizo. O Cemaden não tem alerta em vigor no estado. Pelo InfoDengue da semana 50, Ubatuba está no nível 3 de 4 de dengue. Os reservatórios das hidrelétricas do Sudeste estão em 61,4%, e a bandeira da conta de luz segue verde em janeiro. O Pix funciona normalmente. A Defesa Civil orienta beber água mesmo sem sede, evitar o sol nos horários mais quentes, cuidar de crianças, idosos e animais, nunca deixar ninguém em carro fechado, procurar abrigo e ficar longe de árvores no temporal e ativar os alertas gratuitos pelo SMS 40199 com o CEP; emergência pelo 199 ou pelos Bombeiros no 193.",
+      "guerra": "alta",
+      "ciber": "alta"
     }
   ],
   "locais": [
@@ -587,15 +596,23 @@
       "nome": "Canadá",
       "nivel": "amarelo",
       "dias_min": 3,
-      "resumo": "Orientação ampliada em 15/12/2026: junto com um plano nacional de defesa contra ciberataques, o governo federal publicou um guia para a população se preparar para uma pane digital grande, que sugere guardar dinheiro em espécie, inclusive notas pequenas, ter um plano da casa e manter documentos e dados importantes em papel ou fora da internet. A avaliação de ameaças do centro de segurança cibernética do Canadá cita água, luz, combustível, comunicações e transporte como alvos de alto valor em caso de conflito. A base continua sendo o kit de emergência de 72 horas.",
+      "resumo": "Orientação ampliada em 15/12/2026: junto com um plano nacional de defesa contra ciberataques, o governo federal publicou um guia para a população se preparar para uma pane digital grande, que sugere guardar dinheiro em espécie, inclusive notas pequenas, ter um plano da casa e manter documentos e dados importantes em papel ou fora da internet. A avaliação de ameaças do centro de segurança cibernética do Canadá cita água, luz, combustível, comunicações e transporte como alvos de alto valor em caso de conflito. A base continua sendo o kit de emergência de 72 horas. Na semana do Natal, o Banco do Canadá confirmou que a procura por dinheiro em espécie subiu acima do normal para a época e algumas agências ficaram sem notas; os bancos dizem que conseguem atender.",
       "eventos": [
+        {
+          "data": "2026-12-24",
+          "titulo": "Procura por dinheiro em espécie dispara no Canadá depois do aviso do governo; algumas agências ficam sem notas",
+          "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo",
+          "fonte": "BBC",
+          "tipo": "imprensa",
+          "novo": true
+        },
         {
           "data": "2026-12-15",
           "titulo": "Governo do Canadá orienta guardar dinheiro em espécie e documentos em papel por causa do aumento de ciberataques",
           "url": "https://www.cp24.com/news/canada/2026/12/15/feds-urge-canadians-to-keep-emergency-cash-amid-rise-in-cyberattacks/",
           "fonte": "The Canadian Press (CP24)",
           "tipo": "imprensa",
-          "novo": true
+          "novo": false
         },
         {
           "data": "linha de base",
@@ -1164,16 +1181,24 @@
         "804"
       ],
       "desde": "2022-02-24",
-      "resumo": "Guerra em curso. O cessar-fogo local de 6 dias em Kherson (Oleshky) terminou em 01/11/2026, depois da retirada de cerca de 800 civis. Em 02/11, um ataque russo a um ponto de ajuda em Komyshuvakha (Zaporíjia) matou mais de 40 pessoas. A Rússia segue atacando a rede de energia (9 regiões atingidas na noite de 05/11). Em 05/11, Trump recebeu o enviado de Putin, Kirill Dmitriev, e disse que um acordo está muito perto, sem dar termos. Conversas de paz em Abu Dhabi seguem previstas para 10 e 11/11. Em 07/11, mísseis balísticos russos danificaram a Ponte Norte de Kiev; a Rússia levará o vice-chanceler Ryabkov às conversas de Abu Dhabi (10-11/11) e a Alemanha disse que não tem mais Patriot para enviar por ora. Em 09/11, drones ucranianos atingiram a refinaria Kirishi, a 2ª maior da Rússia, e a usina nuclear de Zaporíjia ficou cerca de 10 horas sem energia externa (AIEA). UE, OTAN, Alemanha, França e Reino Unido vão participar das conversas de Abu Dhabi (10-11/11). Em 10/11 começaram dois dias de conversas entre EUA, Rússia e Ucrânia em Abu Dhabi; um funcionário dos EUA vê \"um pouco de flexibilidade\" sobre território. No mesmo dia, a Rússia atacou a energia em 8 regiões (cortes de emergência em Kiev) e drones ucranianos deixaram toda a Crimeia ocupada sem luz. Em 11/11, o 2º dia das conversas de Abu Dhabi terminou em menos de duas horas, sem avanço; drones ucranianos provocaram incêndio no porto de Ust-Luga, no Báltico, e dois mísseis de cruzeiro russos entraram no espaço aéreo da Moldávia durante um ataque à Ucrânia que deixou oito regiões com cortes de energia. Em 16-17/11, depois de um ataque russo com mísseis balísticos que atingiu duas pontes de Kiev, a Ucrânia derrubou parte da ponte da Crimeia. Sete drones russos entraram no espaço aéreo da Moldávia, um deles sobre Chisinau. Trump diz que pode conversar com Putin em separado na China, e Zelensky anunciou conversas em Berlim com os EUA e aliados europeus. Na cúpula de 19/11 na China não houve acordo sobre a Ucrânia. Em 21/11, drones atingiram no Golfo da Finlândia o Sparta II, cargueiro de uma empresa que atende o Ministério da Defesa russo, a caminho de Kaliningrado; a tripulação foi retirada e o navio pegou fogo. O exército finlandês diz que o ataque foi provavelmente da Ucrânia. Em 22/11, drones navais ucranianos afundaram a corveta russa Merkury na base naval de Benghazi, na Líbia, e atingiram o cargueiro Angara; Zelensky confirmou em 23/11. Na mesma noite, um ataque russo derrubou parte de um prédio em Dymer, perto de Kiev, e matou ao menos 11 pessoas. Em 20/11, durante um grande ataque russo à Ucrânia, três mísseis de cruzeiro russos Kh-101 caíram em três pontos do sudeste da Polônia, perto da fronteira, sem feridos nem danos à infraestrutura; um caiu perto de onde tropas da Coalizão dos Dispostos faziam exercício. O governo polonês diz que não foi acidente, a OTAN mandou um avião-radar AWACS para a Polônia e a Rússia nega que os mísseis fossem seus. A Polônia planeja uma zona de exclusão aérea na fronteira leste. Em 01/12, a Rússia fez um raro ataque em massa de dia contra Kiev, com mísseis de cruzeiro, balísticos e drones: todas as pontes da capital foram fechadas, um prédio e um hospital no distrito de Obolon foram atingidos, ao menos 2 pessoas morreram e 11 ficaram feridas, e muita gente se abrigou no metrô. Em 01/12, um raro ataque russo de dia contra Kiev e Cherkasy matou ao menos 5 pessoas, danificou a residência do embaixador britânico e mirou uma ponte sobre o rio Dnipro. Em 02/12, um míssil russo atingiu a rodoviária de Kharkiv e matou ao menos 6 pessoas; a Rússia diz ter derrubado mais de 850 drones ucranianos na mesma noite. Ainda em 02/12, ataques russos com drones e mísseis mataram ao menos 25 pessoas no país, 10 delas em Kiev, onde a fachada da embaixada da Alemanha foi danificada, sem feridos entre os funcionários. Em 03/12, terceiro dia seguido de ataques russos de dia contra Kiev, o teto de um shopping no bairro de Obolon foi atingido e ao menos 4 pessoas morreram; o ataque veio minutos depois do fim do alerta aéreo. Na noite de 04/12, mísseis balísticos e drones russos atingiram seis prédios residenciais no distrito de Dniprovskyi, em Kiev, e mataram ao menos 2 pessoas; o alerta digital chegou só um minuto antes das explosões. No mesmo dia, Europa, Ucrânia e EUA se reuniram para alinhar posições antes de novas conversas com a Rússia. Em 08/12, a BBC informou que o secretário de Defesa dos EUA preparou uma ordem para suspender o apoio à Ucrânia e retirar tropas da Europa se o governo americano parar por falta de orçamento depois de sexta (11/12); a medida é vista como pressão sobre o Congresso. Em 09/12, a Câmara dos EUA aprovou um orçamento provisório até março para evitar a paralisação do governo, que ainda depende do Senado antes do prazo de sexta (11/12). Nesta sexta (11/12), 29 pessoas morreram em ataques na Ucrânia: um ataque russo a um ônibus em Zaporíjia matou 20, outro a um micro-ônibus matou 5, e um carro-bomba em Kiev matou quatro pessoas, entre elas três militares de alta patente. Depois de falar com Putin, Trump disse que a Rússia aceitou uma trégua de 31/12 a 02/01 e de 06 a 08/01; o Kremlin disse que a proposta partiu de Putin. Zelensky disse que a Ucrânia apoia as tréguas propostas pelos EUA, sem confirmar que já estão acertadas, e citou as datas em discussão: 24 a 26/12, 31/12 a 02/01 e 06 a 08/01. Trump também anunciou uma troca de 3.404 prisioneiros, 1.702 de cada lado, que Zelensky chamou de a maior da guerra. Nesta segunda (14/12), o Ministério da Defesa russo anunciou, a pedido de Trump, uma terceira trégua, de 24 a 26/12, para o Natal católico e protestante, somada às de 31/12 a 02/01 e de 06 a 08/01; as conversas por um cessar-fogo completo seguem paradas. Nesta terça (15/12), Rússia e Ucrânia começaram em Belarus a maior troca de prisioneiros da guerra: 500 de cada lado no primeiro dia, com mais trocas na quarta, num total esperado de mais de 3.000; Zelensky disse que há feridos graves e doentes entre os ucranianos libertados. Na noite de terça (15/12), mísseis balísticos russos mataram sete pessoas e feriram 20 em Kiev, entre elas quatro crianças, enquanto a troca seguia; Zelensky acusou Moscou de atrapalhar a paz, e os enviados dos EUA Witkoff e Kushner foram à fronteira com Belarus para acompanhar a troca. Neste sábado (19/12), o presidente da Romênia, país da OTAN, disse que não há dúvida de que os drones que atingiram três navios de carga nas águas romenas do Mar Negro na sexta saíram da Crimeia ocupada pela Rússia; o capitão turco de um dos navios está desaparecido, 18 navios comerciais foram atingidos na região nos últimos tempos, e um F-16 romeno derrubou um drone no espaço aéreo do país. A Rússia nega atacar navios mercantes. Na noite de 22 para 23/12, ataques russos com drones e mísseis balísticos mataram ao menos 10 pessoas em Kiev, Zaporíjia e Dnipro e afetaram luz, aquecimento e água em Kiev, horas antes da primeira de três tréguas de 48 horas, prevista para começar na noite desta quarta (23/12). A trégua de Natal de 48 horas começou às 23h de quarta (23/12), no horário de Kiev, e na manhã de quinta parecia estar sendo respeitada, segundo a BBC; antes dela, mais de 80 mísseis e 200 drones russos mataram ao menos 16 pessoas e incendiaram o escritório da Cruz Vermelha em Kiev. As próximas tréguas são no Ano-Novo e no Natal ortodoxo. Em 24/12, Zelensky e Putin disseram que a trégua de Natal de 48 horas em grande parte se mantém, com violações menores de drones e artilharia; Reino Unido, França, Alemanha, Itália, Polônia e a Comissão Europeia pedem que ela se estenda até o Natal ortodoxo (07/01).",
+      "resumo": "Guerra em curso. O cessar-fogo local de 6 dias em Kherson (Oleshky) terminou em 01/11/2026, depois da retirada de cerca de 800 civis. Em 02/11, um ataque russo a um ponto de ajuda em Komyshuvakha (Zaporíjia) matou mais de 40 pessoas. A Rússia segue atacando a rede de energia (9 regiões atingidas na noite de 05/11). Em 05/11, Trump recebeu o enviado de Putin, Kirill Dmitriev, e disse que um acordo está muito perto, sem dar termos. Conversas de paz em Abu Dhabi seguem previstas para 10 e 11/11. Em 07/11, mísseis balísticos russos danificaram a Ponte Norte de Kiev; a Rússia levará o vice-chanceler Ryabkov às conversas de Abu Dhabi (10-11/11) e a Alemanha disse que não tem mais Patriot para enviar por ora. Em 09/11, drones ucranianos atingiram a refinaria Kirishi, a 2ª maior da Rússia, e a usina nuclear de Zaporíjia ficou cerca de 10 horas sem energia externa (AIEA). UE, OTAN, Alemanha, França e Reino Unido vão participar das conversas de Abu Dhabi (10-11/11). Em 10/11 começaram dois dias de conversas entre EUA, Rússia e Ucrânia em Abu Dhabi; um funcionário dos EUA vê \"um pouco de flexibilidade\" sobre território. No mesmo dia, a Rússia atacou a energia em 8 regiões (cortes de emergência em Kiev) e drones ucranianos deixaram toda a Crimeia ocupada sem luz. Em 11/11, o 2º dia das conversas de Abu Dhabi terminou em menos de duas horas, sem avanço; drones ucranianos provocaram incêndio no porto de Ust-Luga, no Báltico, e dois mísseis de cruzeiro russos entraram no espaço aéreo da Moldávia durante um ataque à Ucrânia que deixou oito regiões com cortes de energia. Em 16-17/11, depois de um ataque russo com mísseis balísticos que atingiu duas pontes de Kiev, a Ucrânia derrubou parte da ponte da Crimeia. Sete drones russos entraram no espaço aéreo da Moldávia, um deles sobre Chisinau. Trump diz que pode conversar com Putin em separado na China, e Zelensky anunciou conversas em Berlim com os EUA e aliados europeus. Na cúpula de 19/11 na China não houve acordo sobre a Ucrânia. Em 21/11, drones atingiram no Golfo da Finlândia o Sparta II, cargueiro de uma empresa que atende o Ministério da Defesa russo, a caminho de Kaliningrado; a tripulação foi retirada e o navio pegou fogo. O exército finlandês diz que o ataque foi provavelmente da Ucrânia. Em 22/11, drones navais ucranianos afundaram a corveta russa Merkury na base naval de Benghazi, na Líbia, e atingiram o cargueiro Angara; Zelensky confirmou em 23/11. Na mesma noite, um ataque russo derrubou parte de um prédio em Dymer, perto de Kiev, e matou ao menos 11 pessoas. Em 20/11, durante um grande ataque russo à Ucrânia, três mísseis de cruzeiro russos Kh-101 caíram em três pontos do sudeste da Polônia, perto da fronteira, sem feridos nem danos à infraestrutura; um caiu perto de onde tropas da Coalizão dos Dispostos faziam exercício. O governo polonês diz que não foi acidente, a OTAN mandou um avião-radar AWACS para a Polônia e a Rússia nega que os mísseis fossem seus. A Polônia planeja uma zona de exclusão aérea na fronteira leste. Em 01/12, a Rússia fez um raro ataque em massa de dia contra Kiev, com mísseis de cruzeiro, balísticos e drones: todas as pontes da capital foram fechadas, um prédio e um hospital no distrito de Obolon foram atingidos, ao menos 2 pessoas morreram e 11 ficaram feridas, e muita gente se abrigou no metrô. Em 01/12, um raro ataque russo de dia contra Kiev e Cherkasy matou ao menos 5 pessoas, danificou a residência do embaixador britânico e mirou uma ponte sobre o rio Dnipro. Em 02/12, um míssil russo atingiu a rodoviária de Kharkiv e matou ao menos 6 pessoas; a Rússia diz ter derrubado mais de 850 drones ucranianos na mesma noite. Ainda em 02/12, ataques russos com drones e mísseis mataram ao menos 25 pessoas no país, 10 delas em Kiev, onde a fachada da embaixada da Alemanha foi danificada, sem feridos entre os funcionários. Em 03/12, terceiro dia seguido de ataques russos de dia contra Kiev, o teto de um shopping no bairro de Obolon foi atingido e ao menos 4 pessoas morreram; o ataque veio minutos depois do fim do alerta aéreo. Na noite de 04/12, mísseis balísticos e drones russos atingiram seis prédios residenciais no distrito de Dniprovskyi, em Kiev, e mataram ao menos 2 pessoas; o alerta digital chegou só um minuto antes das explosões. No mesmo dia, Europa, Ucrânia e EUA se reuniram para alinhar posições antes de novas conversas com a Rússia. Em 08/12, a BBC informou que o secretário de Defesa dos EUA preparou uma ordem para suspender o apoio à Ucrânia e retirar tropas da Europa se o governo americano parar por falta de orçamento depois de sexta (11/12); a medida é vista como pressão sobre o Congresso. Em 09/12, a Câmara dos EUA aprovou um orçamento provisório até março para evitar a paralisação do governo, que ainda depende do Senado antes do prazo de sexta (11/12). Nesta sexta (11/12), 29 pessoas morreram em ataques na Ucrânia: um ataque russo a um ônibus em Zaporíjia matou 20, outro a um micro-ônibus matou 5, e um carro-bomba em Kiev matou quatro pessoas, entre elas três militares de alta patente. Depois de falar com Putin, Trump disse que a Rússia aceitou uma trégua de 31/12 a 02/01 e de 06 a 08/01; o Kremlin disse que a proposta partiu de Putin. Zelensky disse que a Ucrânia apoia as tréguas propostas pelos EUA, sem confirmar que já estão acertadas, e citou as datas em discussão: 24 a 26/12, 31/12 a 02/01 e 06 a 08/01. Trump também anunciou uma troca de 3.404 prisioneiros, 1.702 de cada lado, que Zelensky chamou de a maior da guerra. Nesta segunda (14/12), o Ministério da Defesa russo anunciou, a pedido de Trump, uma terceira trégua, de 24 a 26/12, para o Natal católico e protestante, somada às de 31/12 a 02/01 e de 06 a 08/01; as conversas por um cessar-fogo completo seguem paradas. Nesta terça (15/12), Rússia e Ucrânia começaram em Belarus a maior troca de prisioneiros da guerra: 500 de cada lado no primeiro dia, com mais trocas na quarta, num total esperado de mais de 3.000; Zelensky disse que há feridos graves e doentes entre os ucranianos libertados. Na noite de terça (15/12), mísseis balísticos russos mataram sete pessoas e feriram 20 em Kiev, entre elas quatro crianças, enquanto a troca seguia; Zelensky acusou Moscou de atrapalhar a paz, e os enviados dos EUA Witkoff e Kushner foram à fronteira com Belarus para acompanhar a troca. Neste sábado (19/12), o presidente da Romênia, país da OTAN, disse que não há dúvida de que os drones que atingiram três navios de carga nas águas romenas do Mar Negro na sexta saíram da Crimeia ocupada pela Rússia; o capitão turco de um dos navios está desaparecido, 18 navios comerciais foram atingidos na região nos últimos tempos, e um F-16 romeno derrubou um drone no espaço aéreo do país. A Rússia nega atacar navios mercantes. Na noite de 22 para 23/12, ataques russos com drones e mísseis balísticos mataram ao menos 10 pessoas em Kiev, Zaporíjia e Dnipro e afetaram luz, aquecimento e água em Kiev, horas antes da primeira de três tréguas de 48 horas, prevista para começar na noite desta quarta (23/12). A trégua de Natal de 48 horas começou às 23h de quarta (23/12), no horário de Kiev, e na manhã de quinta parecia estar sendo respeitada, segundo a BBC; antes dela, mais de 80 mísseis e 200 drones russos mataram ao menos 16 pessoas e incendiaram o escritório da Cruz Vermelha em Kiev. As próximas tréguas são no Ano-Novo e no Natal ortodoxo. Em 24/12, Zelensky e Putin disseram que a trégua de Natal de 48 horas em grande parte se mantém, com violações menores de drones e artilharia; Reino Unido, França, Alemanha, Itália, Polônia e a Comissão Europeia pedem que ela se estenda até o Natal ortodoxo (07/01). Na sexta (25/12), a trégua de Natal de 48 horas, que vai até as 18h01 de Brasília, chegou ao último dia em grande parte mantida, sem grandes ataques aéreos, mas Zelensky relatou mortos e feridos em ataques com drones e artilharia.",
       "impacto": "Pressão sobre energia na Europa e risco de incidentes no flanco leste da OTAN.",
       "eventos": [
+        {
+          "data": "2026-12-25",
+          "titulo": "Trégua de Natal de 48 horas entra no último dia em grande parte mantida; Zelensky relata mortos e feridos em ataques menores",
+          "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo",
+          "fonte": "BBC",
+          "tipo": "imprensa",
+          "novo": true
+        },
         {
           "data": "2026-12-24",
           "titulo": "Zelensky e Putin dizem que a trégua de Natal em grande parte se mantém; Ucrânia e aliados pedem extensão",
           "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno",
           "fonte": "BBC",
           "tipo": "imprensa",
-          "novo": true
+          "novo": false
         },
         {
           "data": "2026-12-24",
@@ -4395,17 +4420,25 @@
       "pergunta": "Dengue, chikungunya e surtos no Vale e no mundo",
       "nivel": "amarelo",
       "valor": "Ubatuba está no nível 3 de 4 de dengue na semana 50 (93 casos estimados, 95,5 por 100 mil habitantes). Jacareí desceu para o nível 2, São José dos Campos e Taubaté estão no nível 2, e a capital caiu para o nível 1.",
-      "resumo": "Pelo InfoDengue, Ubatuba, no Litoral Norte, tem transmissão sustentada de dengue, sem epidemia declarada na região; Jacareí e a capital saíram do nível 3. O aviso vermelho de onda de calor do Inmet, até 28/12, traz risco à saúde, sobretudo para idosos, crianças e quem tem doença crônica. O calor e a chuva do El Niño favorecem o mosquito, e a água parada depois dos temporais aumenta os criadouros.",
+      "resumo": "Pelo InfoDengue, Ubatuba, no Litoral Norte, tem transmissão sustentada de dengue, sem epidemia declarada na região; Jacareí e a capital saíram do nível 3. O aviso vermelho de onda de calor do Inmet, até 28/12, traz risco à saúde, e a véspera de Natal teve o dia mais quente do ano em cinco cidades da região e na capital. O calor e a chuva do El Niño favorecem o mosquito, e a água parada depois dos temporais aumenta os criadouros.",
       "casa": "Água sempre à mão, soro de reidratação oral, repelente e uma volta semanal pela casa para tirar água parada de pratos de vaso, calhas e baldes.",
-      "atualizado": "2026-12-24",
+      "atualizado": "2026-12-25",
       "eventos": [
+        {
+          "data": "2026-12-24",
+          "titulo": "Véspera de Natal tem recorde de calor em cinco cidades do Vale do Paraíba e região (Inmet): 37,7 °C em Cachoeira Paulista e 36,2 °C em Taubaté",
+          "url": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/24/vespera-de-natal-tem-recorde-de-calor-em-cinco-cidades-do-vale-do-paraiba-e-regiao-veja-temperaturas.ghtml",
+          "fonte": "g1 Vale do Paraíba (dados do Inmet)",
+          "tipo": "imprensa",
+          "novo": true
+        },
         {
           "data": "2026-12-23",
           "titulo": "Inmet: aviso vermelho (grande perigo) de onda de calor no Vale do Paraíba e na capital até 28/12, com risco à saúde",
           "url": "https://apiprevmet3.inmet.gov.br/aviso/getByID/56826",
           "fonte": "Inmet",
           "tipo": "oficial",
-          "novo": true
+          "novo": false
         },
         {
           "data": "2026-12-22",
@@ -4473,7 +4506,7 @@
       "valor": "Sem falta nos postos nem greve convocada. Isenção federal sobre gasolina e etanol vale até 31/12. Ormuz segue fechado e dois navios de gás foram atacados na região na terça (22/12).",
       "resumo": "Não há notícia de falta de combustível nos postos do Vale nem de greve de caminhoneiros ou petroleiros marcada. Os novos ataques a navios em Ormuz mantêm o risco no preço do diesel. A isenção de PIS, Cofins e Cide na gasolina e no etanol segura o preço na bomba até 31 de dezembro.",
       "casa": "Manter o tanque acima da metade enquanto Ormuz estiver fechado.",
-      "atualizado": "2026-12-24",
+      "atualizado": "2026-12-25",
       "eventos": [
         {
           "data": "2026-12-10",
@@ -4506,10 +4539,10 @@
       "nome": "Deslizamento e cheia",
       "pergunta": "Alertas do Cemaden e o rio Paraíba do Sul",
       "nivel": "amarelo",
-      "valor": "Nenhum alerta do Cemaden em vigor no Vale, no Litoral Norte ou na capital. Alerta severo da Defesa Civil estadual nesta quinta (24/12) para Taubaté, Aparecida, Pindamonhangaba e Lagoinha; Inmet com aviso amarelo de tempestade de 25 a 27/12.",
-      "resumo": "O Cemaden não tem alerta em vigor no estado de São Paulo. O indicador segue amarelo pelos temporais da onda de calor: a Defesa Civil estadual mandou alerta severo de chuva forte com raios, vento e granizo para Taubaté e região às 16h34 desta quinta, e o Inmet tem aviso amarelo de tempestade no Vale e na capital do Natal até domingo (27/12), com até 50 mm no dia sobre solo ainda encharcado.",
+      "valor": "Nenhum alerta do Cemaden em vigor no Vale, no Litoral Norte ou na capital. O Inmet tirou o aviso de tempestade do Natal e mantém aviso amarelo no Vale e na capital no sábado (26/12) e no domingo (27/12).",
+      "resumo": "O Cemaden não tem alerta em vigor no estado de São Paulo. O indicador segue amarelo pelos temporais da onda de calor: na quinta (24/12) a Defesa Civil estadual mandou alertas severos de chuva forte com granizo para Taubaté e região e para a capital, e o Inmet mantém aviso amarelo de tempestade no Vale e na capital no fim de semana, com até 50 mm no dia sobre solo ainda encharcado.",
       "casa": "Quem mora em encosta ou beira de córrego: mochila pronta, alerta por SMS ativo (CEP para 40199) e sair ao primeiro sinal de risco.",
-      "atualizado": "2026-12-24",
+      "atualizado": "2026-12-25",
       "eventos": [
         {
           "data": "2026-12-24",
@@ -4582,18 +4615,26 @@
       "nome": "Energia",
       "pergunta": "Reservatórios, bandeira tarifária e apagões",
       "nivel": "amarelo",
-      "valor": "Bairros de São José dos Campos e Jacareí ficaram sem luz depois do temporal de quarta (23/12); a EDP registrou mais de 2 mil ocorrências e diz ter religado mais de 90% dos clientes. Reservatórios do Sudeste e Centro-Oeste em 61,4% (23/12), estáveis em 7 dias.",
-      "resumo": "O temporal da tarde de quarta derrubou árvores e postes em São José dos Campos e Jacareí, e parte dos moradores passou a noite e a véspera de Natal sem energia, com perda de alimentos. Na terça (22/12), uma falha numa subestação de transmissão já tinha afetado cerca de 600 mil clientes da Enel na Grande SP. As hidrelétricas seguem cheias e não há risco de racionamento; o risco é de quedas locais nos temporais da onda de calor.",
+      "valor": "A Enel tinha 103 mil imóveis sem luz na Grande SP às 20h de quinta (24/12), depois do temporal; no Vale, a EDP disse ter religado mais de 90% dos clientes atingidos na quarta em São José dos Campos e Jacareí. Reservatórios do Sudeste e Centro-Oeste em 61,4% (23/12), estáveis em 7 dias.",
+      "resumo": "Os temporais da onda de calor seguem derrubando árvores e a rede elétrica: na quinta, o vento e o granizo deixaram 103 mil imóveis sem luz na área da Enel e pararam trechos de duas linhas de trem na zona leste da capital; na quarta, o temporal já tinha deixado bairros de São José dos Campos e Jacareí sem energia. As hidrelétricas seguem cheias e não há risco de racionamento; o risco é de quedas locais nos temporais.",
       "casa": "Lanterna, carregador portátil carregado e geladeira fechada ao máximo se a luz cair; quem usa remédio que vai na geladeira, como insulina, deve ter uma caixa térmica e gelo à mão.",
-      "atualizado": "2026-12-24",
+      "atualizado": "2026-12-25",
       "eventos": [
+        {
+          "data": "2026-12-24",
+          "titulo": "Defesa Civil emite alerta severo para chuva forte e granizo na capital; Enel com 103 mil imóveis sem luz e trechos das linhas 12-Safira e 13-Jade parados pelo vento",
+          "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/24/defesa-civil-emite-alerta-severo-para-chuva-forte-e-risco-de-granizo-apos-sp-bater-recorde-de-calor-pelo-3o-dia-seguido.ghtml",
+          "fonte": "g1 SP",
+          "tipo": "imprensa",
+          "novo": true
+        },
         {
           "data": "2026-12-24",
           "titulo": "Moradores de Jacareí e São José passam a véspera de Natal sem energia após temporal (EDP: mais de 90% religados, mais de 2 mil ocorrências)",
           "url": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/24/moradores-de-jacarei-e-sao-jose-passam-a-vespera-de-natal-sem-energia-apos-temporal.ghtml",
           "fonte": "g1 Vale do Paraíba (cita a EDP)",
           "tipo": "imprensa",
-          "novo": true
+          "novo": false
         },
         {
           "data": "2026-12-22",
@@ -4661,7 +4702,7 @@
       "valor": "Índice Kp máximo de 5,7 nas últimas 24 horas, tempestade geomagnética fraca (a forte começa em 7).",
       "resumo": "Houve uma tempestade geomagnética fraca, que pode atrapalhar um pouco GPS e rádio, sem risco para a rede elétrica nesse nível. Nenhuma notícia nova de incidente na usina de Zaporizhzhia, na Ucrânia, nem no centro nuclear de Sarov, na Rússia, depois do acidente de 03/12.",
       "casa": "Nada a fazer além do kit de sempre.",
-      "atualizado": "2026-12-24",
+      "atualizado": "2026-12-25",
       "eventos": [
         {
           "data": "2026-12-04",
@@ -4694,7 +4735,7 @@
       "valor": "Pix e bancos funcionando; dados cadastrais de 471 mil chaves Pix da Neon expostos, sem efeito no dinheiro; sem ataques coordenados em SP.",
       "resumo": "Não há notícia de Pix ou bancos fora do ar. O Banco Central informou na terça (22/12) que nome, CPF, dados da conta e chave Pix de 471.843 clientes da Neon Pagamentos ficaram expostos de agosto a novembro, sem saldos, senhas ou extratos; é o sétimo incidente do tipo em 2026. Esse tipo de vazamento costuma ser usado em golpes por telefone e mensagem. A Selic segue em 13,75% ao ano.",
       "casa": "Um pouco de dinheiro em espécie e 30 dias de remédio de uso contínuo.",
-      "atualizado": "2026-12-24",
+      "atualizado": "2026-12-25",
       "eventos": [
         {
           "data": "2026-12-23",
