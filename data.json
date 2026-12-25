@@ -1,6 +1,6 @@
 {
   "atualizado": "2026-12-25",
-  "hora": "06:03",
+  "hora": "17:33",
   "criterios": {
     "verde": "Nada novo, ou só repercussão de orientações antigas.",
     "amarelo": "Orientação nova ou ampliada (país novo, prazo maior, lei aprovada), incidente relevante de infraestrutura, ou algo que afete abastecimento ou energia no Brasil.",
@@ -397,8 +397,8 @@
       "data": "2026-12-25",
       "nivel": "vermelho",
       "intensidade": "leve",
-      "motivo": "O nível segue vermelho, em intensidade leve. Segue valendo o aviso vermelho de onda de calor do Inmet, de grande perigo, o nível mais alto da sua escala, para todo o Vale do Paraíba, o Litoral Norte e a capital até segunda (28/12), com temperatura 5 °C acima da média e risco à saúde. Na véspera de Natal, cinco cidades da região bateram o recorde de calor do ano, com 37,7 °C em Cachoeira Paulista e 36,2 °C em Taubaté, e a capital chegou a 36,9 °C. A Defesa Civil de SP prevê até 37 °C no Vale neste Natal, com pancadas isoladas entre a tarde e a noite. O Inmet tirou o aviso de tempestade de hoje, mas mantém aviso amarelo no Vale e na capital no sábado (26/12) e no domingo (27/12), e na capital também na segunda. O Cemaden não tem alerta em vigor em São Paulo.",
-      "brasil": "O aviso vermelho de onda de calor do Inmet, de grande perigo, segue valendo até segunda (28/12) em mais de 2 mil cidades de 16 estados e do Distrito Federal, entre elas todo o Vale do Paraíba, o Litoral Norte e a capital, com temperatura 5 °C acima da média e risco à saúde. Na quinta (24/12), todas as cinco cidades da região com estação do Inmet tiveram a maior temperatura de 2026: Cachoeira Paulista com 37,7 °C, Taubaté com 36,2 °C, São Luiz do Paraitinga com 34,4 °C, Bragança Paulista com 34,8 °C e Campos do Jordão com 29,4 °C; São José dos Campos marcou 36 °C no aeroporto. A Defesa Civil de SP prevê máximas de até 37 °C no Vale neste Natal, abafamento no sábado e queda da temperatura no domingo (27/12), com pancadas isoladas de chuva, raios e rajadas de vento no fim do dia. Na capital, que bateu o recorde do ano pelo terceiro dia seguido, com 36,9 °C em Interlagos, a Defesa Civil mandou alerta severo de chuva forte e granizo no fim da tarde de quinta; a Enel tinha 103 mil imóveis sem luz às 20h e a queda de uma estrutura metálica com o vento parou trechos das linhas 12-Safira e 13-Jade, que vai ao aeroporto de Guarulhos, onde o mau tempo já tinha cancelado voos. No Vale, a EDP disse ter religado mais de 90% dos clientes atingidos pelo temporal de quarta em São José dos Campos e Jacareí. O Inmet tirou o aviso de tempestade do Natal, mas mantém aviso amarelo no Vale e na capital no sábado (26/12) e no domingo (27/12), e na capital também na segunda (28/12), com até 50 mm no dia, ventos de 40 a 60 km/h e granizo. O Cemaden não tem alerta em vigor no estado. Pelo InfoDengue da semana 50, Ubatuba está no nível 3 de 4 de dengue. Os reservatórios das hidrelétricas do Sudeste estão em 61,4%, e a bandeira da conta de luz segue verde em janeiro. O Pix funciona normalmente. A Defesa Civil orienta beber água mesmo sem sede, evitar o sol nos horários mais quentes, cuidar de crianças, idosos e animais, nunca deixar ninguém em carro fechado, procurar abrigo e ficar longe de árvores no temporal e ativar os alertas gratuitos pelo SMS 40199 com o CEP; emergência pelo 199 ou pelos Bombeiros no 193.",
+      "motivo": "O nível segue vermelho, em intensidade leve. Segue valendo o aviso vermelho de onda de calor do Inmet, de grande perigo, o nível mais alto da sua escala, para todo o Vale do Paraíba, o Litoral Norte e a capital até segunda (28/12), com temperatura 5 °C acima da média e risco à saúde. Na véspera de Natal, cinco cidades da região bateram o recorde de calor do ano, com 37,7 °C em Cachoeira Paulista e 36,2 °C em Taubaté, e a capital chegou a 36,9 °C. No Natal, o Mirante de Santana, na capital, marcou 36,6 °C até as 15h, o Natal mais quente desde 1943. A Defesa Civil de SP diz que o calor intenso segue até sábado (26/12) e que uma frente fria pode trazer temporais entre sábado e segunda (28/12). O Inmet tirou o aviso de tempestade de hoje, mas mantém aviso amarelo no Vale e na capital no sábado (26/12) e no domingo (27/12), e na capital também na segunda. O Cemaden não tem alerta em vigor em São Paulo.",
+      "brasil": "O aviso vermelho de onda de calor do Inmet, de grande perigo, segue valendo até segunda (28/12) em mais de 2 mil cidades de 16 estados e do Distrito Federal, entre elas todo o Vale do Paraíba, o Litoral Norte e a capital, com temperatura 5 °C acima da média e risco à saúde. Na quinta (24/12), todas as cinco cidades da região com estação do Inmet tiveram a maior temperatura de 2026: Cachoeira Paulista com 37,7 °C, Taubaté com 36,2 °C, São Luiz do Paraitinga com 34,4 °C, Bragança Paulista com 34,8 °C e Campos do Jordão com 29,4 °C; São José dos Campos marcou 36 °C no aeroporto. A Defesa Civil de SP prevê máximas de até 37 °C no Vale neste Natal, abafamento no sábado e queda da temperatura no domingo (27/12), com pancadas isoladas de chuva, raios e rajadas de vento no fim do dia; para janeiro, prevê temperatura acima da média e chuva forte mais persistente. Na capital, que bateu o recorde do ano pelo terceiro dia seguido, com 36,9 °C em Interlagos, a Defesa Civil mandou alerta severo de chuva forte e granizo no fim da tarde de quinta; a Enel tinha 103 mil imóveis sem luz às 20h e a queda de uma estrutura metálica com o vento parou trechos das linhas 12-Safira e 13-Jade, que vai ao aeroporto de Guarulhos, onde o mau tempo já tinha cancelado voos. A Enel chegou a ter 157 mil imóveis sem luz na véspera e ainda tinha cerca de 40 mil sem energia às 11h25 do Natal. No Natal, o Mirante de Santana marcou 36,6 °C até as 15h, o Natal mais quente desde 1943. No Vale, a EDP diz ter religado 95% dos clientes atingidos pelo temporal de quarta, mas bairros de São José dos Campos ficaram até três dias sem luz e perderam alimentos. O Inmet tirou o aviso de tempestade do Natal, mas mantém aviso amarelo no Vale e na capital no sábado (26/12) e no domingo (27/12), e na capital também na segunda (28/12), com até 50 mm no dia, ventos de 40 a 60 km/h e granizo. O Cemaden não tem alerta em vigor no estado. Pelo InfoDengue da semana 50, Ubatuba está no nível 3 de 4 de dengue. Os reservatórios das hidrelétricas do Sudeste estão em 61,4%, e a bandeira da conta de luz segue verde em janeiro. O Pix funciona normalmente. A Defesa Civil orienta beber água mesmo sem sede, evitar o sol nos horários mais quentes, cuidar de crianças, idosos e animais, nunca deixar ninguém em carro fechado, procurar abrigo e ficar longe de árvores no temporal e ativar os alertas gratuitos pelo SMS 40199 com o CEP; emergência pelo 199 ou pelos Bombeiros no 193.",
       "guerra": "alta",
       "ciber": "alta"
     }
@@ -4539,15 +4539,23 @@
       "nome": "Deslizamento e cheia",
       "pergunta": "Alertas do Cemaden e o rio Paraíba do Sul",
       "nivel": "amarelo",
-      "valor": "Nenhum alerta do Cemaden em vigor no Vale, no Litoral Norte ou na capital. O Inmet tirou o aviso de tempestade do Natal e mantém aviso amarelo no Vale e na capital no sábado (26/12) e no domingo (27/12).",
-      "resumo": "O Cemaden não tem alerta em vigor no estado de São Paulo. O indicador segue amarelo pelos temporais da onda de calor: na quinta (24/12) a Defesa Civil estadual mandou alertas severos de chuva forte com granizo para Taubaté e região e para a capital, e o Inmet mantém aviso amarelo de tempestade no Vale e na capital no fim de semana, com até 50 mm no dia sobre solo ainda encharcado.",
+      "valor": "Nenhum alerta do Cemaden em vigor no Vale, no Litoral Norte ou na capital. O Inmet mantém aviso amarelo de tempestade no Vale e na capital no sábado (26/12) e no domingo (27/12), e na capital também na segunda (28/12).",
+      "resumo": "O Cemaden não tem alerta em vigor no estado de São Paulo. O indicador segue amarelo pelos temporais da onda de calor sobre solo ainda encharcado: na quinta (24/12), a Defesa Civil estadual mandou alertas severos de chuva forte com granizo para Taubaté e região e para a capital, e diz que uma frente fria pode trazer temporais entre sábado e segunda (28/12).",
       "casa": "Quem mora em encosta ou beira de córrego: mochila pronta, alerta por SMS ativo (CEP para 40199) e sair ao primeiro sinal de risco.",
       "atualizado": "2026-12-25",
       "eventos": [
         {
+          "data": "2026-12-25",
+          "titulo": "Defesa Civil de SP: calor intenso até sábado, frente fria pode trazer temporais entre sábado e segunda (28/12) e janeiro deve ser mais quente que a média",
+          "url": "https://www.agenciasp.sp.gov.br/defesa-civil/onda-de-calor-defesa-civil-de-sp-alerta-para-temperaturas-elevadas-ate-sabado-e-janeiro-mais-quente-que-a-media/",
+          "fonte": "Defesa Civil do Estado de SP (Agência SP)",
+          "tipo": "oficial",
+          "novo": true
+        },
+        {
           "data": "2026-12-24",
-          "titulo": "Inmet: aviso amarelo de tempestade no Vale e na capital em 27/12",
-          "url": "https://apiprevmet3.inmet.gov.br/aviso/getByID/56845",
+          "titulo": "Inmet: aviso amarelo de tempestade no Vale e na capital em 27/12 (substitui o 56845)",
+          "url": "https://apiprevmet3.inmet.gov.br/aviso/getByID/56864",
           "fonte": "Inmet",
           "tipo": "oficial",
           "novo": true
@@ -4558,7 +4566,7 @@
           "url": "https://sampi.net.br/ovale/noticias/3027520/cidades/2026/12/defesa-civil-emite-alerta-severo-para-chuva-em-taubate-e-regiao",
           "fonte": "OVALE (cita a Defesa Civil do Estado de SP)",
           "tipo": "imprensa",
-          "novo": true
+          "novo": false
         },
         {
           "data": "2026-12-23",
@@ -4599,14 +4607,6 @@
           "fonte": "g1 Vale do Paraíba",
           "tipo": "imprensa",
           "novo": false
-        },
-        {
-          "data": "2026-12-22",
-          "titulo": "Inmet: aviso amarelo de tempestade no Vale do Paraíba e na capital em 22/12",
-          "url": "https://apiprevmet3.inmet.gov.br/aviso/getByID/56789",
-          "fonte": "Inmet",
-          "tipo": "oficial",
-          "novo": false
         }
       ]
     },
@@ -4615,18 +4615,34 @@
       "nome": "Energia",
       "pergunta": "Reservatórios, bandeira tarifária e apagões",
       "nivel": "amarelo",
-      "valor": "A Enel tinha 103 mil imóveis sem luz na Grande SP às 20h de quinta (24/12), depois do temporal; no Vale, a EDP disse ter religado mais de 90% dos clientes atingidos na quarta em São José dos Campos e Jacareí. Reservatórios do Sudeste e Centro-Oeste em 61,4% (23/12), estáveis em 7 dias.",
-      "resumo": "Os temporais da onda de calor seguem derrubando árvores e a rede elétrica: na quinta, o vento e o granizo deixaram 103 mil imóveis sem luz na área da Enel e pararam trechos de duas linhas de trem na zona leste da capital; na quarta, o temporal já tinha deixado bairros de São José dos Campos e Jacareí sem energia. As hidrelétricas seguem cheias e não há risco de racionamento; o risco é de quedas locais nos temporais.",
+      "valor": "A Enel chegou a 157 mil imóveis sem luz na Grande SP na véspera de Natal e ainda tinha cerca de 40 mil sem energia às 11h25 de sexta (25/12); no Vale, a EDP diz ter religado 95% dos atingidos em São José dos Campos. Reservatórios do Sudeste e Centro-Oeste em 61,4% (24/12), estáveis em 7 dias.",
+      "resumo": "Os temporais da onda de calor seguem derrubando árvores e a rede elétrica: na quinta, o vento e o granizo deixaram até 157 mil imóveis sem luz na área da Enel e pararam trechos de duas linhas de trem; em São José dos Campos, alguns bairros ficaram até três dias sem energia depois do temporal de quarta. As hidrelétricas seguem cheias e não há risco de racionamento; o risco é de quedas locais nos temporais.",
       "casa": "Lanterna, carregador portátil carregado e geladeira fechada ao máximo se a luz cair; quem usa remédio que vai na geladeira, como insulina, deve ter uma caixa térmica e gelo à mão.",
       "atualizado": "2026-12-25",
       "eventos": [
+        {
+          "data": "2026-12-25",
+          "titulo": "157 mil imóveis ficam sem energia em SP na véspera de Natal; Enel diz ter religado 90%, com cerca de 40 mil ainda sem luz às 11h25",
+          "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/25/video-157-mil-imoveis-ficam-sem-energia-em-sp-e-familias-fazem-ceia-de-natal-a-luz-de-velas-e-celulares.ghtml",
+          "fonte": "g1 SP (cita a Enel)",
+          "tipo": "imprensa",
+          "novo": true
+        },
+        {
+          "data": "2026-12-25",
+          "titulo": "Moradores de São José dos Campos ficam até três dias sem luz; EDP diz ter religado 95% dos clientes afetados",
+          "url": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/25/moradores-de-sao-jose-dos-campos-ficam-ate-tres-dias-sem-luz-e-alimentos-do-natal-estragam-a-gente-perdeu-todas-as-carnes.ghtml",
+          "fonte": "g1 Vale do Paraíba (cita a EDP)",
+          "tipo": "imprensa",
+          "novo": true
+        },
         {
           "data": "2026-12-24",
           "titulo": "Defesa Civil emite alerta severo para chuva forte e granizo na capital; Enel com 103 mil imóveis sem luz e trechos das linhas 12-Safira e 13-Jade parados pelo vento",
           "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/24/defesa-civil-emite-alerta-severo-para-chuva-forte-e-risco-de-granizo-apos-sp-bater-recorde-de-calor-pelo-3o-dia-seguido.ghtml",
           "fonte": "g1 SP",
           "tipo": "imprensa",
-          "novo": true
+          "novo": false
         },
         {
           "data": "2026-12-24",
@@ -4673,22 +4689,6 @@
           "titulo": "Chuva coloca cidade de SP em estado de atenção para alagamentos; Defesa Civil emite alerta severo",
           "url": "https://www.estadao.com.br/sao-paulo/chuva-sp-estado-atencao-alagamentos-14-12-2026-npr/",
           "fonte": "Estadão",
-          "tipo": "imprensa",
-          "novo": false
-        },
-        {
-          "data": "2026-12-12",
-          "titulo": "Inmet: aviso laranja de tempestade na capital, com risco de corte de energia",
-          "url": "https://apiprevmet3.inmet.gov.br/aviso/getByID/56675",
-          "fonte": "Inmet",
-          "tipo": "oficial",
-          "novo": false
-        },
-        {
-          "data": "2026-12-09",
-          "titulo": "Estado de São Paulo registra enchentes e alagamentos com chuvas fortes",
-          "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/sao-paulo-registra-enchentes-e-alagamentos-com-chuvas-fortes-hoje",
-          "fonte": "Agência Brasil",
           "tipo": "imprensa",
           "novo": false
         }
