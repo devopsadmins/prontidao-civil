@@ -1,6 +1,6 @@
 {
   "atualizado": "2026-12-27",
-  "hora": "06:03",
+  "hora": "17:32",
   "criterios": {
     "verde": "Nada novo, ou só repercussão de orientações antigas.",
     "amarelo": "Orientação nova ou ampliada (país novo, prazo maior, lei aprovada), incidente relevante de infraestrutura, ou algo que afete abastecimento ou energia no Brasil.",
@@ -415,8 +415,8 @@
       "data": "2026-12-27",
       "nivel": "vermelho",
       "intensidade": "leve",
-      "motivo": "O nível segue vermelho, em intensidade leve. Segue valendo até segunda (28/12) o aviso vermelho de onda de calor do Inmet, de grande perigo, o nível mais alto da sua escala, para todo o Vale do Paraíba, o Litoral Norte e a capital, com temperatura 5 °C acima da média e risco à saúde. No sábado (26/12), quatro cidades do Vale bateram o recorde de calor do ano, com 38,6 °C em Cachoeira Paulista e 37,5 °C em Taubaté, e a capital teve o dia mais quente do ano, com 37,2 °C em Interlagos. A Defesa Civil de SP diz que a onda de calor segue em todo o estado até quinta (31/12) e que a frente fria pode trazer temporais com raios, granizo e rajadas de até 75 km/h neste domingo e na segunda. O Inmet mantém aviso amarelo de tempestade hoje no Vale e na capital, e na capital também na segunda. Não há alerta do Cemaden no Vale nem na capital.",
-      "brasil": "O aviso vermelho de onda de calor do Inmet, de grande perigo, segue valendo até segunda (28/12) em 2.257 cidades, entre elas todo o Vale do Paraíba, o Litoral Norte e a capital, com temperatura 5 °C acima da média e risco à saúde. No sábado (26/12), a capital teve o dia mais quente do ano, com 37,2 °C às 15h em Interlagos, segundo o Inmet; a máxima histórica segue sendo 37,8 °C, de 2014. No Vale, quatro cidades bateram o recorde de calor do ano no sábado: Cachoeira Paulista com 38,6 °C às 16h, Taubaté com 37,5 °C, São Luiz do Paraitinga com 34,8 °C e Campos do Jordão com 29,9 °C. A Defesa Civil de SP mantém o alerta de calor até quinta (31/12), com máximas de pelo menos 35 °C e até 42 °C em pontos do oeste e do noroeste paulista, e diz que algumas regiões seguem em emergência pelo calor; a frente fria pode trazer temporais com raios, granizo e rajadas de até 75 km/h neste domingo e na segunda, com risco de queda de árvores e falta de luz, e nos outros dias pancadas de verão no fim da tarde. O Inmet mantém aviso amarelo de tempestade hoje no Vale e na capital e, na capital, também na segunda, com até 50 mm no dia, ventos de 40 a 60 km/h e granizo. A Sabesp segue pedindo economia de água, porque o calor elevou muito o consumo, e reforçou os caminhões-pipa nas áreas mais críticas. O Cemaden não tem alerta em vigor no estado de São Paulo. Pelo InfoDengue da semana 50, Ubatuba está no nível 3 de 4 de dengue. Os reservatórios das hidrelétricas do Sudeste estão em 61,3%, e a bandeira da conta de luz segue verde em janeiro. O Pix funciona normalmente. A Defesa Civil orienta beber água mesmo sem sede, evitar o sol e atividade física nos horários mais quentes, cuidar de crianças, idosos, pessoas com doença crônica e animais, nunca deixar ninguém em carro fechado, procurar abrigo em local fechado e ficar longe de árvores no temporal e ativar os alertas gratuitos pelo SMS 40199 com o CEP; emergência pelo 199 ou pelos Bombeiros no 193.",
+      "motivo": "O nível segue vermelho, em intensidade leve. O Inmet estendeu até terça (29/12) o aviso vermelho de onda de calor, de grande perigo, o nível mais alto da sua escala, para todo o Vale do Paraíba, o Litoral Norte e a capital, com temperatura 5 °C acima da média e risco à saúde. No sábado (26/12), quatro cidades do Vale bateram o recorde de calor do ano, com 38,6 °C em Cachoeira Paulista, e a capital teve o dia mais quente do ano, com 37,2 °C em Interlagos. Neste domingo, a Defesa Civil de SP mandou alertas severos de temporal para Caçapava e São José dos Campos e para Guaratinguetá, Roseira e Taubaté; em Caçapava a chuva derrubou quatro árvores, uma delas sobre a rede elétrica, e alagou três pontos. A Defesa Civil diz que o calor segue até quinta (31/12) e que a frente fria ainda pode trazer temporais com granizo e rajadas de até 75 km/h na segunda. Não há alerta do Cemaden no Vale nem na capital.",
+      "brasil": "O Inmet renovou neste domingo o aviso vermelho de onda de calor, de grande perigo, que agora vale até terça (29/12) em todo o Vale do Paraíba, o Litoral Norte e a capital, com temperatura 5 °C acima da média e risco à saúde. No sábado (26/12), a capital teve o dia mais quente do ano, com 37,2 °C às 15h em Interlagos, segundo o Inmet; a máxima histórica segue sendo 37,8 °C, de 2014. No Vale, quatro cidades bateram o recorde de calor do ano no sábado: Cachoeira Paulista com 38,6 °C às 16h, Taubaté com 37,5 °C, São Luiz do Paraitinga com 34,8 °C e Campos do Jordão com 29,9 °C. A Defesa Civil de SP mantém o alerta de calor até quinta (31/12), com máximas de pelo menos 35 °C e até 42 °C em pontos do oeste e do noroeste paulista, e diz que algumas regiões seguem em emergência pelo calor; a frente fria pode trazer temporais com raios, granizo e rajadas de até 75 km/h neste domingo e na segunda, com risco de queda de árvores e falta de luz, e nos outros dias pancadas de verão no fim da tarde. O Inmet tem aviso amarelo de tempestade hoje no Vale e na capital, com até 50 mm no dia, ventos de 40 a 60 km/h e granizo. Na tarde deste domingo, a Defesa Civil de SP mandou alertas severos de temporal com raios, vento e chance de granizo para Caçapava e São José dos Campos, às 13h56, e para Guaratinguetá, Roseira e Taubaté, às 14h56. Em Caçapava, a prefeitura contou sete ocorrências: quatro árvores caídas, uma delas sobre a rede elétrica, e três pontos de alagamento, um deles na Vila Menino Jesus. A Sabesp segue pedindo economia de água, porque o calor elevou muito o consumo, e reforçou os caminhões-pipa nas áreas mais críticas. O Cemaden não tem alerta em vigor no estado de São Paulo. Pelo InfoDengue da semana 50, Ubatuba está no nível 3 de 4 de dengue. Os reservatórios das hidrelétricas do Sudeste estão em 61,3%, e a bandeira da conta de luz segue verde em janeiro. O Pix funciona normalmente. A Defesa Civil orienta beber água mesmo sem sede, evitar o sol e atividade física nos horários mais quentes, cuidar de crianças, idosos, pessoas com doença crônica e animais, nunca deixar ninguém em carro fechado, procurar abrigo em local fechado e ficar longe de árvores no temporal e ativar os alertas gratuitos pelo SMS 40199 com o CEP; emergência pelo 199 ou pelos Bombeiros no 193.",
       "guerra": "alta",
       "ciber": "alta"
     }
@@ -4485,24 +4485,24 @@
       "pergunta": "Dengue, chikungunya e surtos no Vale e no mundo",
       "nivel": "amarelo",
       "valor": "Ubatuba está no nível 3 de 4 de dengue na semana 50 (93 casos estimados, 95,5 por 100 mil habitantes). Jacareí desceu para o nível 2, São José dos Campos e Taubaté estão no nível 2, e a capital caiu para o nível 1.",
-      "resumo": "Pelo InfoDengue, Ubatuba, no Litoral Norte, tem transmissão sustentada de dengue, sem epidemia declarada na região; Jacareí e a capital saíram do nível 3. O aviso vermelho de onda de calor do Inmet, até 28/12, traz risco à saúde, a Defesa Civil de SP diz que o calor deve seguir até 31/12, e a véspera de Natal teve o dia mais quente do ano em cinco cidades da região e na capital. O calor e a chuva do El Niño favorecem o mosquito, e a água parada depois dos temporais aumenta os criadouros.",
+      "resumo": "Pelo InfoDengue, Ubatuba, no Litoral Norte, tem transmissão sustentada de dengue, sem epidemia declarada na região; Jacareí e a capital saíram do nível 3. O aviso vermelho de onda de calor do Inmet, estendido até 29/12, traz risco à saúde, a Defesa Civil de SP diz que o calor deve seguir até 31/12, e a véspera de Natal teve o dia mais quente do ano em cinco cidades da região e na capital. O calor e a chuva do El Niño favorecem o mosquito, e a água parada depois dos temporais aumenta os criadouros.",
       "casa": "Água sempre à mão, soro de reidratação oral, repelente e uma volta semanal pela casa para tirar água parada de pratos de vaso, calhas e baldes.",
       "atualizado": "2026-12-27",
       "eventos": [
+        {
+          "data": "2026-12-27",
+          "titulo": "Inmet renova o aviso vermelho (grande perigo) de onda de calor no Vale do Paraíba, no Litoral Norte e na capital até terça (29/12), com risco à saúde",
+          "url": "https://apiprevmet3.inmet.gov.br/aviso/getByID/56876",
+          "fonte": "Inmet",
+          "tipo": "oficial",
+          "novo": true
+        },
         {
           "data": "2026-12-24",
           "titulo": "Véspera de Natal tem recorde de calor em cinco cidades do Vale do Paraíba e região (Inmet): 37,7 °C em Cachoeira Paulista e 36,2 °C em Taubaté",
           "url": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/24/vespera-de-natal-tem-recorde-de-calor-em-cinco-cidades-do-vale-do-paraiba-e-regiao-veja-temperaturas.ghtml",
           "fonte": "g1 Vale do Paraíba (dados do Inmet)",
           "tipo": "imprensa",
-          "novo": true
-        },
-        {
-          "data": "2026-12-23",
-          "titulo": "Inmet: aviso vermelho (grande perigo) de onda de calor no Vale do Paraíba e na capital até 28/12, com risco à saúde",
-          "url": "https://apiprevmet3.inmet.gov.br/aviso/getByID/56826",
-          "fonte": "Inmet",
-          "tipo": "oficial",
           "novo": false
         },
         {
@@ -4604,11 +4604,27 @@
       "nome": "Deslizamento e cheia",
       "pergunta": "Alertas do Cemaden e o rio Paraíba do Sul",
       "nivel": "amarelo",
-      "valor": "O Cemaden não tem alerta em vigor no estado de São Paulo, nem no Vale, no Litoral Norte ou na capital. O Inmet mantém aviso amarelo de tempestade hoje (27/12) no Vale e na capital, e na capital também na segunda (28/12).",
-      "resumo": "Sem alerta do Cemaden em SP nesta manhã. O indicador segue amarelo pelos avisos de tempestade do Inmet: a Defesa Civil de SP diz que a frente fria pode trazer temporais com raios, granizo e rajadas de até 75 km/h neste domingo e na segunda.",
+      "valor": "O Cemaden não tem alerta em vigor no estado de São Paulo, nem no Vale, no Litoral Norte ou na capital. O Inmet tem aviso amarelo de tempestade hoje (27/12) no Vale e na capital, e a Defesa Civil de SP mandou alertas severos de temporal à tarde para cinco cidades do Vale.",
+      "resumo": "Sem alerta do Cemaden em SP. O indicador segue amarelo pelos temporais: neste domingo a Defesa Civil de SP alertou Caçapava, São José dos Campos, Guaratinguetá, Roseira e Taubaté, e Caçapava teve quatro árvores caídas e três pontos de alagamento. A Defesa Civil diz que a frente fria ainda pode trazer temporais com granizo e rajadas de até 75 km/h na segunda.",
       "casa": "Quem mora em encosta ou beira de córrego: mochila pronta, alerta por SMS ativo (CEP para 40199) e sair ao primeiro sinal de risco.",
       "atualizado": "2026-12-27",
       "eventos": [
+        {
+          "data": "2026-12-27",
+          "titulo": "Chuva forte causa sete ocorrências em Caçapava: quatro árvores caídas, uma sobre a rede elétrica, e três pontos de alagamento (balanço da prefeitura)",
+          "url": "https://sampi.net.br/ovale/noticias/3027863/vale-do-paraiba/2026/12/chuva-forte-causa-sete-ocorrencias-e-derruba-arvores-em-cacapava",
+          "fonte": "OVALE (cita a Prefeitura de Caçapava)",
+          "tipo": "imprensa",
+          "novo": true
+        },
+        {
+          "data": "2026-12-27",
+          "titulo": "Defesa Civil de SP emite alerta severo de temporal com raios, vento e chance de granizo para Guaratinguetá, Roseira e Taubaté às 14h56, depois de Caçapava e São José dos Campos às 13h56",
+          "url": "https://sampi.net.br/ovale/noticias/3027859/vale-do-paraiba/2026/12/alerta-severo-temporal-com-raios-atinge-guara-roseira-e-taubate",
+          "fonte": "OVALE (cita a Defesa Civil de SP)",
+          "tipo": "imprensa",
+          "novo": true
+        },
         {
           "data": "2026-12-27",
           "titulo": "Inmet: aviso amarelo de tempestade hoje no Vale e na capital, com até 50 mm no dia, ventos de 40 a 60 km/h e granizo",
@@ -4696,7 +4712,7 @@
       "nome": "Energia",
       "pergunta": "Reservatórios, bandeira tarifária e apagões",
       "nivel": "amarelo",
-      "valor": "A falta de luz do Natal foi quase toda resolvida, mas a Defesa Civil avisa que os temporais deste domingo e da segunda podem derrubar árvores e cortar a energia. Reservatórios do Sudeste e Centro-Oeste em 61,3% (25/12), estáveis em 7 dias.",
+      "valor": "A falta de luz do Natal foi quase toda resolvida, mas os temporais voltaram: neste domingo uma árvore caiu sobre a rede elétrica em Caçapava, e a Defesa Civil avisa que a segunda também pode ter temporal. Reservatórios do Sudeste e Centro-Oeste em 61,3% (26/12), estáveis em 7 dias.",
       "resumo": "O indicador segue amarelo pelo risco de novas quedas de energia com os temporais previstos para domingo e segunda no Vale e na capital, depois de um Natal com até 157 mil imóveis sem luz na Grande SP e bairros de São José dos Campos até três dias sem energia. Os reservatórios estão estáveis e a bandeira de janeiro é verde.",
       "casa": "Lanterna, carregador portátil carregado e geladeira fechada ao máximo se a luz cair; quem usa remédio que vai na geladeira, como insulina, deve ter uma caixa térmica e gelo à mão.",
       "atualizado": "2026-12-27",
