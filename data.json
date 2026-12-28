@@ -1,6 +1,6 @@
 {
-  "atualizado": "2026-12-27",
-  "hora": "17:32",
+  "atualizado": "2026-12-28",
+  "hora": "06:03",
   "criterios": {
     "verde": "Nada novo, ou só repercussão de orientações antigas.",
     "amarelo": "Orientação nova ou ampliada (país novo, prazo maior, lei aprovada), incidente relevante de infraestrutura, ou algo que afete abastecimento ou energia no Brasil.",
@@ -419,6 +419,15 @@
       "brasil": "O Inmet renovou neste domingo o aviso vermelho de onda de calor, de grande perigo, que agora vale até terça (29/12) em todo o Vale do Paraíba, o Litoral Norte e a capital, com temperatura 5 °C acima da média e risco à saúde. No sábado (26/12), a capital teve o dia mais quente do ano, com 37,2 °C às 15h em Interlagos, segundo o Inmet; a máxima histórica segue sendo 37,8 °C, de 2014. No Vale, quatro cidades bateram o recorde de calor do ano no sábado: Cachoeira Paulista com 38,6 °C às 16h, Taubaté com 37,5 °C, São Luiz do Paraitinga com 34,8 °C e Campos do Jordão com 29,9 °C. A Defesa Civil de SP mantém o alerta de calor até quinta (31/12), com máximas de pelo menos 35 °C e até 42 °C em pontos do oeste e do noroeste paulista, e diz que algumas regiões seguem em emergência pelo calor; a frente fria pode trazer temporais com raios, granizo e rajadas de até 75 km/h neste domingo e na segunda, com risco de queda de árvores e falta de luz, e nos outros dias pancadas de verão no fim da tarde. O Inmet tem aviso amarelo de tempestade hoje no Vale e na capital, com até 50 mm no dia, ventos de 40 a 60 km/h e granizo. Na tarde deste domingo, a Defesa Civil de SP mandou alertas severos de temporal com raios, vento e chance de granizo para Caçapava e São José dos Campos, às 13h56, e para Guaratinguetá, Roseira e Taubaté, às 14h56. Em Caçapava, a prefeitura contou sete ocorrências: quatro árvores caídas, uma delas sobre a rede elétrica, e três pontos de alagamento, um deles na Vila Menino Jesus. A Sabesp segue pedindo economia de água, porque o calor elevou muito o consumo, e reforçou os caminhões-pipa nas áreas mais críticas. O Cemaden não tem alerta em vigor no estado de São Paulo. Pelo InfoDengue da semana 50, Ubatuba está no nível 3 de 4 de dengue. Os reservatórios das hidrelétricas do Sudeste estão em 61,3%, e a bandeira da conta de luz segue verde em janeiro. O Pix funciona normalmente. A Defesa Civil orienta beber água mesmo sem sede, evitar o sol e atividade física nos horários mais quentes, cuidar de crianças, idosos, pessoas com doença crônica e animais, nunca deixar ninguém em carro fechado, procurar abrigo em local fechado e ficar longe de árvores no temporal e ativar os alertas gratuitos pelo SMS 40199 com o CEP; emergência pelo 199 ou pelos Bombeiros no 193.",
       "guerra": "alta",
       "ciber": "alta"
+    },
+    {
+      "data": "2026-12-28",
+      "nivel": "vermelho",
+      "intensidade": "leve",
+      "motivo": "O nível segue vermelho, em intensidade leve. O aviso vermelho de onda de calor do Inmet, de grande perigo, o nível mais alto da sua escala, vale até terça (29/12) em todo o Vale do Paraíba, no Litoral Norte e na capital, com temperatura 5 °C acima da média e risco à saúde, e a Defesa Civil de SP diz que o calor segue até quinta (31/12). Na noite de domingo (27/12), a Defesa Civil mandou alerta severo de chuva forte para a zona norte da capital às 19h21; choveu 71 mm em duas horas na zona norte, o equivalente a 12 dias de chuva, e na Brasilândia três pessoas foram arrastadas pela enxurrada, uma delas encontrada em parada cardiorrespiratória sob um carro. Para esta segunda, o Inmet não tem aviso de tempestade para o Vale nem para a capital, mas a Defesa Civil ainda prevê pancadas fortes no fim da tarde. Não há alerta do Cemaden em SP. Fora do país, os EUA atacaram alvos militares em Havana, Cuba, sem efeito conhecido no Brasil.",
+      "brasil": "O Inmet mantém até terça (29/12) o aviso vermelho de onda de calor, de grande perigo, em todo o Vale do Paraíba, o Litoral Norte e a capital, com temperatura 5 °C acima da média e risco à saúde; para esta segunda não há aviso de tempestade do Inmet no Vale nem na capital. A Defesa Civil de SP mantém o alerta de calor até quinta (31/12), com máximas de pelo menos 35 °C e até 42 °C no oeste e no noroeste paulista, e diz que algumas regiões do interior estão em emergência pelo calor; nos próximos dias seguem as pancadas de verão no fim da tarde, que podem vir fortes, com raios, granizo e queda de árvores. Na capital, o CGE pôs as zonas norte e oeste, o centro e a Marginal Tietê em estado de atenção para alagamentos às 18h50 de domingo (27/12), e a Defesa Civil mandou alerta severo para a zona norte às 19h21. Entre 19h e 21h, a zona norte teve 71 mm de chuva, o equivalente a 12 dias, e o CGE chegou a seis pontos de alagamento intransitáveis, entre eles a Avenida Ordem e Progresso, na Casa Verde, e a Marquês de São Vicente, na Lapa. Na Rua Cláudio Ghirelli, na Brasilândia, três pessoas foram arrastadas pela enxurrada: uma ficou presa sob um carro e foi encontrada em parada cardiorrespiratória, e as outras duas foram levadas ao hospital pelo Samu. A Defesa Civil do estado mandou 84 alertas para celulares no domingo até as 21h. No Vale, a Defesa Civil alertou no domingo cinco cidades para temporal, e Caçapava teve quatro árvores caídas e três pontos de alagamento. A Defesa Civil também alerta para o risco de nadar em represas, córregos e piscinões no calor. O Cemaden não tem alerta em vigor no estado de São Paulo. Pelo InfoDengue da semana 50, Ubatuba está no nível 3 de 4 de dengue. Os reservatórios das hidrelétricas do Sudeste estão em 61,3%, e a bandeira da conta de luz segue verde em janeiro. O Pix funciona normalmente. A Defesa Civil orienta beber água mesmo sem sede, evitar o sol e atividade física nos horários mais quentes, cuidar de crianças, idosos, pessoas com doença crônica e animais, nunca atravessar rua alagada nem entrar em água de enxurrada, ficar longe de árvores no temporal e ativar os alertas gratuitos pelo SMS 40199 com o CEP; emergência pelo 199 ou pelos Bombeiros no 193.",
+      "guerra": "alta",
+      "ciber": "alta"
     }
   ],
   "locais": [
@@ -780,7 +789,7 @@
     "Reino Unido: só repercussão do Be Ready (vendas de enlatados e água em alta) e um relatório dos Lordes pedindo prontidão para guerra em 1.000 dias.",
     "EUA (FEMA, Ready.gov, FORTRESS): nada novo.",
     "Cabos submarinos e gasodutos: nenhum incidente grande novo encontrado.",
-    "Índia x Paquistão e EUA x Venezuela: nenhum fato militar novo.",
+    "Índia x Paquistão e EUA x Venezuela: nenhum fato militar novo. Fora dos conflitos acompanhados, Trump disse que os EUA atacaram uma instalação militar e um estaleiro naval em Havana, Cuba, nesta segunda (28/12), e ameaçou novo ataque; Cuba não tinha respondido até a manhã (Al Jazeera).",
     "Brasil: nenhum reajuste confirmado da Petrobras, apagão ou racionamento; o \"apagão mundial de 17/11\" não aconteceu; a orientação de kit de 72 horas da Defesa Civil Nacional não mudou.",
     "El Niño: o próximo Painel El Niño sai no fim de novembro; a próxima NOAA, em 10/12."
   ],
@@ -4485,9 +4494,9 @@
       "pergunta": "Dengue, chikungunya e surtos no Vale e no mundo",
       "nivel": "amarelo",
       "valor": "Ubatuba está no nível 3 de 4 de dengue na semana 50 (93 casos estimados, 95,5 por 100 mil habitantes). Jacareí desceu para o nível 2, São José dos Campos e Taubaté estão no nível 2, e a capital caiu para o nível 1.",
-      "resumo": "Pelo InfoDengue, Ubatuba, no Litoral Norte, tem transmissão sustentada de dengue, sem epidemia declarada na região; Jacareí e a capital saíram do nível 3. O aviso vermelho de onda de calor do Inmet, estendido até 29/12, traz risco à saúde, a Defesa Civil de SP diz que o calor deve seguir até 31/12, e a véspera de Natal teve o dia mais quente do ano em cinco cidades da região e na capital. O calor e a chuva do El Niño favorecem o mosquito, e a água parada depois dos temporais aumenta os criadouros.",
+      "resumo": "Pelo InfoDengue, Ubatuba, no Litoral Norte, tem transmissão sustentada de dengue, sem epidemia declarada na região; Jacareí e a capital saíram do nível 3. O aviso vermelho de onda de calor do Inmet, que vale até terça (29/12), traz risco à saúde, e a Defesa Civil de SP diz que o calor deve seguir até quinta (31/12). O calor e a chuva do El Niño favorecem o mosquito, e a água parada depois dos temporais aumenta os criadouros.",
       "casa": "Água sempre à mão, soro de reidratação oral, repelente e uma volta semanal pela casa para tirar água parada de pratos de vaso, calhas e baldes.",
-      "atualizado": "2026-12-27",
+      "atualizado": "2026-12-28",
       "eventos": [
         {
           "data": "2026-12-27",
@@ -4495,7 +4504,7 @@
           "url": "https://apiprevmet3.inmet.gov.br/aviso/getByID/56876",
           "fonte": "Inmet",
           "tipo": "oficial",
-          "novo": true
+          "novo": false
         },
         {
           "data": "2026-12-24",
@@ -4571,7 +4580,7 @@
       "valor": "Sem falta nos postos nem greve convocada. Isenção federal sobre gasolina e etanol vale até 31/12. Ormuz segue fechado e dois navios de gás foram atacados na região na terça (22/12).",
       "resumo": "Não há notícia de falta de combustível nos postos do Vale nem de greve de caminhoneiros ou petroleiros marcada. Os novos ataques a navios em Ormuz mantêm o risco no preço do diesel. A isenção de PIS, Cofins e Cide na gasolina e no etanol segura o preço na bomba até 31 de dezembro.",
       "casa": "Manter o tanque acima da metade enquanto Ormuz estiver fechado.",
-      "atualizado": "2026-12-27",
+      "atualizado": "2026-12-28",
       "eventos": [
         {
           "data": "2026-12-10",
@@ -4604,18 +4613,34 @@
       "nome": "Deslizamento e cheia",
       "pergunta": "Alertas do Cemaden e o rio Paraíba do Sul",
       "nivel": "amarelo",
-      "valor": "O Cemaden não tem alerta em vigor no estado de São Paulo, nem no Vale, no Litoral Norte ou na capital. O Inmet tem aviso amarelo de tempestade hoje (27/12) no Vale e na capital, e a Defesa Civil de SP mandou alertas severos de temporal à tarde para cinco cidades do Vale.",
-      "resumo": "Sem alerta do Cemaden em SP. O indicador segue amarelo pelos temporais: neste domingo a Defesa Civil de SP alertou Caçapava, São José dos Campos, Guaratinguetá, Roseira e Taubaté, e Caçapava teve quatro árvores caídas e três pontos de alagamento. A Defesa Civil diz que a frente fria ainda pode trazer temporais com granizo e rajadas de até 75 km/h na segunda.",
-      "casa": "Quem mora em encosta ou beira de córrego: mochila pronta, alerta por SMS ativo (CEP para 40199) e sair ao primeiro sinal de risco.",
-      "atualizado": "2026-12-27",
+      "valor": "O Cemaden não tem alerta em vigor no estado de São Paulo, nem no Vale, no Litoral Norte ou na capital. No domingo (27/12), a zona norte da capital teve 71 mm de chuva em duas horas e alerta severo da Defesa Civil; nesta segunda não há aviso de tempestade do Inmet para o Vale nem para a capital.",
+      "resumo": "Sem alerta do Cemaden em SP. O indicador segue amarelo pelos temporais: no domingo a Defesa Civil alertou cinco cidades do Vale à tarde e a zona norte da capital à noite, onde três pessoas foram arrastadas por enxurrada na Brasilândia. A Defesa Civil prevê novas pancadas fortes no fim da tarde nos próximos dias, com o calor.",
+      "casa": "Nunca atravessar rua alagada a pé ou de carro; quem mora em encosta ou beira de córrego deve ter mochila pronta, alerta por SMS ativo (CEP para 40199) e sair ao primeiro sinal de risco.",
+      "atualizado": "2026-12-28",
       "eventos": [
+        {
+          "data": "2026-12-27",
+          "titulo": "Chuva provoca pontos de alagamento intransitáveis em SP; Defesa Civil emite alerta severo para a zona norte às 19h21",
+          "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/27/defesa-civil-emite-alerta-severo-para-chuva-forte-em-sp-ha-risco-de-granizo-alagamentos-e-ventania.ghtml",
+          "fonte": "g1 SP (cita a Defesa Civil, o CGE e a CET)",
+          "tipo": "imprensa",
+          "novo": true
+        },
+        {
+          "data": "2026-12-28",
+          "titulo": "Em 2 horas, chove o equivalente a 12 dias na zona norte de SP (71 mm); três pessoas são levadas por enxurrada na Brasilândia, uma encontrada em parada cardiorrespiratória",
+          "url": "https://noticias.r7.com/sao-paulo/em-2-horas-chove-o-equivalente-a-12-dias-em-sp-tres-pessoas-sao-levadas-por-enxurrada-28122026/",
+          "fonte": "R7 (cita a Defesa Civil e o CGE)",
+          "tipo": "imprensa",
+          "novo": true
+        },
         {
           "data": "2026-12-27",
           "titulo": "Chuva forte causa sete ocorrências em Caçapava: quatro árvores caídas, uma sobre a rede elétrica, e três pontos de alagamento (balanço da prefeitura)",
           "url": "https://sampi.net.br/ovale/noticias/3027863/vale-do-paraiba/2026/12/chuva-forte-causa-sete-ocorrencias-e-derruba-arvores-em-cacapava",
           "fonte": "OVALE (cita a Prefeitura de Caçapava)",
           "tipo": "imprensa",
-          "novo": true
+          "novo": false
         },
         {
           "data": "2026-12-27",
@@ -4623,7 +4648,7 @@
           "url": "https://sampi.net.br/ovale/noticias/3027859/vale-do-paraiba/2026/12/alerta-severo-temporal-com-raios-atinge-guara-roseira-e-taubate",
           "fonte": "OVALE (cita a Defesa Civil de SP)",
           "tipo": "imprensa",
-          "novo": true
+          "novo": false
         },
         {
           "data": "2026-12-27",
@@ -4631,7 +4656,7 @@
           "url": "https://apiprevmet3.inmet.gov.br/aviso/getByID/56864",
           "fonte": "Inmet",
           "tipo": "oficial",
-          "novo": true
+          "novo": false
         },
         {
           "data": "2026-12-27",
@@ -4639,7 +4664,7 @@
           "url": "https://g1.globo.com/sp/vale-do-paraiba-regiao/verao/noticia/2026/12/27/apos-recordes-de-ate-386c-defesa-civil-alerta-para-calor-intenso-e-risco-de-temporais-no-vale-do-paraiba.ghtml",
           "fonte": "g1 Vale do Paraíba (cita a Defesa Civil de SP)",
           "tipo": "imprensa",
-          "novo": true
+          "novo": false
         },
         {
           "data": "2026-12-26",
@@ -4712,10 +4737,10 @@
       "nome": "Energia",
       "pergunta": "Reservatórios, bandeira tarifária e apagões",
       "nivel": "amarelo",
-      "valor": "A falta de luz do Natal foi quase toda resolvida, mas os temporais voltaram: neste domingo uma árvore caiu sobre a rede elétrica em Caçapava, e a Defesa Civil avisa que a segunda também pode ter temporal. Reservatórios do Sudeste e Centro-Oeste em 61,3% (26/12), estáveis em 7 dias.",
-      "resumo": "O indicador segue amarelo pelo risco de novas quedas de energia com os temporais previstos para domingo e segunda no Vale e na capital, depois de um Natal com até 157 mil imóveis sem luz na Grande SP e bairros de São José dos Campos até três dias sem energia. Os reservatórios estão estáveis e a bandeira de janeiro é verde.",
+      "valor": "A falta de luz do Natal foi resolvida, mas os temporais de fim de tarde seguem previstos com o calor, e no domingo uma árvore caiu sobre a rede elétrica em Caçapava. Reservatórios do Sudeste e Centro-Oeste em 61,3% (26/12), estáveis em 7 dias.",
+      "resumo": "O indicador segue amarelo pelo risco de novas quedas de energia com os temporais de fim de tarde previstos para os próximos dias no Vale e na capital, depois de um Natal com até 157 mil imóveis sem luz na Grande SP e bairros de São José dos Campos até três dias sem energia. Os reservatórios estão estáveis e a bandeira de janeiro é verde.",
       "casa": "Lanterna, carregador portátil carregado e geladeira fechada ao máximo se a luz cair; quem usa remédio que vai na geladeira, como insulina, deve ter uma caixa térmica e gelo à mão.",
-      "atualizado": "2026-12-27",
+      "atualizado": "2026-12-28",
       "eventos": [
         {
           "data": "2026-12-25",
@@ -4723,7 +4748,7 @@
           "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/25/video-157-mil-imoveis-ficam-sem-energia-em-sp-e-familias-fazem-ceia-de-natal-a-luz-de-velas-e-celulares.ghtml",
           "fonte": "g1 SP (cita a Enel)",
           "tipo": "imprensa",
-          "novo": true
+          "novo": false
         },
         {
           "data": "2026-12-25",
@@ -4731,7 +4756,7 @@
           "url": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/25/moradores-de-sao-jose-dos-campos-ficam-ate-tres-dias-sem-luz-e-alimentos-do-natal-estragam-a-gente-perdeu-todas-as-carnes.ghtml",
           "fonte": "g1 Vale do Paraíba (cita a EDP)",
           "tipo": "imprensa",
-          "novo": true
+          "novo": false
         },
         {
           "data": "2026-12-24",
@@ -4796,10 +4821,10 @@
       "nome": "Clima espacial e nuclear",
       "pergunta": "Tempestade solar e usinas em zona de guerra",
       "nivel": "verde",
-      "valor": "Índice Kp máximo de 2,3 nas últimas 24 horas, sem tempestade geomagnética (a forte começa em 7).",
+      "valor": "Índice Kp máximo de 2,0 nas últimas 24 horas, sem tempestade geomagnética (a forte começa em 7).",
       "resumo": "O campo magnético da Terra está calmo, sem efeito em GPS, rádio ou rede elétrica. Nenhuma notícia nova de incidente na usina de Zaporizhzhia, na Ucrânia, nem no centro nuclear de Sarov, na Rússia, depois do acidente de 03/12.",
       "casa": "Nada a fazer além do kit de sempre.",
-      "atualizado": "2026-12-27",
+      "atualizado": "2026-12-28",
       "eventos": [
         {
           "data": "2026-12-04",
@@ -4832,7 +4857,7 @@
       "valor": "Pix e bancos funcionando; dados cadastrais de 471 mil chaves Pix da Neon expostos, sem efeito no dinheiro; sem ataques coordenados em SP.",
       "resumo": "Não há notícia de Pix ou bancos fora do ar. O Banco Central informou na terça (22/12) que nome, CPF, dados da conta e chave Pix de 471.843 clientes da Neon Pagamentos ficaram expostos de agosto a novembro, sem saldos, senhas ou extratos; é o sétimo incidente do tipo em 2026. Esse tipo de vazamento costuma ser usado em golpes por telefone e mensagem. A Selic segue em 13,75% ao ano.",
       "casa": "Um pouco de dinheiro em espécie e 30 dias de remédio de uso contínuo.",
-      "atualizado": "2026-12-27",
+      "atualizado": "2026-12-28",
       "eventos": [
         {
           "data": "2026-12-23",
