@@ -1,6 +1,6 @@
 {
   "atualizado": "2026-12-29",
-  "hora": "17:33",
+  "hora": "18:14",
   "criterios": {
     "verde": "Nada novo, ou só repercussão de orientações antigas.",
     "amarelo": "Orientação nova ou ampliada (país novo, prazo maior, lei aprovada), incidente relevante de infraestrutura, ou algo que afete abastecimento ou energia no Brasil.",
@@ -798,14 +798,14 @@
     "Reino Unido: só repercussão do Be Ready (vendas de enlatados e água em alta) e um relatório dos Lordes pedindo prontidão para guerra em 1.000 dias.",
     "EUA (FEMA, Ready.gov, FORTRESS): nada novo.",
     "Cabos submarinos e gasodutos: nenhum incidente grande novo encontrado.",
-    "Índia x Paquistão e EUA x Venezuela: nenhum fato militar novo. Fora dos conflitos acompanhados, os EUA bombardearam uma instalação militar no porto de Havana em 28/12 e Cuba rompeu relações com os EUA (Al Jazeera).",
+    "Índia x Paquistão e EUA x Venezuela: nenhum fato militar novo.",
     "Brasil: nenhum reajuste confirmado da Petrobras, apagão ou racionamento; o \"apagão mundial de 17/11\" não aconteceu; a orientação de kit de 72 horas da Defesa Civil Nacional não mudou.",
     "El Niño: o próximo Painel El Niño sai no fim de novembro; a próxima NOAA, em 10/12."
   ],
   "criterios_guerra": {
     "latente": "Disputa armada conhecida, sem confronto relevante encontrado nos últimos 6 meses.",
     "elevada": "Exercícios militares de pressão, testes de mísseis, drones ou ataques pontuais, mobilização, nos últimos 6 meses.",
-    "ativa": "Combate armado entre Estados em curso."
+    "ativa": "Combate armado em curso entre Estados ou guerra civil em curso."
   },
   "regra_guerra": "A pressão de guerra não muda o nível do dia sozinha. Ela sobe o nível quando afeta energia, combustível ou abastecimento (AMARELO) ou quando cumpre um critério de VERMELHO, como ataque em larga escala a infraestrutura ou governo pedindo ação imediata.",
   "guerra": [
@@ -1559,6 +1559,324 @@
       ]
     },
     {
+      "id": "iemen",
+      "nome": "Iêmen (Arábia Saudita x houthis)",
+      "nivel": "ativa",
+      "paises": [
+        "887",
+        "682"
+      ],
+      "resumo": "A luta entre os houthis, apoiados pelo Irã, e as forças do governo do Iêmen, apoiadas pela Arábia Saudita, recomeçou em julho de 2026, depois de anos de relativa calma com a trégua de 2022. Os houthis lançam mísseis e drones contra cidades e instalações de energia sauditas. Em 29/12, a agência dos houthis disse que um ataque saudita matou ao menos 15 pessoas em Mocha, na costa do Mar Vermelho; números maiores saíram ao longo do dia, nenhum confirmado de forma independente.",
+      "impacto": "Risco para a navegação no Mar Vermelho e para o petróleo saudita, com reflexo no preço do combustível.",
+      "eventos": [
+        {
+          "data": "2026-12-29",
+          "titulo": "Houthis dizem que ataque saudita matou ao menos 15 em Mocha; sem confirmação independente",
+          "url": "https://thedefensepost.com/2026/12/29/saudi-strike-yemen-mocha/",
+          "fonte": "The Defense Post",
+          "tipo": "imprensa",
+          "novo": true
+        },
+        {
+          "data": "2026-12-26",
+          "titulo": "Destroços de míssil houthi matam duas mulheres em Riad",
+          "url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies",
+          "fonte": "Al Jazeera",
+          "tipo": "imprensa",
+          "novo": false
+        }
+      ]
+    },
+    {
+      "id": "libano",
+      "nome": "Israel x Hezbollah e Gaza",
+      "nivel": "ativa",
+      "paises": [
+        "275",
+        "422"
+      ],
+      "resumo": "Israel segue atacando o Líbano e Gaza, apesar do cessar-fogo de junho no Líbano. Em 26/12, matou o comandante militar do Hezbollah ao sul de Beirute. Em 27/12, fez uma série de ataques aéreos no leste do Líbano, e bombardeios em Gaza mataram nove palestinos, entre eles uma criança. O presidente do Líbano chamou os ataques de escalada perigosa. Nem Israel nem o Hezbollah declararam o fim do cessar-fogo.",
+      "impacto": "Pode reacender a guerra regional ligada ao Irã, com efeito no petróleo.",
+      "eventos": [
+        {
+          "data": "2026-12-27",
+          "titulo": "Israel ataca o leste do Líbano e Gaza; nove palestinos mortos",
+          "url": "https://www.abc.net.au/news/2026-12-28/israel-launches-fresh-wave-of-strikes-on-lebanon/107539456",
+          "fonte": "ABC News (Austrália)",
+          "tipo": "imprensa",
+          "novo": false
+        }
+      ]
+    },
+    {
+      "id": "sudao",
+      "nome": "Sudão (Exército x RSF)",
+      "nivel": "ativa",
+      "paises": [
+        "729"
+      ],
+      "desde": "2023-04-15",
+      "resumo": "Guerra civil desde abril de 2023 entre o Exército e as Forças de Apoio Rápido (RSF). Em 25/12, os combates chegaram a Gallabat, na fronteira com a Etiópia, e milhares de pessoas fugiram. Em 27/12, o Sudão declarou a Etiópia \"Estado agressor\", acusando o país de apoiar a RSF; a Etiópia nega. O secretário-geral da ONU alerta para o risco de uma guerra maior no Chifre da África.",
+      "impacto": "Regional: grande crise humanitária e risco de guerra entre Sudão e Etiópia.",
+      "eventos": [
+        {
+          "data": "2026-12-29",
+          "titulo": "Milhares seguem fugindo do leste do Sudão; ONU pede fim dos ataques na fronteira com a Etiópia",
+          "url": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise",
+          "fonte": "Al Jazeera",
+          "tipo": "imprensa",
+          "novo": true
+        },
+        {
+          "data": "2026-12-27",
+          "titulo": "Sudão declara a Etiópia \"Estado agressor\"",
+          "url": "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border",
+          "fonte": "Al Jazeera",
+          "tipo": "imprensa",
+          "novo": false
+        },
+        {
+          "data": "2026-12-25",
+          "titulo": "Exército do Sudão diz combater a RSF vinda da Etiópia",
+          "url": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia",
+          "fonte": "Al Jazeera",
+          "tipo": "imprensa",
+          "novo": false
+        }
+      ]
+    },
+    {
+      "id": "etiopia",
+      "nome": "Etiópia (Tigré) e Eritreia",
+      "nivel": "ativa",
+      "paises": [
+        "231",
+        "232"
+      ],
+      "desde": "2026-09-23",
+      "resumo": "Em 23/09/2026, uma aliança de grupos rebeldes que inclui a TPLF, do Tigré, lançou uma ofensiva contra o governo da Etiópia, a maior escalada desde a guerra de 2020 a 2022. O governo retomou Mekelle, a capital do Tigré, em 04/10, mas a TPLF diz que segue ativa fora da cidade. A Etiópia acusa a Eritreia de apoiar os rebeldes; a Eritreia nega. O CFR ainda trata o conflito como em curso em dezembro.",
+      "impacto": "Regional: risco de guerra entre Etiópia e Eritreia e de ligação com a guerra do Sudão.",
+      "eventos": [
+        {
+          "data": "2026-12-11",
+          "titulo": "Human Rights Watch pede investigação de possíveis crimes de guerra no Tigré",
+          "url": "https://www.aljazeera.com/news/2026/12/11/human-rights-watch-urges-probe-into-alleged-war-crimes-in-ethiopias-tigray",
+          "fonte": "Al Jazeera",
+          "tipo": "imprensa",
+          "novo": false
+        },
+        {
+          "data": "2026-10-04",
+          "titulo": "Forças do governo tomam Mekelle, capital do Tigré; TPLF se retira",
+          "url": "https://www.aljazeera.com/news/2026/10/4/government-forces-seize-capital-of-ethiopias-tigray-region-from-rebels",
+          "fonte": "Al Jazeera",
+          "tipo": "imprensa",
+          "novo": false
+        }
+      ]
+    },
+    {
+      "id": "rdc",
+      "nome": "RD Congo (M23 e Ruanda)",
+      "nivel": "ativa",
+      "paises": [
+        "180",
+        "646"
+      ],
+      "resumo": "No leste da República Democrática do Congo, o Exército combate uma aliança rebelde que inclui o M23, grupo apoiado por Ruanda, que nega. Os rebeldes controlam Goma e Bukavu desde o começo de 2025. Em 20/12, moradores disseram que eles tomaram Sange, a cerca de 35 km de Uvira; o governo local nega. Os acordos de paz mediados pelos EUA e pelo Catar não pararam os combates.",
+      "impacto": "Regional: mais de 7 milhões de deslocados e pressão sobre minerais usados em eletrônicos.",
+      "eventos": [
+        {
+          "data": "2026-12-22",
+          "titulo": "Rebeldes teriam tomado Sange, perto de Uvira; autoridades negam",
+          "url": "https://www.aljazeera.com/news/2026/12/22/kabila-led-rebels-reportedly-seize-key-dr-congo-town-near-uvira",
+          "fonte": "Al Jazeera",
+          "tipo": "imprensa",
+          "novo": false
+        }
+      ]
+    },
+    {
+      "id": "afpaq",
+      "nome": "Paquistão x Afeganistão",
+      "nivel": "ativa",
+      "paises": [
+        "004",
+        "586"
+      ],
+      "resumo": "O Paquistão acusa o governo talibã de abrigar grupos armados que atacam em seu território; os talibãs negam. Os dois países trocaram ataques aéreos duas vezes em dezembro. Em 23/12, o Paquistão bombardeou a província afegã de Paktika: a ONU conta ao menos oito civis mortos. O Afeganistão disse ter respondido no Waziristão do Norte; o Paquistão nega. A fronteira está quase toda fechada há mais de um ano.",
+      "impacto": "Regional; envolve um país com armas nucleares.",
+      "eventos": [
+        {
+          "data": "2026-12-23",
+          "titulo": "Paquistão bombardeia Paktika e Afeganistão diz ter respondido",
+          "url": "https://www.aljazeera.com/news/2026/12/23/afghan-taliban-says-12-killed-in-pakistani-air-strike",
+          "fonte": "Al Jazeera",
+          "tipo": "imprensa",
+          "novo": false
+        },
+        {
+          "data": "2026-12-08",
+          "titulo": "Ataque paquistanês mata três soldados afegãos em Nimroz, diz autoridade local",
+          "url": "https://www.aljazeera.com/news/2026/12/8/pakistani-air-strike-kills-three-afghan-soldiers-in-nimroz-official-says",
+          "fonte": "Al Jazeera",
+          "tipo": "imprensa",
+          "novo": false
+        }
+      ]
+    },
+    {
+      "id": "mianmar",
+      "nome": "Mianmar (guerra civil)",
+      "nivel": "ativa",
+      "paises": [
+        "104"
+      ],
+      "desde": "2021-02-01",
+      "resumo": "Guerra civil desde o golpe militar de 2021. A ONU estima ao menos 100 mil mortos e milhões de deslocados. No fim de novembro, ataques dos militares a uma festa de casamento, um bairro e uma escola mataram quase 80 pessoas, segundo a ONU. Os militares mantêm uma ofensiva em várias frentes.",
+      "impacto": "Regional: refugiados nos países vizinhos.",
+      "eventos": [
+        {
+          "data": "2026-12-01",
+          "titulo": "Militares de Mianmar atacam o centro do país; quase 80 civis mortos em uma semana",
+          "url": "https://www.asiaone.com/asia/myanmar-military-strikes-central-heartland-crush-resistance",
+          "fonte": "Reuters via AsiaOne",
+          "tipo": "imprensa",
+          "novo": false
+        }
+      ]
+    },
+    {
+      "id": "sahel",
+      "nome": "Sahel (Mali, Burkina Faso e Níger)",
+      "nivel": "ativa",
+      "paises": [
+        "466",
+        "854",
+        "562"
+      ],
+      "resumo": "Grupos jihadistas combatem os governos militares dos três países. No Mali, o JNIM, ligado à Al-Qaeda, e rebeldes tuaregues lançaram em abril de 2026 a maior ofensiva desde 2012. Em outubro, os tuaregues deixaram a cidade de Kidal. Em 26/11, homens armados mataram ao menos 13 militares no oeste do Níger.",
+      "impacto": "Regional; a área concentra mais da metade das mortes por terrorismo no mundo, segundo o CFR.",
+      "eventos": [
+        {
+          "data": "2026-11-27",
+          "titulo": "Ataque mata ao menos 13 militares em Sanam, no Níger",
+          "url": "https://www.aljazeera.com/news/2026/11/27/at-least-13-niger-soldiers-killed-in-sanam-armed-attack",
+          "fonte": "Al Jazeera",
+          "tipo": "imprensa",
+          "novo": false
+        },
+        {
+          "data": "2026-10-06",
+          "titulo": "Rebeldes tuaregues deixam Kidal, no norte do Mali",
+          "url": "https://www.aljazeera.com/news/2026/10/6/tuareg-rebels-withdraw-from-strategic-town-of-kidal-in-northern-mali",
+          "fonte": "Al Jazeera",
+          "tipo": "imprensa",
+          "novo": false
+        }
+      ]
+    },
+    {
+      "id": "somalia",
+      "nome": "Somália (Al-Shabaab)",
+      "nivel": "ativa",
+      "paises": [
+        "706"
+      ],
+      "resumo": "O governo combate há anos o Al-Shabaab, ligado à Al-Qaeda. Um relatório de especialistas da ONU divulgado em dezembro diz que o grupo participou de dois ataques à cidade de Baidoa, em agosto e setembro, e aponta possível cooperação com milícias locais, sem confirmar coordenação direta. O Conselho de Segurança prorrogou por um ano a missão da União Africana.",
+      "impacto": "Regional; a costa fica perto da rota de navios do Golfo de Áden.",
+      "eventos": [
+        {
+          "data": "2026-12-23",
+          "titulo": "Relatório da ONU aponta participação do Al-Shabaab em ataques a Baidoa",
+          "url": "https://www.dawan.africa/news/un-experts-say-al-shabaab-took-part-in-baidoa-attacks",
+          "fonte": "Dawan Africa",
+          "tipo": "imprensa",
+          "novo": false
+        }
+      ]
+    },
+    {
+      "id": "sudaosul",
+      "nome": "Sudão do Sul",
+      "nivel": "ativa",
+      "paises": [
+        "728"
+      ],
+      "resumo": "A prisão do vice-presidente Riek Machar, em 2025, derrubou o acordo de paz de 2018, e forças do governo e da oposição voltaram a combater. Em 29/12, a organização Médicos Sem Fronteiras suspendeu duas clínicas depois de ameaças armadas à equipe. Oito áreas do país correm risco de fome extrema em 2027.",
+      "impacto": "Regional: crise humanitária.",
+      "eventos": [
+        {
+          "data": "2026-12-29",
+          "titulo": "Médicos Sem Fronteiras suspende duas clínicas no Sudão do Sul após ameaças armadas",
+          "url": "https://www.aljazeera.com/news/2026/12/29/msf-suspends-south-sudan-clinics-after-staff-attacks",
+          "fonte": "Al Jazeera",
+          "tipo": "imprensa",
+          "novo": true
+        },
+        {
+          "data": "2026-12-10",
+          "titulo": "Oito áreas do Sudão do Sul correm risco de fome extrema em 2027",
+          "url": "https://www.aljazeera.com/news/2026/12/10/several-areas-of-south-sudan-face-risk-of-famine-in-2027-hunger-monitor",
+          "fonte": "Al Jazeera",
+          "tipo": "imprensa",
+          "novo": false
+        }
+      ]
+    },
+    {
+      "id": "cuba",
+      "nome": "EUA x Cuba",
+      "nivel": "elevada",
+      "paises": [
+        "192"
+      ],
+      "resumo": "Na madrugada de 28/12, caças F-35 dos EUA lançaram 32 bombas sobre uma instalação militar e um estaleiro naval no porto de Havana. Trump diz que o alvo era um programa de drones e mísseis; Cuba nega ter armas ofensivas e fala em um ferido. No mesmo dia, Cuba rompeu relações diplomáticas com os EUA. Brasil, Canadá e México condenaram o ataque em nota conjunta e pediram que não haja nova ação militar. Em 29/12, o Conselho de Segurança da ONU se reuniu em emergência e terminou sem votar nenhuma medida; o secretário-geral disse que o ataque violou o direito internacional. Trump ameaça um ataque mais forte se Cuba reagir. O monitor não encontrou resposta militar cubana até 29/12, por isso a classificação é elevada, e não ativa.",
+      "impacto": "Tensão militar no Caribe. O monitor não encontrou efeito em energia, combustível ou abastecimento no Brasil.",
+      "eventos": [
+        {
+          "data": "2026-12-29",
+          "titulo": "Conselho de Segurança da ONU discute o ataque a Cuba e termina sem aprovar medida",
+          "url": "https://www.latintimes.com/un-security-council-no-action-us-strikes-cuba-603643",
+          "fonte": "Latin Times",
+          "tipo": "imprensa",
+          "novo": true
+        },
+        {
+          "data": "2026-12-29",
+          "titulo": "Na ONU, maioria dos membros do Conselho condena o ataque dos EUA a Cuba",
+          "url": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack",
+          "fonte": "NPR",
+          "tipo": "imprensa",
+          "novo": true
+        },
+        {
+          "data": "2026-12-29",
+          "titulo": "Brasil, Canadá e México condenam em nota conjunta o ataque dos EUA a Cuba",
+          "url": "https://www.aljazeera.com/news/2026/12/29/brazil-canada-and-mexico-issue-joint-condemnation-of-us-attack-on-cuba",
+          "fonte": "Al Jazeera",
+          "tipo": "imprensa",
+          "novo": true
+        },
+        {
+          "data": "2026-12-28",
+          "titulo": "Cuba rompe relações com os EUA; Díaz-Canel fala em um ferido e nega armas ofensivas",
+          "url": "https://www.aljazeera.com/news/2026/12/28/us-launches-strike-on-cuba-what-we-know",
+          "fonte": "Al Jazeera",
+          "tipo": "imprensa",
+          "novo": false
+        },
+        {
+          "data": "2026-12-28",
+          "titulo": "EUA bombardeiam instalação militar e estaleiro naval em Havana",
+          "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba",
+          "fonte": "Al Jazeera",
+          "tipo": "imprensa",
+          "novo": false
+        }
+      ]
+    },
+    {
       "id": "baltico",
       "nome": "Flanco leste da OTAN (Bálticos)",
       "nivel": "elevada",
@@ -1728,22 +2046,86 @@
       ]
     },
     {
-      "id": "indpaq",
-      "nome": "Índia x Paquistão",
-      "nivel": "latente",
+      "id": "filipinas",
+      "nome": "China x Filipinas (Mar do Sul da China)",
+      "nivel": "elevada",
       "paises": [
-        "356",
-        "586"
+        "608"
       ],
-      "resumo": "Depois do confronto de maio de 2025, o CFR previu risco moderado a alto de nova crise em 2026. O monitor não encontrou confronto em 2026.",
-      "impacto": "Regional.",
+      "resumo": "China e Filipinas disputam áreas do Mar do Sul da China. Em julho de 2026, houve três choques em uma semana. Em 05/12, as Filipinas acusaram a guarda costeira chinesa de usar canhão de água contra um navio seu perto de Luzon, sem feridos; a China diz que agiu dentro da lei.",
+      "impacto": "Rota importante do comércio mundial; os EUA são aliados das Filipinas.",
       "eventos": [
         {
-          "data": "2025-12-30",
-          "titulo": "Think tank dos EUA alerta para possível conflito em 2026",
-          "url": "https://idrw.org/us-think-tank-warns-of-potential-india-pakistan-armed-conflict-in-2026-amid-rising-tensions/",
-          "fonte": "IDRW",
-          "tipo": "imprensa"
+          "data": "2026-12-05",
+          "titulo": "Filipinas acusam a China de usar canhão de água contra navio da guarda costeira",
+          "url": "https://chinaglobalsouth.com/2026/12/05/china-philippines-coast-guard-water-cannon-research-ship/",
+          "fonte": "China-Global South Project",
+          "tipo": "imprensa",
+          "novo": false
+        }
+      ]
+    },
+    {
+      "id": "colombia",
+      "nome": "Colômbia (ELN e dissidências das FARC)",
+      "nivel": "elevada",
+      "paises": [
+        "170"
+      ],
+      "resumo": "A violência entre o Estado e grupos armados cresceu desde a posse do novo presidente, em agosto. Em 13/12, um ataque com drone explosivo matou seis soldados perto da fronteira com a Venezuela. Em 27/12, outro ataque com drones feriu um militar em El Zulia. O governo faz bombardeios contra os grupos.",
+      "impacto": "Perto do Brasil: a Colômbia faz fronteira com o Amazonas. O monitor não encontrou efeito no lado brasileiro.",
+      "eventos": [
+        {
+          "data": "2026-12-27",
+          "titulo": "Ataque com drones explosivos fere militar em El Zulia",
+          "url": "https://www.infobae.com/colombia/2026/12/28/ataque-con-drones-explosivos-en-el-zulia-norte-de-santander-dejo-un-militar-herido/",
+          "fonte": "Infobae",
+          "tipo": "imprensa",
+          "novo": false
+        },
+        {
+          "data": "2026-12-14",
+          "titulo": "Homens armados matam 13 pessoas no Cauca",
+          "url": "https://www.aljazeera.com/news/2026/12/14/thirteen-killed-in-colombias-cauca-region-amid-wave-of-attacks",
+          "fonte": "Al Jazeera",
+          "tipo": "imprensa",
+          "novo": false
+        },
+        {
+          "data": "2026-12-13",
+          "titulo": "Drone explosivo mata seis soldados perto da fronteira com a Venezuela",
+          "url": "https://www.aljazeera.com/news/2026/12/13/six-colombian-soldiers-killed-in-attack-near-venezuelan-border",
+          "fonte": "Al Jazeera",
+          "tipo": "imprensa",
+          "novo": false
+        }
+      ]
+    },
+    {
+      "id": "haiti",
+      "nome": "Haiti (gangues x forças de segurança)",
+      "nivel": "elevada",
+      "paises": [
+        "332"
+      ],
+      "resumo": "Gangues controlam grande parte da capital, Porto Príncipe. Em dezembro, a polícia haitiana e tropas de El Salvador lançaram uma operação em Carrefour; a ONU contou ao menos 297 mortos entre 02 e 10/12. Em 15/12, três soldados salvadorenhos morreram. Não é guerra entre países; o cartão acompanha a violência armada e a presença de tropas estrangeiras.",
+      "impacto": "Regional: crise humanitária e deslocamento de pessoas no Caribe.",
+      "eventos": [
+        {
+          "data": "2026-12-15",
+          "titulo": "Três soldados de El Salvador morrem no Haiti",
+          "url": "https://www.aljazeera.com/news/2026/12/16/three-salvadoran-soldiers-killed-in-haiti-amid-anti-gang-offensive",
+          "fonte": "Al Jazeera",
+          "tipo": "imprensa",
+          "novo": false
+        },
+        {
+          "data": "2026-12-15",
+          "titulo": "ONU conta quase 300 mortos em operação contra gangues no Haiti",
+          "url": "https://www.aljazeera.com/news/2026/12/15/un-rights-chief-decries-death-toll-of-nearly-300-in-haiti-anti-gang-drive",
+          "fonte": "Al Jazeera",
+          "tipo": "imprensa",
+          "novo": false
         }
       ]
     },
@@ -1770,6 +2152,47 @@
           "url": "https://www.semafor.com/article/11/11/2025/us-escalates-military-tensions-with-venezuela",
           "fonte": "Semafor",
           "tipo": "imprensa"
+        }
+      ]
+    },
+    {
+      "id": "indpaq",
+      "nome": "Índia x Paquistão",
+      "nivel": "latente",
+      "paises": [
+        "356",
+        "586"
+      ],
+      "resumo": "Depois do confronto de maio de 2025, o CFR previu risco moderado a alto de nova crise em 2026. O monitor não encontrou confronto em 2026.",
+      "impacto": "Regional.",
+      "eventos": [
+        {
+          "data": "2025-12-30",
+          "titulo": "Think tank dos EUA alerta para possível conflito em 2026",
+          "url": "https://idrw.org/us-think-tank-warns-of-potential-india-pakistan-armed-conflict-in-2026-amid-rising-tensions/",
+          "fonte": "IDRW",
+          "tipo": "imprensa"
+        }
+      ]
+    },
+    {
+      "id": "tailandia",
+      "nome": "Tailândia x Camboja",
+      "nivel": "latente",
+      "paises": [
+        "764",
+        "116"
+      ],
+      "resumo": "Os dois países lutaram na fronteira em julho e em dezembro de 2025. O cessar-fogo de 27/12/2025 completou um ano e segue em vigor, mas a União Europeia diz que compromissos importantes não foram cumpridos. Cerca de 20 mil cambojanos ainda não voltaram para casa. O monitor não encontrou combate nos últimos 6 meses, por isso a classificação é latente.",
+      "impacto": "Regional.",
+      "eventos": [
+        {
+          "data": "2026-12-28",
+          "titulo": "União Europeia pede que Tailândia e Camboja avancem além do cessar-fogo frágil",
+          "url": "https://www.khaosodenglish.com/news/2026/12/28/eu-urges-thailand-and-cambodia-to-move-beyond-fragile-ceasefire-towards-lasting-peace/",
+          "fonte": "Khaosod English",
+          "tipo": "imprensa",
+          "novo": false
         }
       ]
     }

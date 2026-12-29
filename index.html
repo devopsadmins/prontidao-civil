@@ -734,7 +734,7 @@ footer .legal { flex-basis: 100%; font-size: 12px; }
   const el = (tag, cls, txt) => { const e = document.createElement(tag); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; };
 
   // Nomes em português dos países do atlas que aparecem na busca sem dado próprio.
-  const PT = { "Italy":"Itália","Poland":"Polônia","Denmark":"Dinamarca","Belgium":"Bélgica","Ireland":"Irlanda","Switzerland":"Suíça","Austria":"Áustria","Estonia":"Estônia","Latvia":"Letônia","Lithuania":"Lituânia","Russia":"Rússia","Ukraine":"Ucrânia","China":"China","India":"Índia","Australia":"Austrália","Argentina":"Argentina","Chile":"Chile","Colombia":"Colômbia","Peru":"Peru","Uruguay":"Uruguai","Paraguay":"Paraguai","Bolivia":"Bolívia","Venezuela":"Venezuela","South Korea":"Coreia do Sul","North Korea":"Coreia do Norte","Taiwan":"Taiwan","Israel":"Israel","Iran":"Irã","Turkey":"Turquia","Greece":"Grécia","Czechia":"Tchéquia","Romania":"Romênia","Hungary":"Hungria","Iceland":"Islândia","New Zealand":"Nova Zelândia","South Africa":"África do Sul","Egypt":"Egito","Saudi Arabia":"Arábia Saudita","Philippines":"Filipinas","Indonesia":"Indonésia" };
+  const PT = { "Italy":"Itália","Poland":"Polônia","Denmark":"Dinamarca","Belgium":"Bélgica","Ireland":"Irlanda","Switzerland":"Suíça","Austria":"Áustria","Estonia":"Estônia","Latvia":"Letônia","Lithuania":"Lituânia","Russia":"Rússia","Ukraine":"Ucrânia","China":"China","India":"Índia","Australia":"Austrália","Argentina":"Argentina","Chile":"Chile","Colombia":"Colômbia","Peru":"Peru","Uruguay":"Uruguai","Paraguay":"Paraguai","Bolivia":"Bolívia","Venezuela":"Venezuela","South Korea":"Coreia do Sul","North Korea":"Coreia do Norte","Taiwan":"Taiwan","Israel":"Israel","Iran":"Irã","Turkey":"Turquia","Greece":"Grécia","Czechia":"Tchéquia","Romania":"Romênia","Hungary":"Hungria","Iceland":"Islândia","New Zealand":"Nova Zelândia","South Africa":"África do Sul","Egypt":"Egito","Saudi Arabia":"Arábia Saudita","Philippines":"Filipinas","Cuba":"Cuba","Yemen":"Iêmen","Sudan":"Sudão","S. Sudan":"Sudão do Sul","Ethiopia":"Etiópia","Eritrea":"Eritreia","Dem. Rep. Congo":"RD Congo","Rwanda":"Ruanda","Lebanon":"Líbano","Palestine":"Palestina","Afghanistan":"Afeganistão","Pakistan":"Paquistão","Myanmar":"Mianmar","Niger":"Níger","Somalia":"Somália","Cambodia":"Camboja","Thailand":"Tailândia","Indonesia":"Indonésia" };
 
   Promise.all([d3.json("data.json"), d3.json("geo/countries-110m.json")]).then(([data, world]) => {
     const byId = new Map(data.locais.map(l => [l.id, l]));
@@ -805,7 +805,7 @@ footer .legal { flex-basis: 100%; font-size: 12px; }
     document.getElementById("war-word").textContent = PRESS[today.guerra] || "—";
     const ativas = guerras.filter(t => t.nivel === "ativa"), elev = guerras.filter(t => t.nivel === "elevada");
     document.getElementById("war-sub").textContent =
-      `${ativas.length} ${ativas.length === 1 ? "guerra ativa" : "guerras ativas"} (${ativas.map(t => t.nome).join("; ")}) · ${elev.length} ${elev.length === 1 ? "tensão elevada" : "tensões elevadas"}`;
+      `${ativas.length} ${ativas.length === 1 ? "guerra ativa" : "guerras ativas"} (${ativas.slice(0, 4).map(t => t.nome).join("; ")}${ativas.length > 4 ? ` e mais ${ativas.length - 4}` : ""}) · ${elev.length} ${elev.length === 1 ? "tensão elevada" : "tensões elevadas"}`;
     const c0 = (data.clima || [])[0];
     if (c0) {
       document.getElementById("clima-line").hidden = false;
