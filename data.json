@@ -1,6 +1,6 @@
 {
-  "atualizado": "2026-12-28",
-  "hora": "17:32",
+  "atualizado": "2026-12-29",
+  "hora": "06:02",
   "criterios": {
     "verde": "Nada novo, ou só repercussão de orientações antigas.",
     "amarelo": "Orientação nova ou ampliada (país novo, prazo maior, lei aprovada), incidente relevante de infraestrutura, ou algo que afete abastecimento ou energia no Brasil.",
@@ -428,6 +428,15 @@
       "brasil": "O Inmet mantém até terça (29/12) o aviso vermelho de onda de calor, de grande perigo, em todo o Vale do Paraíba, o Litoral Norte e a capital, com temperatura 5 °C acima da média e risco à saúde; nesta segunda não há aviso de tempestade do Inmet no Vale nem na capital. A Defesa Civil de SP mantém o alerta de calor até quinta (31/12), com máximas de pelo menos 35 °C e até 42 °C no oeste e no noroeste paulista. No Vale, um sistema de alta pressão deve deixar os últimos dias de 2026 com muito sol, mais de 35 °C e só pancadas isoladas, segundo meteorologista ouvido pelo g1. O temporal de domingo (27/12) fez o Rio dos Pombos transbordar no bairro Vila Prado, em Roseira, com água dentro de casas, uma ponte interditada e dois postes caídos, sem feridos nem desalojados segundo a Defesa Civil; a Via Dutra teve faixas alagadas, e Caçapava teve quatro árvores caídas e pontos de alagamento. Na capital, choveu 72 mm em uma hora na zona norte no domingo, 42% do esperado para dezembro, e as avenidas Ordem e Progresso, General Edgar Facó e Marquês de São Vicente ficaram intransitáveis. Na Rua Cláudio Ghirelli, na Brasilândia, três pessoas foram arrastadas pela enxurrada: um idoso ficou preso sob um carro e morreu no pronto-socorro, e as outras duas foram levadas a uma UPA. A Defesa Civil emitiu 95 alertas no estado no domingo. O Cemaden não tem alerta em vigor no estado de São Paulo. Pelo InfoDengue da semana 50, Ubatuba está no nível 3 de 4 de dengue. Os reservatórios das hidrelétricas do Sudeste estão em 61,3%, e a bandeira da conta de luz segue verde em janeiro. O Pix funciona normalmente. A Defesa Civil orienta beber água mesmo sem sede, evitar o sol e atividade física nos horários mais quentes, cuidar de crianças, idosos, pessoas com doença crônica e animais, nunca deixar criança ou animal dentro de carro parado, nunca atravessar rua alagada nem entrar em água de enxurrada e ativar os alertas gratuitos pelo SMS 40199 com o CEP; emergência pelo 199 ou pelos Bombeiros no 193.",
       "guerra": "alta",
       "ciber": "alta"
+    },
+    {
+      "data": "2026-12-29",
+      "nivel": "vermelho",
+      "intensidade": "leve",
+      "motivo": "O nível segue vermelho, em intensidade leve. Esta terça (29/12) é o último dia do aviso vermelho de onda de calor do Inmet, de grande perigo, o nível mais alto da sua escala, em todo o Vale do Paraíba, no Litoral Norte e na capital, com temperatura 5 °C acima da média e risco à saúde; ele vale até as 23h59. A Defesa Civil de SP diz que o calor segue até quinta (31/12). Na capital, a previsão é de 35 °C, umidade do ar perto de 32% à tarde e só pancadas isoladas. Não há alerta do Cemaden em SP. Fora do país, um navio de gás do Catar foi atingido em Ormuz na segunda (28/12), o quarto neste mês, sem feridos e sem efeito conhecido no Brasil.",
+      "brasil": "O Inmet mantém até as 23h59 desta terça (29/12) o aviso vermelho de onda de calor, de grande perigo, em todo o Vale do Paraíba, o Litoral Norte e a capital, com temperatura 5 °C acima da média e risco à saúde; não há aviso de tempestade do Inmet para o Vale nem para a capital hoje. A Defesa Civil de SP mantém o alerta de calor até quinta (31/12), com máximas de até 42 °C no oeste e no noroeste paulista. Na capital, o CGE prevê mínima de 22 °C, máxima de 35 °C, umidade do ar de 32% à tarde e pancadas isoladas, com potencial moderado de temporal. No Vale, a previsão é de sol com aumento de nuvens e pancadas à noite em algumas cidades. O temporal de domingo (27/12) deixou um morto na Brasilândia, zona norte da capital, e fez o Rio dos Pombos transbordar em Roseira, sem feridos. O Cemaden não tem alerta em vigor no estado de São Paulo. Pelo InfoDengue da semana 50, Ubatuba está no nível 3 de 4 de dengue. Os reservatórios das hidrelétricas do Sudeste estão em 61,3%, e a bandeira da conta de luz segue verde em janeiro. A isenção federal de impostos sobre gasolina e etanol vale até quinta (31/12). O Pix funciona normalmente. A Defesa Civil orienta beber água mesmo sem sede, evitar o sol e atividade física nos horários mais quentes, cuidar de crianças, idosos, pessoas com doença crônica e animais, nunca deixar criança ou animal dentro de carro parado, nunca atravessar rua alagada e ativar os alertas gratuitos pelo SMS 40199 com o CEP; emergência pelo 199 ou pelos Bombeiros no 193.",
+      "guerra": "alta",
+      "ciber": "alta"
     }
   ],
   "locais": [
@@ -789,7 +798,7 @@
     "Reino Unido: só repercussão do Be Ready (vendas de enlatados e água em alta) e um relatório dos Lordes pedindo prontidão para guerra em 1.000 dias.",
     "EUA (FEMA, Ready.gov, FORTRESS): nada novo.",
     "Cabos submarinos e gasodutos: nenhum incidente grande novo encontrado.",
-    "Índia x Paquistão e EUA x Venezuela: nenhum fato militar novo. Fora dos conflitos acompanhados, os EUA bombardearam com caças uma instalação militar e um estaleiro no porto de Havana, Cuba, nesta segunda (28/12); o presidente cubano diz que houve um ferido, e Cuba rompeu relações diplomáticas com os EUA (Al Jazeera).",
+    "Índia x Paquistão e EUA x Venezuela: nenhum fato militar novo. Fora dos conflitos acompanhados, os EUA bombardearam uma instalação militar no porto de Havana em 28/12 e Cuba rompeu relações com os EUA (Al Jazeera).",
     "Brasil: nenhum reajuste confirmado da Petrobras, apagão ou racionamento; o \"apagão mundial de 17/11\" não aconteceu; a orientação de kit de 72 horas da Defesa Civil Nacional não mudou.",
     "El Niño: o próximo Painel El Niño sai no fim de novembro; a próxima NOAA, em 10/12."
   ],
@@ -810,16 +819,24 @@
         "422"
       ],
       "desde": "2026-02-28",
-      "resumo": "Guerra iniciada em 28/02/2026. O Estreito de Ormuz, por onde passava cerca de 1/5 do petróleo e do gás do mundo, segue fechado, com cerca de 5% do tráfego de antes da guerra (petroleiros em 3%). Os EUA atacaram a ilha de Qeshm em 02/11 e alvos perto de Ormuz em 03/11. O Catar propõe um plano para reabrir Ormuz com medidas de confiança; o Irã exige fim do bloqueio e alívio de sanções antes. Trump ainda não decidiu entre novo ataque, acordo ou mais pressão; o vice Vance defende acordo. Em 08/11, dois mísseis balísticos dos houthis miraram o distrito financeiro de Riad e destroços atingiram uma torre da Aramco. Em 08/11, Trump disse que nova guerra é \"altamente improvável\" se o Irã fechar acordo nuclear e reabrir Ormuz; o premiê do Catar vai à Casa Branca em 09/11 e a janela da proposta iraniana fecha em 11/11. O CENTCOM criou a Força-Tarefa Iron Gate e um drone atingiu o campo de gás Khor Mor, no Iraque. Em 09/11, o oleoduto Leste-Oeste da Arábia Saudita, rota que desvia de Ormuz, foi atingido na região de Medina (incêndio limitado, operação mantida, segundo a imprensa estatal saudita), e há notícias de um possível acordo preliminar para reduzir o enriquecimento de urânio do Irã, ainda sem confirmação oficial. No mesmo dia, a França atribuiu ao IRGC iraniano a 1ª onda de ataques às geladeiras de supermercados. Em 10/11, depois de falar com o premiê do Catar, Trump disse que a guerra está \"efetivamente encerrada\" do ponto de vista militar e que novos ataques são altamente improváveis enquanto a negociação avança. Ormuz segue fechado: a Guarda Revolucionária diz que mais dois petroleiros pegaram fogo no estreito (a 3ª alegação em uma semana, sem confirmação dos EUA). O Irã anunciou o fim do limite de 2.000 km para seus mísseis, e os EUA tiraram aviões-tanque da base de RAF Mildenhall, no Reino Unido, por causa de uma ameaça iraniana. Em 11/11, o Irã negou que esteja negociando com os EUA e disse que Ormuz só reabre quando sete condições forem cumpridas (entre elas o fim das sanções e do bloqueio naval dos EUA e o fim dos combates em todas as frentes); o secretário de Estado Rubio disse que não há necessidade de retomar grandes operações de combate. A Guarda Revolucionária diz que três petroleiros pegaram fogo em 10/11 (o UKMTO confirmou dois incidentes), e novembro já soma pelo menos 37 ataques a navios na região, o maior total mensal da guerra. Em 15/11, o porta-aviões Theodore Roosevelt chegou ao Golfo, o terceiro dos EUA na região, e o Irã disse ter lançado drones contra um radar dos EUA no Bahrein, que diz ter interceptado o ataque. O Irã chama a rota sul apoiada pelos EUA de \"campo minado de fogo\" e diz que Ormuz só reabre quando suas condições forem aceitas. Em 17/11, o UKMTO informou um petroleiro atingido por projétil não identificado e em chamas; a Marinha do Irã diz que quatro petroleiros bateram em minas no leste do estreito em 24 horas. A negociação indireta via Catar está parada: os EUA não aceitam suspender o bloqueio naval nem tirar sanções. Na noite de 17/11, aviões dos EUA atacaram uma base de mísseis da Guarda Revolucionária na ilha de Qeshm, depois que o Irã lançou drones contra um radar americano no Bahrein. Em 18/11, o Irã disse ter atingido instalações dos EUA na base aérea de Ali Al Salem, no Kuwait; Kuwait e Bahrein dizem ter interceptado os ataques, sem danos ou vítimas informados. Arábia Saudita, Catar e Emirados condenaram o Irã. O petroleiro de gás atingido em 16 e 17/11 perto de Khasab (Omã) foi abandonado; 24 dos 25 tripulantes foram resgatados e um segue desaparecido. Os EUA também ampliaram o bloqueio naval: navios que recebem em alto-mar carga embarcada no Irã passam a ser tratados como tentativa de furar o bloqueio. Trump, Xi Jinping e Putin têm reunião marcada para 19/11 em Shenzhen, na cúpula da APEC, e Trump quer falar da guerra do Irã; os EUA dizem não esperar acordo. Em 19/11, Trump, Xi e Putin se reuniram em Shenzhen, na China; Trump disse que Xi concorda que o petróleo deve passar livre por Ormuz, mas não houve acordo. Entre 12 e 18/11, só 263 navios cruzaram Ormuz, contra cerca de 135 por dia antes da guerra (UKMTO). Cerca de 25 petroleiros foram atingidos em Ormuz e arredores desde 14/11, e em 21/11 o UKMTO confirmou mais dois atingidos por projéteis perto de Khasab (Omã), sem vítimas. Em 21/11, o Irã atacou o Bahrein depois de um ataque dos EUA a um radar na ilha de Hengam; um incêndio atingiu uma instalação industrial civil, sem feridos. O Irã diz ter derrubado mais drones americanos em 22/11 e conversa com mediadores do Catar. Em 22/11, Trump ameaçou afundar petroleiros iranianos que tentarem furar o bloqueio naval dos EUA. Em 23/11, o Irã chamou o bloqueio de agressão militar e disse que vai usar todos os meios para enfrentá-lo, sem detalhar; autoridades iranianas dizem não ter plano concreto de comboio. O UKMTO relatou um incidente com petroleiro no Golfo de Omã envolvendo forças militares. Em 23/11, a Guarda Revolucionária disse que três petroleiros pegaram fogo depois de bater em minas em Ormuz, mesmo com escolta dos EUA (alegação ainda sem confirmação independente), e o Tesouro dos EUA ampliou as sanções contra a rede financeira do Irã. Vance e Rubio se reuniram com o premiê do Catar sobre a negociação travada. Em 24/11, os houthis atingiram pela segunda vez em seis dias a torre do fundo soberano saudita (PIF) em Riad, com 11 feridos, e ameaçaram os portos sauditas do Mar Vermelho. Em 26/11, dois técnicos italianos morreram no Kuwait atingidos por destroços de drones interceptados num posto de vigilância antiaérea; o Kuwait culpa o Irã, que nega e propõe investigação conjunta. No mesmo dia, a Guarda Revolucionária disse que um navio de gás natural liquefeito explodiu ao bater numa mina em Ormuz por usar uma rota não autorizada pelo Irã (alegação ainda sem confirmação independente). Em 01/12, Trump disse que não busca mais acordo com o Irã, e o presidente do Parlamento iraniano, Ghalibaf, ameaçou impedir a exportação de petróleo dos países do Golfo, por navio, porto ou oleoduto, se o bloqueio naval dos EUA continuar. A Guarda Revolucionária diz que três petroleiros bateram em minas ao sair de Ormuz por uma rota que o Irã não autoriza; o Catar diz que segue tentando reabrir a negociação. O Brent subiu mais de US$ 4 e estava perto de US$ 95 na manhã de 02/12. Em 04/12, o petróleo subiu com novos relatos de petroleiros atingidos por minas e depois fechou em queda. Na sexta (04/12), um caça F-16 dos EUA caiu perto de Ormuz, na costa de Omã; o Comando Central dos EUA diz que o piloto foi resgatado em bom estado e que a causa está em investigação. Um oficial dos EUA disse à CBS que o caça provavelmente foi derrubado por um míssil terra-ar; a agência iraniana Mehr diz que foi a defesa aérea do Irã. No mesmo dia, os EUA atingiram mais um barco-drone iraniano que tentava lançar minas no estreito, e o principal responsável pela segurança do Irã disse que as sete condições para reabrir Ormuz não são negociáveis. Os houthis atacaram Riad pela terceira noite seguida. No sábado (05/12), a Guarda Revolucionária disse que cinco petroleiros que usavam rotas não autorizadas e desligaram o rastreamento pegaram fogo depois de explosões no leste do estreito; a agência marítima britânica UKMTO registrou quatro ataques a petroleiros ancorados perto de Fujairah e Dibba, nos Emirados, entre sexta e sábado, com tripulantes levados ao hospital. No Fórum de Doha, o Catar disse que os países do Golfo estão no meio de um conflito que ameaça rotas marítimas, energia e comida, e o chanceler iraniano avisou que o reforço militar dos EUA pode levar a novos combates. Neste domingo (06/12), o Irã divulgou um vídeo que, segundo ele, mostra o barco-drone americano usado para resgatar o piloto do F-16 abatido, apreendido pela Guarda Revolucionária; os EUA dizem que o piloto está estável. Nesta segunda (07/12), os militares dos EUA admitiram que o F-16 caído perto de Ormuz foi derrubado por engano por uma aeronave americana, o que aumenta a pressão sobre o secretário de Defesa, e disseram ter desabilitado no Golfo de Omã o navio de gás M/T Fogas, de bandeira angolana, que tentava furar o bloqueio naval ao Irã. Na noite de terça (08/12), a coalizão liderada pela Arábia Saudita disse que interceptou dois mísseis balísticos dos houthis sobre Riad, e a Kingdom Tower, um dos arranha-céus mais altos da cidade, foi danificada, com pelo menos 13 feridos. Nesta quarta (09/12), o Irã decretou um dia de fechamento de repartições públicas e aulas a distância para poupar combustível, com falta de gás agravada pelos ataques à sua infraestrutura, e conter um surto de gripe; serviços essenciais e bancos designados seguem funcionando. Nesta quinta (10/12), o parlamento de Israel aprovou o governo de Gadi Eisenkot, ex-chefe do Exército, que tomou posse como primeiro-ministro no lugar de Benjamin Netanyahu. Em 10/12, a Câmara dos EUA aprovou por 213 a 208 uma resolução que manda retirar as forças americanas da guerra sem autorização do Congresso; a medida não tem prazo nem corta verba, e uma parecida aprovada em junho pelas duas casas não parou as operações. Nesta sexta (11/12), o petróleo Brent chegou a cair para menos de US$ 85, o menor valor desde agosto, com a esperança de fim da guerra depois do voto da Câmara dos EUA e da saída de Netanyahu; antes da guerra estava perto de US$ 72. No Senado, uma emenda para cortar a verba de ataques ao Irã foi barrada, e o orçamento provisório que evita a paralisação do governo americano segue sem limites para a guerra, financiando as operações até março. Na noite de sexta (11/12), o Senado aprovou por 82 a 14 o orçamento que mantém o governo dos EUA funcionando até 19 de março e evita a paralisação; o texto não traz restrição à guerra com o Irã, que os democratas tentaram incluir. Na madrugada desta segunda (14/12), a Guarda Revolucionária disse ter atacado com drones um centro de comunicações da base aérea de Ali Al Salem, no Kuwait, usada pelos EUA; o Kuwait disse que suas defesas aéreas interceptaram os drones e condenou os ataques repetidos do Irã. O Irã também diz que os EUA atacaram sem sucesso uma torre de telecomunicações na ilha iraniana de Hengam no domingo. Ormuz segue fechado. Na segunda (14/12), o Irã voltou a atacar navios em Ormuz: a agência marítima britânica UKMTO confirmou um petroleiro atingido e em chamas a leste da península de Musandam, que analistas identificam como o Acers, abandonado pela tripulação sem vítimas; um barco de carga dos Emirados foi atingido perto de Khasab (Omã), com três feridos e dois desaparecidos; e a empresa Nakilat, do Catar, disse que o navio de gás Al Kharsaah foi atingido por um objeto não identificado, sem feridos, o terceiro navio de gás do Catar atingido em poucas semanas. A Guarda Revolucionária diz que mais petroleiros bateram em minas, sem confirmação independente. Entre quarta (16/12) e quinta (17/12), o Irã atingiu ao menos oito petroleiros em 24 horas, o maior número em um só dia desde o início da guerra, segundo fontes de segurança marítima ouvidas pela Reuters: dois perto do porto de Basra, no Iraque, três em Fujairah, nos Emirados, um no próprio estreito e outro perto da costa da Arábia Saudita. O Irã diz que vai controlar as rotas marítimas e combater o bloqueio dos EUA aos seus portos. Ormuz segue fechado. Neste sábado (19/12), os houthis do Iêmen, aliados do Irã, disseram ter atingido três usinas de energia na região de Jazan, na Arábia Saudita, e pediram a retirada dos portos sauditas do Mar Vermelho; o governo saudita confirmou um transformador em chamas na sexta e falta de luz breve para poucos clientes. Em 22/12, a Guarda Revolucionária disse ter atingido com mísseis a bateria Patriot da base de Ali Al Salem, no Kuwait, usada pelos EUA; o Kuwait diz que interceptou mísseis e drones e condenou o 4º ataque iraniano ao país desde meados de novembro. Na terça (22/12), dois navios de gás natural liquefeito foram atacados perto de Ormuz, um deles perto de Khor Fakkan, nos Emirados, com incêndio apagado e sem feridos, e o preço do gás na Europa subiu até 2,6%. Depois de se encontrar com o novo premiê de Israel, Gadi Eisenkot, Trump disse que não há plano imediato de nova ação militar no Irã. Neste sábado (26/12), destroços de um míssil dos houthis interceptado sobre Riad mataram duas mulheres e feriram 24 pessoas, as primeiras mortes na capital saudita nesse tipo de ataque desde outubro; os houthis dizem ter atacado duas usinas de energia em Riad. Em 27/12, Israel matou num ataque aéreo ao sul de Beirute o chefe militar do Hezbollah, Bilal Abu Issa, o ataque mais forte contra o grupo desde a troca de governo em Israel neste mês.",
+      "resumo": "Guerra iniciada em 28/02/2026. O Estreito de Ormuz, por onde passava cerca de 1/5 do petróleo e do gás do mundo, segue fechado, com cerca de 5% do tráfego de antes da guerra (petroleiros em 3%). Os EUA atacaram a ilha de Qeshm em 02/11 e alvos perto de Ormuz em 03/11. O Catar propõe um plano para reabrir Ormuz com medidas de confiança; o Irã exige fim do bloqueio e alívio de sanções antes. Trump ainda não decidiu entre novo ataque, acordo ou mais pressão; o vice Vance defende acordo. Em 08/11, dois mísseis balísticos dos houthis miraram o distrito financeiro de Riad e destroços atingiram uma torre da Aramco. Em 08/11, Trump disse que nova guerra é \"altamente improvável\" se o Irã fechar acordo nuclear e reabrir Ormuz; o premiê do Catar vai à Casa Branca em 09/11 e a janela da proposta iraniana fecha em 11/11. O CENTCOM criou a Força-Tarefa Iron Gate e um drone atingiu o campo de gás Khor Mor, no Iraque. Em 09/11, o oleoduto Leste-Oeste da Arábia Saudita, rota que desvia de Ormuz, foi atingido na região de Medina (incêndio limitado, operação mantida, segundo a imprensa estatal saudita), e há notícias de um possível acordo preliminar para reduzir o enriquecimento de urânio do Irã, ainda sem confirmação oficial. No mesmo dia, a França atribuiu ao IRGC iraniano a 1ª onda de ataques às geladeiras de supermercados. Em 10/11, depois de falar com o premiê do Catar, Trump disse que a guerra está \"efetivamente encerrada\" do ponto de vista militar e que novos ataques são altamente improváveis enquanto a negociação avança. Ormuz segue fechado: a Guarda Revolucionária diz que mais dois petroleiros pegaram fogo no estreito (a 3ª alegação em uma semana, sem confirmação dos EUA). O Irã anunciou o fim do limite de 2.000 km para seus mísseis, e os EUA tiraram aviões-tanque da base de RAF Mildenhall, no Reino Unido, por causa de uma ameaça iraniana. Em 11/11, o Irã negou que esteja negociando com os EUA e disse que Ormuz só reabre quando sete condições forem cumpridas (entre elas o fim das sanções e do bloqueio naval dos EUA e o fim dos combates em todas as frentes); o secretário de Estado Rubio disse que não há necessidade de retomar grandes operações de combate. A Guarda Revolucionária diz que três petroleiros pegaram fogo em 10/11 (o UKMTO confirmou dois incidentes), e novembro já soma pelo menos 37 ataques a navios na região, o maior total mensal da guerra. Em 15/11, o porta-aviões Theodore Roosevelt chegou ao Golfo, o terceiro dos EUA na região, e o Irã disse ter lançado drones contra um radar dos EUA no Bahrein, que diz ter interceptado o ataque. O Irã chama a rota sul apoiada pelos EUA de \"campo minado de fogo\" e diz que Ormuz só reabre quando suas condições forem aceitas. Em 17/11, o UKMTO informou um petroleiro atingido por projétil não identificado e em chamas; a Marinha do Irã diz que quatro petroleiros bateram em minas no leste do estreito em 24 horas. A negociação indireta via Catar está parada: os EUA não aceitam suspender o bloqueio naval nem tirar sanções. Na noite de 17/11, aviões dos EUA atacaram uma base de mísseis da Guarda Revolucionária na ilha de Qeshm, depois que o Irã lançou drones contra um radar americano no Bahrein. Em 18/11, o Irã disse ter atingido instalações dos EUA na base aérea de Ali Al Salem, no Kuwait; Kuwait e Bahrein dizem ter interceptado os ataques, sem danos ou vítimas informados. Arábia Saudita, Catar e Emirados condenaram o Irã. O petroleiro de gás atingido em 16 e 17/11 perto de Khasab (Omã) foi abandonado; 24 dos 25 tripulantes foram resgatados e um segue desaparecido. Os EUA também ampliaram o bloqueio naval: navios que recebem em alto-mar carga embarcada no Irã passam a ser tratados como tentativa de furar o bloqueio. Trump, Xi Jinping e Putin têm reunião marcada para 19/11 em Shenzhen, na cúpula da APEC, e Trump quer falar da guerra do Irã; os EUA dizem não esperar acordo. Em 19/11, Trump, Xi e Putin se reuniram em Shenzhen, na China; Trump disse que Xi concorda que o petróleo deve passar livre por Ormuz, mas não houve acordo. Entre 12 e 18/11, só 263 navios cruzaram Ormuz, contra cerca de 135 por dia antes da guerra (UKMTO). Cerca de 25 petroleiros foram atingidos em Ormuz e arredores desde 14/11, e em 21/11 o UKMTO confirmou mais dois atingidos por projéteis perto de Khasab (Omã), sem vítimas. Em 21/11, o Irã atacou o Bahrein depois de um ataque dos EUA a um radar na ilha de Hengam; um incêndio atingiu uma instalação industrial civil, sem feridos. O Irã diz ter derrubado mais drones americanos em 22/11 e conversa com mediadores do Catar. Em 22/11, Trump ameaçou afundar petroleiros iranianos que tentarem furar o bloqueio naval dos EUA. Em 23/11, o Irã chamou o bloqueio de agressão militar e disse que vai usar todos os meios para enfrentá-lo, sem detalhar; autoridades iranianas dizem não ter plano concreto de comboio. O UKMTO relatou um incidente com petroleiro no Golfo de Omã envolvendo forças militares. Em 23/11, a Guarda Revolucionária disse que três petroleiros pegaram fogo depois de bater em minas em Ormuz, mesmo com escolta dos EUA (alegação ainda sem confirmação independente), e o Tesouro dos EUA ampliou as sanções contra a rede financeira do Irã. Vance e Rubio se reuniram com o premiê do Catar sobre a negociação travada. Em 24/11, os houthis atingiram pela segunda vez em seis dias a torre do fundo soberano saudita (PIF) em Riad, com 11 feridos, e ameaçaram os portos sauditas do Mar Vermelho. Em 26/11, dois técnicos italianos morreram no Kuwait atingidos por destroços de drones interceptados num posto de vigilância antiaérea; o Kuwait culpa o Irã, que nega e propõe investigação conjunta. No mesmo dia, a Guarda Revolucionária disse que um navio de gás natural liquefeito explodiu ao bater numa mina em Ormuz por usar uma rota não autorizada pelo Irã (alegação ainda sem confirmação independente). Em 01/12, Trump disse que não busca mais acordo com o Irã, e o presidente do Parlamento iraniano, Ghalibaf, ameaçou impedir a exportação de petróleo dos países do Golfo, por navio, porto ou oleoduto, se o bloqueio naval dos EUA continuar. A Guarda Revolucionária diz que três petroleiros bateram em minas ao sair de Ormuz por uma rota que o Irã não autoriza; o Catar diz que segue tentando reabrir a negociação. O Brent subiu mais de US$ 4 e estava perto de US$ 95 na manhã de 02/12. Em 04/12, o petróleo subiu com novos relatos de petroleiros atingidos por minas e depois fechou em queda. Na sexta (04/12), um caça F-16 dos EUA caiu perto de Ormuz, na costa de Omã; o Comando Central dos EUA diz que o piloto foi resgatado em bom estado e que a causa está em investigação. Um oficial dos EUA disse à CBS que o caça provavelmente foi derrubado por um míssil terra-ar; a agência iraniana Mehr diz que foi a defesa aérea do Irã. No mesmo dia, os EUA atingiram mais um barco-drone iraniano que tentava lançar minas no estreito, e o principal responsável pela segurança do Irã disse que as sete condições para reabrir Ormuz não são negociáveis. Os houthis atacaram Riad pela terceira noite seguida. No sábado (05/12), a Guarda Revolucionária disse que cinco petroleiros que usavam rotas não autorizadas e desligaram o rastreamento pegaram fogo depois de explosões no leste do estreito; a agência marítima britânica UKMTO registrou quatro ataques a petroleiros ancorados perto de Fujairah e Dibba, nos Emirados, entre sexta e sábado, com tripulantes levados ao hospital. No Fórum de Doha, o Catar disse que os países do Golfo estão no meio de um conflito que ameaça rotas marítimas, energia e comida, e o chanceler iraniano avisou que o reforço militar dos EUA pode levar a novos combates. Neste domingo (06/12), o Irã divulgou um vídeo que, segundo ele, mostra o barco-drone americano usado para resgatar o piloto do F-16 abatido, apreendido pela Guarda Revolucionária; os EUA dizem que o piloto está estável. Nesta segunda (07/12), os militares dos EUA admitiram que o F-16 caído perto de Ormuz foi derrubado por engano por uma aeronave americana, o que aumenta a pressão sobre o secretário de Defesa, e disseram ter desabilitado no Golfo de Omã o navio de gás M/T Fogas, de bandeira angolana, que tentava furar o bloqueio naval ao Irã. Na noite de terça (08/12), a coalizão liderada pela Arábia Saudita disse que interceptou dois mísseis balísticos dos houthis sobre Riad, e a Kingdom Tower, um dos arranha-céus mais altos da cidade, foi danificada, com pelo menos 13 feridos. Nesta quarta (09/12), o Irã decretou um dia de fechamento de repartições públicas e aulas a distância para poupar combustível, com falta de gás agravada pelos ataques à sua infraestrutura, e conter um surto de gripe; serviços essenciais e bancos designados seguem funcionando. Nesta quinta (10/12), o parlamento de Israel aprovou o governo de Gadi Eisenkot, ex-chefe do Exército, que tomou posse como primeiro-ministro no lugar de Benjamin Netanyahu. Em 10/12, a Câmara dos EUA aprovou por 213 a 208 uma resolução que manda retirar as forças americanas da guerra sem autorização do Congresso; a medida não tem prazo nem corta verba, e uma parecida aprovada em junho pelas duas casas não parou as operações. Nesta sexta (11/12), o petróleo Brent chegou a cair para menos de US$ 85, o menor valor desde agosto, com a esperança de fim da guerra depois do voto da Câmara dos EUA e da saída de Netanyahu; antes da guerra estava perto de US$ 72. No Senado, uma emenda para cortar a verba de ataques ao Irã foi barrada, e o orçamento provisório que evita a paralisação do governo americano segue sem limites para a guerra, financiando as operações até março. Na noite de sexta (11/12), o Senado aprovou por 82 a 14 o orçamento que mantém o governo dos EUA funcionando até 19 de março e evita a paralisação; o texto não traz restrição à guerra com o Irã, que os democratas tentaram incluir. Na madrugada desta segunda (14/12), a Guarda Revolucionária disse ter atacado com drones um centro de comunicações da base aérea de Ali Al Salem, no Kuwait, usada pelos EUA; o Kuwait disse que suas defesas aéreas interceptaram os drones e condenou os ataques repetidos do Irã. O Irã também diz que os EUA atacaram sem sucesso uma torre de telecomunicações na ilha iraniana de Hengam no domingo. Ormuz segue fechado. Na segunda (14/12), o Irã voltou a atacar navios em Ormuz: a agência marítima britânica UKMTO confirmou um petroleiro atingido e em chamas a leste da península de Musandam, que analistas identificam como o Acers, abandonado pela tripulação sem vítimas; um barco de carga dos Emirados foi atingido perto de Khasab (Omã), com três feridos e dois desaparecidos; e a empresa Nakilat, do Catar, disse que o navio de gás Al Kharsaah foi atingido por um objeto não identificado, sem feridos, o terceiro navio de gás do Catar atingido em poucas semanas. A Guarda Revolucionária diz que mais petroleiros bateram em minas, sem confirmação independente. Entre quarta (16/12) e quinta (17/12), o Irã atingiu ao menos oito petroleiros em 24 horas, o maior número em um só dia desde o início da guerra, segundo fontes de segurança marítima ouvidas pela Reuters: dois perto do porto de Basra, no Iraque, três em Fujairah, nos Emirados, um no próprio estreito e outro perto da costa da Arábia Saudita. O Irã diz que vai controlar as rotas marítimas e combater o bloqueio dos EUA aos seus portos. Ormuz segue fechado. Neste sábado (19/12), os houthis do Iêmen, aliados do Irã, disseram ter atingido três usinas de energia na região de Jazan, na Arábia Saudita, e pediram a retirada dos portos sauditas do Mar Vermelho; o governo saudita confirmou um transformador em chamas na sexta e falta de luz breve para poucos clientes. Em 22/12, a Guarda Revolucionária disse ter atingido com mísseis a bateria Patriot da base de Ali Al Salem, no Kuwait, usada pelos EUA; o Kuwait diz que interceptou mísseis e drones e condenou o 4º ataque iraniano ao país desde meados de novembro. Na terça (22/12), dois navios de gás natural liquefeito foram atacados perto de Ormuz, um deles perto de Khor Fakkan, nos Emirados, com incêndio apagado e sem feridos, e o preço do gás na Europa subiu até 2,6%. Depois de se encontrar com o novo premiê de Israel, Gadi Eisenkot, Trump disse que não há plano imediato de nova ação militar no Irã. Neste sábado (26/12), destroços de um míssil dos houthis interceptado sobre Riad mataram duas mulheres e feriram 24 pessoas, as primeiras mortes na capital saudita nesse tipo de ataque desde outubro; os houthis dizem ter atacado duas usinas de energia em Riad. Em 27/12, Israel matou num ataque aéreo ao sul de Beirute o chefe militar do Hezbollah, Bilal Abu Issa, o ataque mais forte contra o grupo desde a troca de governo em Israel neste mês. Na segunda (28/12), o navio de gás Bu Samra, do Catar, foi atingido por vários objetos não identificados ao cruzar o Estreito de Ormuz, sem feridos, segundo a empresa Nakilat; é o quarto navio de gás do Catar atingido no Golfo neste mês, e o Catar já tinha levado à ONU a queixa contra o Irã pelo ataque ao Al Shamal em 22/12.",
       "impacto": "Petróleo acima de US$ 100 de março até o começo de novembro; em 18/11 o Brent estava perto de US$ 93, com o aumento dos estoques nos EUA segurando o preço apesar da nova troca de ataques. Os EUA liberaram 40 milhões de barris da reserva estratégica e a Agência Internacional de Energia coordena uma liberação de emergência. Enquanto Ormuz não reabrir, o risco no diesel continua. É o conflito que mais pesa no preço do combustível no Brasil; o governo prorrogou até 31/12 a isenção de impostos federais sobre gasolina e etanol.",
       "eventos": [
+        {
+          "data": "2026-12-29",
+          "titulo": "Navio de gás do Catar Bu Samra é atingido por objetos não identificados em Ormuz, sem feridos; é o 4º do Catar no Golfo neste mês",
+          "url": "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz",
+          "fonte": "Al Jazeera (cita a Nakilat)",
+          "tipo": "imprensa",
+          "novo": true
+        },
         {
           "data": "2026-12-27",
           "titulo": "Israel mata o principal comandante militar do Hezbollah em ataque aéreo ao sul de Beirute",
           "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o",
           "fonte": "BBC",
           "tipo": "imprensa",
-          "novo": true
+          "novo": false
         },
         {
           "data": "2026-12-26",
@@ -4496,7 +4513,7 @@
       "valor": "Ubatuba está no nível 3 de 4 de dengue na semana 50 (93 casos estimados, 95,5 por 100 mil habitantes). Jacareí desceu para o nível 2, São José dos Campos e Taubaté estão no nível 2, e a capital caiu para o nível 1.",
       "resumo": "Pelo InfoDengue, Ubatuba, no Litoral Norte, tem transmissão sustentada de dengue, sem epidemia declarada na região; Jacareí e a capital saíram do nível 3. O aviso vermelho de onda de calor do Inmet, que vale até terça (29/12), traz risco à saúde, e a Defesa Civil de SP diz que o calor deve seguir até quinta (31/12). O calor e a chuva do El Niño favorecem o mosquito, e a água parada depois dos temporais aumenta os criadouros.",
       "casa": "Água sempre à mão, soro de reidratação oral, repelente e uma volta semanal pela casa para tirar água parada de pratos de vaso, calhas e baldes.",
-      "atualizado": "2026-12-28",
+      "atualizado": "2026-12-29",
       "eventos": [
         {
           "data": "2026-12-27",
@@ -4577,10 +4594,10 @@
       "nome": "Combustível e abastecimento",
       "pergunta": "Diesel, gasolina, greves e a Via Dutra",
       "nivel": "verde",
-      "valor": "Sem falta nos postos nem greve convocada. Isenção federal sobre gasolina e etanol vale até 31/12. Ormuz segue fechado e dois navios de gás foram atacados na região na terça (22/12).",
-      "resumo": "Não há notícia de falta de combustível nos postos do Vale nem de greve de caminhoneiros ou petroleiros marcada. Os novos ataques a navios em Ormuz mantêm o risco no preço do diesel. A isenção de PIS, Cofins e Cide na gasolina e no etanol segura o preço na bomba até 31 de dezembro.",
+      "valor": "Sem falta nos postos nem greve convocada. A isenção federal sobre gasolina e etanol vale até quinta (31/12). Ormuz segue fechado e mais um navio de gás do Catar foi atingido na segunda (28/12).",
+      "resumo": "Não há notícia de falta de combustível nos postos do Vale nem de greve de caminhoneiros ou petroleiros marcada. Os ataques a navios em Ormuz mantêm o risco no preço do diesel. A isenção de PIS, Cofins e Cide na gasolina e no etanol vale até quinta (31/12), e o monitor não achou anúncio de nova prorrogação até agora.",
       "casa": "Manter o tanque acima da metade enquanto Ormuz estiver fechado.",
-      "atualizado": "2026-12-28",
+      "atualizado": "2026-12-29",
       "eventos": [
         {
           "data": "2026-12-10",
@@ -4612,19 +4629,27 @@
       "id": "deslizamento",
       "nome": "Deslizamento e cheia",
       "pergunta": "Alertas do Cemaden e o rio Paraíba do Sul",
-      "nivel": "amarelo",
-      "valor": "O Cemaden não tem alerta em vigor no estado de São Paulo, nem no Vale, no Litoral Norte ou na capital. No domingo (27/12), a zona norte da capital teve 72 mm de chuva em uma hora e um morto pela enxurrada, e o Rio dos Pombos transbordou em Roseira; nesta segunda não há aviso de tempestade do Inmet para o Vale nem para a capital.",
-      "resumo": "Sem alerta do Cemaden em SP. O indicador segue amarelo pelos temporais: no domingo a Defesa Civil alertou cinco cidades do Vale à tarde e a zona norte da capital à noite, onde três pessoas foram arrastadas por enxurrada na Brasilândia. A Defesa Civil prevê novas pancadas fortes no fim da tarde nos próximos dias, com o calor.",
+      "nivel": "verde",
+      "valor": "O Cemaden não tem alerta em vigor no estado de São Paulo, nem no Vale, no Litoral Norte ou na capital, e o Inmet não tem aviso de tempestade para o Vale nem para a capital nesta terça (29/12).",
+      "resumo": "O indicador volta ao verde: sem alerta do Cemaden em SP e com previsão de só pancadas isoladas nos últimos dias do ano. O temporal de domingo (27/12) deixou um morto pela enxurrada na Brasilândia, zona norte da capital, e fez o Rio dos Pombos transbordar em Roseira. Com o solo ainda úmido em alguns pontos, uma pancada forte isolada pode causar alagamento rápido.",
       "casa": "Nunca atravessar rua alagada a pé ou de carro; quem mora em encosta ou beira de córrego deve ter mochila pronta, alerta por SMS ativo (CEP para 40199) e sair ao primeiro sinal de risco.",
-      "atualizado": "2026-12-28",
+      "atualizado": "2026-12-29",
       "eventos": [
+        {
+          "data": "2026-12-29",
+          "titulo": "Painel de alertas do Cemaden: nenhum alerta em vigor no estado de São Paulo",
+          "url": "https://painelalertas.cemaden.gov.br/",
+          "fonte": "Cemaden",
+          "tipo": "oficial",
+          "novo": true
+        },
         {
           "data": "2026-12-27",
           "titulo": "Chuva provoca pontos de alagamento intransitáveis em SP; Defesa Civil emite alerta severo para a zona norte às 19h21",
           "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/27/defesa-civil-emite-alerta-severo-para-chuva-forte-em-sp-ha-risco-de-granizo-alagamentos-e-ventania.ghtml",
           "fonte": "g1 SP (cita a Defesa Civil, o CGE e a CET)",
           "tipo": "imprensa",
-          "novo": true
+          "novo": false
         },
         {
           "data": "2026-12-28",
@@ -4632,7 +4657,7 @@
           "url": "https://noticias.r7.com/sao-paulo/em-2-horas-chove-o-equivalente-a-12-dias-em-sp-tres-pessoas-sao-levadas-por-enxurrada-28122026/",
           "fonte": "R7 (cita a Defesa Civil e o CGE)",
           "tipo": "imprensa",
-          "novo": true
+          "novo": false
         },
         {
           "data": "2026-12-27",
@@ -4641,94 +4666,6 @@
           "fonte": "OVALE (cita a Prefeitura de Caçapava)",
           "tipo": "imprensa",
           "novo": false
-        },
-        {
-          "data": "2026-12-27",
-          "titulo": "Defesa Civil de SP emite alerta severo de temporal com raios, vento e chance de granizo para Guaratinguetá, Roseira e Taubaté às 14h56, depois de Caçapava e São José dos Campos às 13h56",
-          "url": "https://sampi.net.br/ovale/noticias/3027859/vale-do-paraiba/2026/12/alerta-severo-temporal-com-raios-atinge-guara-roseira-e-taubate",
-          "fonte": "OVALE (cita a Defesa Civil de SP)",
-          "tipo": "imprensa",
-          "novo": false
-        },
-        {
-          "data": "2026-12-27",
-          "titulo": "Inmet: aviso amarelo de tempestade hoje no Vale e na capital, com até 50 mm no dia, ventos de 40 a 60 km/h e granizo",
-          "url": "https://apiprevmet3.inmet.gov.br/aviso/getByID/56864",
-          "fonte": "Inmet",
-          "tipo": "oficial",
-          "novo": false
-        },
-        {
-          "data": "2026-12-27",
-          "titulo": "Após recordes de até 38,6 °C, Defesa Civil alerta para calor intenso e risco de temporais no Vale do Paraíba",
-          "url": "https://g1.globo.com/sp/vale-do-paraiba-regiao/verao/noticia/2026/12/27/apos-recordes-de-ate-386c-defesa-civil-alerta-para-calor-intenso-e-risco-de-temporais-no-vale-do-paraiba.ghtml",
-          "fonte": "g1 Vale do Paraíba (cita a Defesa Civil de SP)",
-          "tipo": "imprensa",
-          "novo": false
-        },
-        {
-          "data": "2026-12-26",
-          "titulo": "Defesa Civil de SP: onda de calor segue até quinta (31/12) e frente fria pode trazer temporais com granizo e rajadas de até 75 km/h no domingo e na segunda",
-          "url": "https://www.agenciasp.sp.gov.br/defesa-civil/defesa-civil-de-sp-alerta-que-onda-de-calor-seguira-por-todo-estado-com-temperaturas-de-ate-42-e-previsao-de-temporais/",
-          "fonte": "Defesa Civil do Estado de SP (Agência SP)",
-          "tipo": "oficial",
-          "novo": false
-        },
-        {
-          "data": "2026-12-26",
-          "titulo": "Painel de alertas do Cemaden: nenhum alerta no Vale, no Litoral Norte ou na capital",
-          "url": "https://painelalertas.cemaden.gov.br/",
-          "fonte": "Cemaden",
-          "tipo": "oficial",
-          "novo": false
-        },
-        {
-          "data": "2026-12-25",
-          "titulo": "Defesa Civil de SP: calor intenso até sábado, frente fria pode trazer temporais entre sábado e segunda (28/12) e janeiro deve ser mais quente que a média",
-          "url": "https://www.agenciasp.sp.gov.br/defesa-civil/onda-de-calor-defesa-civil-de-sp-alerta-para-temperaturas-elevadas-ate-sabado-e-janeiro-mais-quente-que-a-media/",
-          "fonte": "Defesa Civil do Estado de SP (Agência SP)",
-          "tipo": "oficial",
-          "novo": false
-        },
-        {
-          "data": "2026-12-24",
-          "titulo": "Inmet: aviso amarelo de tempestade no Vale e na capital em 27/12 (substitui o 56845)",
-          "url": "https://apiprevmet3.inmet.gov.br/aviso/getByID/56864",
-          "fonte": "Inmet",
-          "tipo": "oficial",
-          "novo": false
-        },
-        {
-          "data": "2026-12-24",
-          "titulo": "Defesa Civil emite alerta severo para chuva em Taubaté, Aparecida, Pindamonhangaba e Lagoinha (16h34)",
-          "url": "https://sampi.net.br/ovale/noticias/3027520/cidades/2026/12/defesa-civil-emite-alerta-severo-para-chuva-em-taubate-e-regiao",
-          "fonte": "OVALE (cita a Defesa Civil do Estado de SP)",
-          "tipo": "imprensa",
-          "novo": false
-        },
-        {
-          "data": "2026-12-23",
-          "titulo": "Chuva forte provoca quedas de árvores em São José e Defesa Civil emite alerta severo",
-          "url": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/23/chuva-forte-provoca-quedas-de-arvores-em-sao-jose-e-defesa-civil-emite-alerta-severo.ghtml",
-          "fonte": "g1 Vale do Paraíba",
-          "tipo": "imprensa",
-          "novo": false
-        },
-        {
-          "data": "2026-12-23",
-          "titulo": "Deslizamento de terra derruba sobrado de três andares em Franco da Rocha, na Grande SP, e mata duas pessoas",
-          "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/23/quem-sao-as-vitimas-do-deslizamento-de-terra-que-derrubou-sobrado-de-tres-andares-na-grande-sp.ghtml",
-          "fonte": "g1",
-          "tipo": "imprensa",
-          "novo": false
-        },
-        {
-          "data": "2026-12-23",
-          "titulo": "Cemaden: alertas moderados de deslizamento e de cheia em São José dos Campos e de cheia em Campos do Jordão",
-          "url": "https://painelalertas.cemaden.gov.br/",
-          "fonte": "Cemaden",
-          "tipo": "oficial",
-          "novo": false
         }
       ]
     },
@@ -4736,11 +4673,11 @@
       "id": "energia",
       "nome": "Energia",
       "pergunta": "Reservatórios, bandeira tarifária e apagões",
-      "nivel": "amarelo",
-      "valor": "A falta de luz do Natal foi resolvida, mas os temporais de fim de tarde seguem possíveis com o calor, e no domingo (27/12) dois postes caíram em Roseira. Reservatórios do Sudeste e Centro-Oeste em 61,3% (27/12), quase estáveis em 7 dias.",
-      "resumo": "O indicador segue amarelo pelo risco de novas quedas de energia com os temporais de fim de tarde previstos para os próximos dias no Vale e na capital, depois de um Natal com até 157 mil imóveis sem luz na Grande SP e bairros de São José dos Campos até três dias sem energia. Os reservatórios estão estáveis e a bandeira de janeiro é verde.",
+      "nivel": "verde",
+      "valor": "Reservatórios do Sudeste e Centro-Oeste em 61,3% (27/12), quase estáveis em 7 dias. Sem falta de luz grande em curso no Vale nem na capital.",
+      "resumo": "O indicador volta ao verde: a falta de luz do Natal na Grande SP e em São José dos Campos foi resolvida e não há queda grande de energia em curso no Vale nem na capital. Os reservatórios estão estáveis e a bandeira de janeiro é verde. Com o calor, pancadas isoladas de fim de tarde ainda podem derrubar árvores e fios.",
       "casa": "Lanterna, carregador portátil carregado e geladeira fechada ao máximo se a luz cair; quem usa remédio que vai na geladeira, como insulina, deve ter uma caixa térmica e gelo à mão.",
-      "atualizado": "2026-12-28",
+      "atualizado": "2026-12-29",
       "eventos": [
         {
           "data": "2026-12-25",
@@ -4821,10 +4758,10 @@
       "nome": "Clima espacial e nuclear",
       "pergunta": "Tempestade solar e usinas em zona de guerra",
       "nivel": "verde",
-      "valor": "Índice Kp máximo de 2,7 nas últimas 24 horas, sem tempestade geomagnética (a forte começa em 7).",
+      "valor": "Índice Kp máximo de 3,7 nas últimas 24 horas, sem tempestade geomagnética (a forte começa em 7).",
       "resumo": "O campo magnético da Terra está calmo, sem efeito em GPS, rádio ou rede elétrica. Nenhuma notícia nova de incidente na usina de Zaporizhzhia, na Ucrânia, nem no centro nuclear de Sarov, na Rússia, depois do acidente de 03/12.",
       "casa": "Nada a fazer além do kit de sempre.",
-      "atualizado": "2026-12-28",
+      "atualizado": "2026-12-29",
       "eventos": [
         {
           "data": "2026-12-04",
@@ -4857,7 +4794,7 @@
       "valor": "Pix e bancos funcionando; dados cadastrais de 471 mil chaves Pix da Neon expostos, sem efeito no dinheiro; sem ataques coordenados em SP.",
       "resumo": "Não há notícia de Pix ou bancos fora do ar. O Banco Central informou na terça (22/12) que nome, CPF, dados da conta e chave Pix de 471.843 clientes da Neon Pagamentos ficaram expostos de agosto a novembro, sem saldos, senhas ou extratos; é o sétimo incidente do tipo em 2026. Esse tipo de vazamento costuma ser usado em golpes por telefone e mensagem. A Selic segue em 13,75% ao ano.",
       "casa": "Um pouco de dinheiro em espécie e 30 dias de remédio de uso contínuo.",
-      "atualizado": "2026-12-28",
+      "atualizado": "2026-12-29",
       "eventos": [
         {
           "data": "2026-12-23",
