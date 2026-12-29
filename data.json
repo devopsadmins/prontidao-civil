@@ -1,6 +1,6 @@
 {
   "atualizado": "2026-12-29",
-  "hora": "06:02",
+  "hora": "17:33",
   "criterios": {
     "verde": "Nada novo, ou só repercussão de orientações antigas.",
     "amarelo": "Orientação nova ou ampliada (país novo, prazo maior, lei aprovada), incidente relevante de infraestrutura, ou algo que afete abastecimento ou energia no Brasil.",
@@ -433,8 +433,8 @@
       "data": "2026-12-29",
       "nivel": "vermelho",
       "intensidade": "leve",
-      "motivo": "O nível segue vermelho, em intensidade leve. Esta terça (29/12) é o último dia do aviso vermelho de onda de calor do Inmet, de grande perigo, o nível mais alto da sua escala, em todo o Vale do Paraíba, no Litoral Norte e na capital, com temperatura 5 °C acima da média e risco à saúde; ele vale até as 23h59. A Defesa Civil de SP diz que o calor segue até quinta (31/12). Na capital, a previsão é de 35 °C, umidade do ar perto de 32% à tarde e só pancadas isoladas. Não há alerta do Cemaden em SP. Fora do país, um navio de gás do Catar foi atingido em Ormuz na segunda (28/12), o quarto neste mês, sem feridos e sem efeito conhecido no Brasil.",
-      "brasil": "O Inmet mantém até as 23h59 desta terça (29/12) o aviso vermelho de onda de calor, de grande perigo, em todo o Vale do Paraíba, o Litoral Norte e a capital, com temperatura 5 °C acima da média e risco à saúde; não há aviso de tempestade do Inmet para o Vale nem para a capital hoje. A Defesa Civil de SP mantém o alerta de calor até quinta (31/12), com máximas de até 42 °C no oeste e no noroeste paulista. Na capital, o CGE prevê mínima de 22 °C, máxima de 35 °C, umidade do ar de 32% à tarde e pancadas isoladas, com potencial moderado de temporal. No Vale, a previsão é de sol com aumento de nuvens e pancadas à noite em algumas cidades. O temporal de domingo (27/12) deixou um morto na Brasilândia, zona norte da capital, e fez o Rio dos Pombos transbordar em Roseira, sem feridos. O Cemaden não tem alerta em vigor no estado de São Paulo. Pelo InfoDengue da semana 50, Ubatuba está no nível 3 de 4 de dengue. Os reservatórios das hidrelétricas do Sudeste estão em 61,3%, e a bandeira da conta de luz segue verde em janeiro. A isenção federal de impostos sobre gasolina e etanol vale até quinta (31/12). O Pix funciona normalmente. A Defesa Civil orienta beber água mesmo sem sede, evitar o sol e atividade física nos horários mais quentes, cuidar de crianças, idosos, pessoas com doença crônica e animais, nunca deixar criança ou animal dentro de carro parado, nunca atravessar rua alagada e ativar os alertas gratuitos pelo SMS 40199 com o CEP; emergência pelo 199 ou pelos Bombeiros no 193.",
+      "motivo": "O nível segue vermelho, em intensidade leve. O Inmet estendeu até quarta (30/12) o aviso vermelho de onda de calor, de grande perigo, o nível mais alto da sua escala, em todo o Vale do Paraíba, no Litoral Norte e na capital, com temperatura 5 °C acima da média e risco à saúde. A capital bateu nesta terça o recorde de calor do ano, 36,9 °C no Mirante de Santana às 15h, e no fim da tarde a Defesa Civil mandou alerta severo de chuva forte para as zonas central, norte e leste, enquanto o CGE pôs quatro áreas da cidade em estado de atenção para alagamentos. Não há alerta do Cemaden em SP. Fora do país, um navio de gás do Catar foi atingido em Ormuz na segunda (28/12), o quarto neste mês, sem feridos e sem efeito conhecido no Brasil.",
+      "brasil": "O Inmet estendeu até as 23h59 de quarta (30/12) o aviso vermelho de onda de calor, de grande perigo, em todo o Vale do Paraíba, o Litoral Norte e a capital, com temperatura 5 °C acima da média e risco à saúde; para quarta, há também aviso amarelo de baixa umidade, com ar entre 20% e 30%, que inclui a capital. A Defesa Civil de SP mantém o alerta de calor até quinta (31/12). Na capital, o Inmet marcou 36,9 °C no Mirante de Santana às 15h desta terça, o recorde do ano, e às 16h48 a Defesa Civil mandou aos celulares alerta severo de chuva forte e persistente, com raios e vento, para as zonas central, norte e leste; o CGE pôs as zonas leste, sudeste e norte e a Marginal Tietê em estado de atenção para alagamentos às 16h35. Em Taubaté, a Justiça mandou a Sabesp normalizar em 24 horas a água em bairros que estão com falta desde 23/12 e levar caminhão-pipa em até 8 horas; a Sabesp atribui a falta a oscilações de energia e ao calor. O Cemaden não tem alerta em vigor no estado de São Paulo. Pelo InfoDengue da semana 50, Ubatuba está no nível 3 de 4 de dengue. Os reservatórios das hidrelétricas do Sudeste estão em 61,3%, e a bandeira da conta de luz segue verde em janeiro. A isenção federal de impostos sobre gasolina e etanol vale até quinta (31/12). O Pix funciona normalmente. A Defesa Civil orienta beber água mesmo sem sede, evitar o sol e atividade física nos horários mais quentes, cuidar de crianças, idosos, pessoas com doença crônica e animais, nunca deixar criança ou animal dentro de carro parado, nunca atravessar rua alagada e ativar os alertas gratuitos pelo SMS 40199 com o CEP; emergência pelo 199 ou pelos Bombeiros no 193.",
       "guerra": "alta",
       "ciber": "alta"
     }
@@ -4511,10 +4511,18 @@
       "pergunta": "Dengue, chikungunya e surtos no Vale e no mundo",
       "nivel": "amarelo",
       "valor": "Ubatuba está no nível 3 de 4 de dengue na semana 50 (93 casos estimados, 95,5 por 100 mil habitantes). Jacareí desceu para o nível 2, São José dos Campos e Taubaté estão no nível 2, e a capital caiu para o nível 1.",
-      "resumo": "Pelo InfoDengue, Ubatuba, no Litoral Norte, tem transmissão sustentada de dengue, sem epidemia declarada na região; Jacareí e a capital saíram do nível 3. O aviso vermelho de onda de calor do Inmet, que vale até terça (29/12), traz risco à saúde, e a Defesa Civil de SP diz que o calor deve seguir até quinta (31/12). O calor e a chuva do El Niño favorecem o mosquito, e a água parada depois dos temporais aumenta os criadouros.",
+      "resumo": "Pelo InfoDengue, Ubatuba, no Litoral Norte, tem transmissão sustentada de dengue, sem epidemia declarada na região; Jacareí e a capital saíram do nível 3. O aviso vermelho de onda de calor do Inmet, que agora vale até quarta (30/12), traz risco à saúde, e a capital bateu o recorde de calor do ano nesta terça, com 36,9 °C. O calor e a chuva do El Niño favorecem o mosquito, e a água parada depois dos temporais aumenta os criadouros.",
       "casa": "Água sempre à mão, soro de reidratação oral, repelente e uma volta semanal pela casa para tirar água parada de pratos de vaso, calhas e baldes.",
       "atualizado": "2026-12-29",
       "eventos": [
+        {
+          "data": "2026-12-29",
+          "titulo": "Inmet estende o aviso vermelho (grande perigo) de onda de calor no Vale do Paraíba, no Litoral Norte e na capital até quarta (30/12), com risco à saúde",
+          "url": "https://apiprevmet3.inmet.gov.br/aviso/getByID/56912",
+          "fonte": "Inmet",
+          "tipo": "oficial",
+          "novo": true
+        },
         {
           "data": "2026-12-27",
           "titulo": "Inmet renova o aviso vermelho (grande perigo) de onda de calor no Vale do Paraíba, no Litoral Norte e na capital até terça (29/12), com risco à saúde",
@@ -4630,8 +4638,8 @@
       "nome": "Deslizamento e cheia",
       "pergunta": "Alertas do Cemaden e o rio Paraíba do Sul",
       "nivel": "verde",
-      "valor": "O Cemaden não tem alerta em vigor no estado de São Paulo, nem no Vale, no Litoral Norte ou na capital, e o Inmet não tem aviso de tempestade para o Vale nem para a capital nesta terça (29/12).",
-      "resumo": "O indicador volta ao verde: sem alerta do Cemaden em SP e com previsão de só pancadas isoladas nos últimos dias do ano. O temporal de domingo (27/12) deixou um morto pela enxurrada na Brasilândia, zona norte da capital, e fez o Rio dos Pombos transbordar em Roseira. Com o solo ainda úmido em alguns pontos, uma pancada forte isolada pode causar alagamento rápido.",
+      "valor": "O Cemaden não tem alerta em vigor no estado de São Paulo, nem no Vale, no Litoral Norte ou na capital. Na tarde desta terça (29/12), a Defesa Civil mandou alerta severo de chuva forte para as zonas central, norte e leste da capital.",
+      "resumo": "O indicador segue verde: sem alerta do Cemaden em SP. Na capital, o calor e a brisa do mar formaram pancadas fortes no fim da tarde desta terça, e o CGE pôs as zonas leste, sudeste e norte e a Marginal Tietê em estado de atenção para alagamentos. O temporal de domingo (27/12) deixou um morto pela enxurrada na Brasilândia, e uma pancada forte isolada ainda pode causar alagamento rápido.",
       "casa": "Nunca atravessar rua alagada a pé ou de carro; quem mora em encosta ou beira de córrego deve ter mochila pronta, alerta por SMS ativo (CEP para 40199) e sair ao primeiro sinal de risco.",
       "atualizado": "2026-12-29",
       "eventos": [
@@ -4641,6 +4649,22 @@
           "url": "https://painelalertas.cemaden.gov.br/",
           "fonte": "Cemaden",
           "tipo": "oficial",
+          "novo": false
+        },
+        {
+          "data": "2026-12-29",
+          "titulo": "CGE: estado de atenção para alagamentos nas zonas leste, sudeste e norte e na Marginal Tietê às 16h35",
+          "url": "https://www.cgesp.org/v3/noticias.jsp?id=56855",
+          "fonte": "CGE da Prefeitura de São Paulo",
+          "tipo": "oficial",
+          "novo": true
+        },
+        {
+          "data": "2026-12-29",
+          "titulo": "Defesa Civil emite alerta severo para chuva forte e persistente nas zonas central, norte e leste de São Paulo; capital bate recorde de calor do ano (36,9 °C)",
+          "url": "https://www1.folha.uol.com.br/cotidiano/2026/12/defesa-civil-emite-alerta-severo-para-chuva-forte-e-persistente-em-sao-paulo.shtml",
+          "fonte": "Folha de S.Paulo (cita a Defesa Civil, o Inmet e o CGE)",
+          "tipo": "imprensa",
           "novo": true
         },
         {
@@ -4758,7 +4782,7 @@
       "nome": "Clima espacial e nuclear",
       "pergunta": "Tempestade solar e usinas em zona de guerra",
       "nivel": "verde",
-      "valor": "Índice Kp máximo de 3,7 nas últimas 24 horas, sem tempestade geomagnética (a forte começa em 7).",
+      "valor": "Índice Kp máximo de 4 nas últimas 24 horas, sem tempestade geomagnética (a forte começa em 7).",
       "resumo": "O campo magnético da Terra está calmo, sem efeito em GPS, rádio ou rede elétrica. Nenhuma notícia nova de incidente na usina de Zaporizhzhia, na Ucrânia, nem no centro nuclear de Sarov, na Rússia, depois do acidente de 03/12.",
       "casa": "Nada a fazer além do kit de sempre.",
       "atualizado": "2026-12-29",
