@@ -1,6 +1,6 @@
 {
   "atualizado": "2026-12-30",
-  "hora": "06:03",
+  "hora": "17:33",
   "criterios": {
     "verde": "Nada novo, ou só repercussão de orientações antigas.",
     "amarelo": "Orientação nova ou ampliada (país novo, prazo maior, lei aprovada), incidente relevante de infraestrutura, ou algo que afete abastecimento ou energia no Brasil.",
@@ -442,8 +442,8 @@
       "data": "2026-12-30",
       "nivel": "vermelho",
       "intensidade": "leve",
-      "motivo": "O nível segue vermelho, em intensidade leve, no último dia do aviso vermelho de onda de calor do Inmet, de grande perigo, o nível mais alto da sua escala, que vale até as 23h59 desta quarta (30/12) em todo o Vale do Paraíba, no Litoral Norte e na capital, com temperatura 5 °C acima da média e risco à saúde. A Defesa Civil de SP diz que a capital chegou a 37,2 °C nesta terça (29/12) no Mirante de Santana, igualando o recorde de dezembro, e que nesta quarta pode chegar a 38 °C, o que seria o maior calor já medido na cidade; a capital tem ainda aviso amarelo de baixa umidade. Não há alerta do Cemaden em SP. Fora do país, a Rússia atacou Kiev horas antes da trégua de Ano-Novo, e Trump diz que os EUA conversam todos os dias com Cuba; o monitor não encontrou resposta militar cubana nem efeito no combustível do Brasil.",
-      "brasil": "O Inmet mantém até as 23h59 desta quarta (30/12) o aviso vermelho de onda de calor, de grande perigo, em todo o Vale do Paraíba, o Litoral Norte e a capital, com temperatura 5 °C acima da média e risco à saúde, e aviso amarelo de baixa umidade das 10h às 21h, com ar entre 20% e 30%, que inclui a capital. Até agora o Inmet não renovou o aviso para quinta; a Defesa Civil de SP mantém o alerta de calor até quinta (31/12). Na capital, a Defesa Civil diz que os termômetros chegaram a 37,2 °C nesta terça no Mirante de Santana, igualando o recorde de dezembro, e que nesta quarta podem chegar a 38 °C, acima do recorde da cidade, de 37,8 °C em outubro de 2014; o CGE prevê máxima de 36 °C, umidade mínima de 29% e baixo potencial de tempestade. Em Taubaté, a Justiça mandou a Sabesp normalizar a água em bairros que estavam com falta desde 23/12. O Cemaden não tem alerta em vigor no estado de São Paulo. Pelo InfoDengue da semana 50, Ubatuba está no nível 3 de 4 de dengue. Os reservatórios das hidrelétricas do Sudeste estão em 61,3%, e a bandeira da conta de luz segue verde em janeiro. A isenção federal de impostos sobre gasolina e etanol vence nesta quinta (31/12), e o monitor não achou anúncio de nova prorrogação. O Pix funciona normalmente. A Defesa Civil orienta beber água mesmo sem sede, evitar o sol e atividade física nos horários mais quentes, ficar em lugar ventilado, cuidar de crianças, idosos e pessoas com doença crônica, nunca deixar criança ou animal dentro de carro parado e ativar os alertas gratuitos pelo SMS 40199 com o CEP; emergência pelo 199 ou pelos Bombeiros no 193.",
+      "motivo": "O nível segue vermelho, em intensidade leve: o Inmet estendeu até as 23h59 de sábado (02/01) o aviso vermelho de onda de calor, de grande perigo, o nível mais alto da sua escala, em todo o Vale do Paraíba, no Litoral Norte e na capital, com temperatura 5 °C acima da média e risco à saúde. A Defesa Civil de SP diz que a capital registrou 37,2 °C nesta quarta (30/12) pelo segundo dia seguido, igualando o recorde de dezembro, e que o calor segue até quinta; para sábado, prevê chuva em todo o estado, com possibilidade de temporais com raios, rajadas de vento e granizo. A Secretaria da Saúde de SP pediu aos municípios que preparem a rede de urgência para o calor. Não há alerta do Cemaden em SP. Fora do país, os EUA prometem seguir até uma Cuba livre, sem resposta militar cubana até agora, e Rússia e Ucrânia trocaram ataques antes da trégua de Ano-Novo; o monitor não encontrou efeito no combustível do Brasil.",
+      "brasil": "O Inmet estendeu até as 23h59 de sábado (02/01) o aviso vermelho de onda de calor, de grande perigo, em todo o Vale do Paraíba, o Litoral Norte e a capital, com temperatura 5 °C acima da média por mais de cinco dias e risco à saúde. Na capital, a Defesa Civil de SP diz que os termômetros marcaram 37,2 °C nesta quarta (30/12), igualando pelo segundo dia seguido o recorde de dezembro, e que ainda podem chegar a 37,8 °C, o maior calor já medido na cidade; o calor segue até quinta (31/12), a capital deve ter temperatura mais amena na sexta (1º) e, no sábado, há previsão de chuva em todo o estado, com possibilidade de temporais com raios, rajadas de vento e granizo. A Secretaria da Saúde de SP emitiu alerta aos municípios para reforçar a rede de urgência durante a onda de calor. Na Grande SP, um vazamento numa adutora da Sabesp em Cotia pode afetar a água em sete cidades da região oeste, com normalização prevista para pelo menos 48 horas depois do reparo, e a Sabesp pede consumo só para o essencial; os mananciais da Grande SP estão em 79,2%. O Cemaden não tem alerta em vigor no estado de São Paulo. Pelo InfoDengue da semana 51, nenhuma cidade do Vale está acima do nível 2 de 4 de dengue; Ubatuba desceu do nível 3. Os reservatórios das hidrelétricas do Sudeste estão em 61,3%, e a bandeira da conta de luz segue verde em janeiro. A isenção federal de impostos sobre gasolina e etanol vence nesta quinta (31/12), e o monitor não achou anúncio de nova prorrogação. O Pix funciona normalmente. A Defesa Civil orienta beber água mesmo sem sede, evitar o sol entre 10h e 16h, ficar em lugar ventilado, oferecer água a crianças, idosos e pessoas que precisam de ajuda, nunca deixar pessoas ou animais dentro de carro estacionado e ativar os alertas gratuitos pelo SMS 40199 com o CEP; emergência pelo 199 ou pelos Bombeiros no 193.",
       "guerra": "alta",
       "ciber": "alta"
     }
@@ -1856,16 +1856,24 @@
       "paises": [
         "192"
       ],
-      "resumo": "Na madrugada de 28/12, caças F-35 dos EUA lançaram 32 bombas sobre uma instalação militar e um estaleiro naval no porto de Havana; Trump diz que o alvo era um programa de drones e mísseis, e Cuba nega ter armas ofensivas e fala em um ferido. No mesmo dia, Cuba rompeu relações diplomáticas com os EUA, e Brasil, Canadá e México condenaram o ataque em nota conjunta. Em 29/12, o Conselho de Segurança da ONU se reuniu em emergência e terminou sem votar medida; o secretário-geral disse que o ataque violou o direito internacional, e o embaixador do Brasil chamou a justificativa dos EUA de, no mínimo, uma ficção, enquanto Colômbia e Argentina apoiaram os EUA. Trump diz que a primeira fase não é o fim, mas também disse que o secretário de Estado, Marco Rubio, conversa com autoridades cubanas todos os dias sobre os termos dos EUA, e sugeriu que o Irã pode ter fornecido parte das armas atacadas. Cuba pôs soldados e policiais nas ruas de Havana e mantém a população mobilizada, mas até a manhã de 30/12 o monitor não encontrou resposta militar cubana nem novo ataque dos EUA. Por isso a classificação segue elevada, e não ativa.",
+      "resumo": "Na madrugada de 28/12, caças F-35 dos EUA lançaram 32 bombas sobre uma instalação militar e um estaleiro naval no porto de Havana; Trump diz que o alvo era um programa de drones e mísseis, e Cuba nega ter armas ofensivas. No mesmo dia, Cuba rompeu relações diplomáticas com os EUA, e Brasil, Canadá e México condenaram o ataque em nota conjunta. Em 29/12, o Conselho de Segurança da ONU se reuniu em emergência sem votar medida; o embaixador do Brasil chamou a justificativa dos EUA de, no mínimo, uma ficção, e aliados europeus, China e Rússia também condenaram o ataque. Na mesma noite, numa reunião com governos aliados da região, entre eles Argentina, Colômbia e El Salvador, Trump prometeu continuar até haver uma Cuba livre, enquanto diz que o secretário de Estado conversa com Cuba todos os dias. Em 30/12, o presidente cubano disse que o país não vai se ajoelhar e mantém a população mobilizada, mas o monitor não encontrou resposta militar cubana nem novo ataque dos EUA. Por isso a classificação segue elevada, e não ativa.",
       "impacto": "Tensão militar no Caribe. O petróleo fechou em leve queda em 29/12, e o monitor não encontrou efeito em energia, combustível ou abastecimento no Brasil.",
       "eventos": [
+        {
+          "data": "2026-12-29",
+          "titulo": "Em reunião com aliados latino-americanos, Trump promete seguir até uma Cuba livre; Díaz-Canel diz que Cuba não vai se ajoelhar",
+          "url": "https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies",
+          "fonte": "NPR",
+          "tipo": "imprensa",
+          "novo": true
+        },
         {
           "data": "2026-12-29",
           "titulo": "Trump diz que os EUA conversam com Cuba todos os dias depois dos ataques e sugere que o Irã pode ter fornecido as armas atacadas",
           "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo",
           "fonte": "BBC",
           "tipo": "imprensa",
-          "novo": true
+          "novo": false
         },
         {
           "data": "2026-12-29",
@@ -4990,11 +4998,35 @@
       "nome": "Saúde e epidemias",
       "pergunta": "Dengue, chikungunya e surtos no Vale e no mundo",
       "nivel": "amarelo",
-      "valor": "Ubatuba está no nível 3 de 4 de dengue na semana 50 (93 casos estimados, 95,5 por 100 mil habitantes). Jacareí desceu para o nível 2, São José dos Campos e Taubaté estão no nível 2, e a capital caiu para o nível 1.",
-      "resumo": "Pelo InfoDengue, Ubatuba, no Litoral Norte, tem transmissão sustentada de dengue, sem epidemia declarada na região; Jacareí e a capital saíram do nível 3. O aviso vermelho de onda de calor do Inmet, que traz risco à saúde, vale até o fim desta quarta (30/12), e a Defesa Civil de SP diz que a capital pode chegar a 38 °C hoje, depois de igualar o recorde de dezembro, com 37,2 °C, nesta terça. O calor e a chuva do El Niño favorecem o mosquito, e a água parada depois dos temporais aumenta os criadouros.",
+      "valor": "Nenhuma cidade do Vale passa do nível 2 de 4 de dengue na semana 51; Ubatuba desceu do nível 3 (57 casos estimados) e a capital está no nível 2. O aviso vermelho de onda de calor do Inmet, com risco à saúde, vale até sábado (02/01).",
+      "resumo": "Pelo InfoDengue da semana 51, a transmissão sustentada de dengue em Ubatuba recuou, e nenhuma cidade do Vale está acima do nível 2. O indicador segue amarelo por aviso oficial de saúde: o Inmet estendeu até sábado (02/01) o aviso vermelho de onda de calor, com risco à saúde, e a Secretaria da Saúde de SP pediu aos municípios que reforcem a rede de urgência. O calor e a chuva do El Niño favorecem o mosquito, e a água parada depois dos temporais aumenta os criadouros.",
       "casa": "Água sempre à mão, soro de reidratação oral, repelente e uma volta semanal pela casa para tirar água parada de pratos de vaso, calhas e baldes.",
       "atualizado": "2026-12-30",
       "eventos": [
+        {
+          "data": "2026-12-30",
+          "titulo": "Inmet estende o aviso vermelho (grande perigo) de onda de calor no Vale do Paraíba, no Litoral Norte e na capital até sábado (02/01), com risco à saúde",
+          "url": "https://apiprevmet3.inmet.gov.br/aviso/getByID/56934",
+          "fonte": "Inmet",
+          "tipo": "oficial",
+          "novo": true
+        },
+        {
+          "data": "2026-12-30",
+          "titulo": "Defesa Civil de SP: capital marca 37,2 °C pelo segundo dia seguido, recorde de dezembro; Secretaria da Saúde alerta municípios para a onda de calor",
+          "url": "https://www.agenciasp.sp.gov.br/defesa-civil/cidade-de-sao-paulo-registra-372c-pelo-2o-dia-seguido-recorde-para-dezembro-e-defesa-civil-mantem-alerta-para-calor/",
+          "fonte": "Defesa Civil do Estado de São Paulo (Agência SP)",
+          "tipo": "oficial",
+          "novo": true
+        },
+        {
+          "data": "2026-12-30",
+          "titulo": "InfoDengue: nenhuma cidade do Vale acima do nível 2 de 4; Ubatuba desce do nível 3 (semana epidemiológica 51)",
+          "url": "https://info.dengue.mat.br/",
+          "fonte": "InfoDengue (Fiocruz e FGV)",
+          "tipo": "oficial",
+          "novo": true
+        },
         {
           "data": "2026-12-29",
           "titulo": "Inmet estende o aviso vermelho (grande perigo) de onda de calor no Vale do Paraíba, no Litoral Norte e na capital até quarta (30/12), com risco à saúde",
@@ -5009,7 +5041,7 @@
           "url": "https://www.agenciasp.sp.gov.br/defesa-civil/defesa-civil-de-sp-monitora-onda-de-calor-e-alerta-para-possibilidade-de-novo-recorde-historico-de-temperatura-na-capital/",
           "fonte": "Defesa Civil do Estado de São Paulo (Agência SP)",
           "tipo": "oficial",
-          "novo": true
+          "novo": false
         },
         {
           "data": "2026-12-27",
@@ -5066,22 +5098,6 @@
           "fonte": "InfoDengue (Fiocruz e FGV)",
           "tipo": "oficial",
           "novo": false
-        },
-        {
-          "data": "2026-12-09",
-          "titulo": "Nipah virus outbreak kills five people in southern India",
-          "url": "https://www.aljazeera.com/news/2026/12/9/nipah-virus-outbreak-kills-five-people-in-southern-india",
-          "fonte": "Al Jazeera",
-          "tipo": "imprensa",
-          "novo": false
-        },
-        {
-          "data": "2026-12-09",
-          "titulo": "Índia põe mais de 400 pessoas em quarentena após mortes por vírus Nipah",
-          "url": "https://www.aljazeera.com/news/2026/12/9/india-quarantines-over-400-people-after-nipah-outbreak-deaths",
-          "fonte": "Al Jazeera",
-          "tipo": "imprensa",
-          "novo": false
         }
       ]
     },
@@ -5091,7 +5107,7 @@
       "pergunta": "Diesel, gasolina, greves e a Via Dutra",
       "nivel": "verde",
       "valor": "Sem falta nos postos nem greve convocada. A isenção federal sobre gasolina e etanol vence nesta quinta (31/12). Ormuz segue fechado.",
-      "resumo": "Não há notícia de falta de combustível nos postos do Vale nem de greve de caminhoneiros ou petroleiros marcada. Os ataques a navios em Ormuz mantêm o risco no preço do diesel. A isenção de PIS, Cofins e Cide na gasolina e no etanol, que pela Fazenda tira R$ 0,89 do litro da gasolina, vence nesta quinta (31/12), e o monitor não achou anúncio de nova prorrogação até a manhã de hoje.",
+      "resumo": "Não há notícia de falta de combustível nos postos do Vale nem de greve de caminhoneiros ou petroleiros marcada. Os ataques a navios em Ormuz mantêm o risco no preço do diesel. A isenção de PIS, Cofins e Cide na gasolina e no etanol, que pela Fazenda tira R$ 0,89 do litro da gasolina, vence nesta quinta (31/12), e o monitor não achou anúncio de nova prorrogação até a tarde de hoje.",
       "casa": "Manter o tanque acima da metade enquanto Ormuz estiver fechado.",
       "atualizado": "2026-12-30",
       "eventos": [
@@ -5126,8 +5142,8 @@
       "nome": "Deslizamento e cheia",
       "pergunta": "Alertas do Cemaden e o rio Paraíba do Sul",
       "nivel": "verde",
-      "valor": "O Cemaden não tem alerta em vigor no estado de São Paulo, nem no Vale, no Litoral Norte ou na capital. O CGE não registra ponto de alagamento na capital nesta manhã.",
-      "resumo": "O indicador segue verde: sem alerta do Cemaden em SP. Para esta quarta (30/12), o CGE prevê baixo potencial de tempestade na capital, depois das pancadas fortes de fim de tarde desta terça. O temporal de domingo (27/12) deixou um morto pela enxurrada na Brasilândia, e uma pancada forte isolada ainda pode causar alagamento rápido.",
+      "valor": "O Cemaden não tem alerta em vigor no estado de São Paulo, nem no Vale, no Litoral Norte ou na capital.",
+      "resumo": "O indicador segue verde: sem alerta do Cemaden em SP. A Defesa Civil de SP prevê chuva em todo o estado no sábado (02/01), com possibilidade de temporais com raios, rajadas de vento e granizo, e uma pancada forte ainda pode causar alagamento rápido.",
       "casa": "Nunca atravessar rua alagada a pé ou de carro; quem mora em encosta ou beira de córrego deve ter mochila pronta, alerta por SMS ativo (CEP para 40199) e sair ao primeiro sinal de risco.",
       "atualizado": "2026-12-30",
       "eventos": [
