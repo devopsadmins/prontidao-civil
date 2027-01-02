@@ -1,6 +1,6 @@
 {
   "atualizado": "2027-01-02",
-  "hora": "00:35",
+  "hora": "06:03",
   "criterios": {
     "verde": "Nada novo, ou só repercussão de orientações antigas.",
     "amarelo": "Orientação nova ou ampliada (país novo, prazo maior, lei aprovada), incidente relevante de infraestrutura, ou algo que afete abastecimento ou energia no Brasil.",
@@ -469,8 +469,8 @@
       "data": "2027-01-02",
       "nivel": "vermelho",
       "intensidade": "leve",
-      "motivo": "O nível segue vermelho, em intensidade leve, pelos critérios fixos: em Caçapava, no Vale, segue a emergência hídrica depois de dias de falta de água em bairros abastecidos pela Sabesp, e o Inmet mantém aviso amarelo de tempestade neste sábado (02/01) e no domingo (03/01) no Vale, no Litoral Norte e na capital, com até 50 mm por dia, ventos de 40 a 60 km/h e granizo. O aviso vermelho de onda de calor saiu da lista de avisos em vigor do Inmet, mas a página do aviso ainda indica fim às 23h59 deste sábado. Fora do país, EUA e Israel retomaram na noite de sexta (01/01) os grandes ataques ao Irã, e o Irã respondeu com mísseis contra Israel e países do Golfo; o petróleo deve subir na reabertura do mercado, no domingo à noite, o que pesa no combustível, mas por enquanto não há falta nem reajuste anunciado no Brasil.",
-      "brasil": "O Inmet mantém aviso amarelo de tempestade neste sábado (02/01) e já emitiu aviso igual para o domingo (03/01) no Vale do Paraíba, no Litoral Norte e na capital, com até 50 mm por dia, ventos de 40 a 60 km/h e granizo. O aviso vermelho de onda de calor, de grande perigo, não aparece mais na lista de avisos em vigor do Inmet nesta madrugada, mas a página do aviso ainda indica fim às 23h59 deste sábado; o monitor não achou anúncio de cancelamento. Na sexta (1º), com o calor e a chegada de uma frente fria, a Defesa Civil emitiu 16 alertas no estado, um deles para a região entre Lorena e Cunha, no Vale, por chuva forte, raios, rajadas de vento e granizo. No Vale, Caçapava segue em emergência hídrica por 180 dias depois de dias de falta de água em bairros abastecidos pela Sabesp, e em Taubaté a Justiça mandou a Sabesp normalizar o abastecimento. O Cemaden não tem alerta em vigor no Vale, no Litoral Norte nem na capital. Pelo InfoDengue da semana 51, nenhuma cidade do Vale está acima do nível 2 de 4 de dengue. Os reservatórios das hidrelétricas do Sudeste estão em 61,2%, e a bandeira da conta de luz segue verde em janeiro. Com a retomada dos ataques ao Irã, o petróleo deve subir quando o mercado reabrir, no domingo à noite; a isenção federal sobre a gasolina vale até 31/01, e não há falta nos postos nem reajuste anunciado pela Petrobras. O Pix funciona normalmente. A Defesa Civil orienta não se abrigar sob árvores nem atravessar ruas alagadas durante temporal, beber água mesmo sem sede e ativar os alertas gratuitos pelo SMS 40199 com o CEP; emergência pelo 199 ou pelos Bombeiros no 193.",
+      "motivo": "O nível segue vermelho, em intensidade leve, pelos critérios fixos: em Caçapava, no Vale, segue a emergência hídrica depois de dias de falta de água em bairros abastecidos pela Sabesp, e o Inmet mantém aviso amarelo de tempestade neste sábado (02/01) e no domingo (03/01) no Vale, no Litoral Norte e na capital, com até 50 mm por dia, ventos de 40 a 60 km/h e granizo. O aviso vermelho de onda de calor saiu da lista de avisos em vigor do Inmet, mas a página do aviso ainda indica fim às 23h59 deste sábado. Fora do país, a guerra do Irã voltou com força: depois dos ataques de EUA e Israel na noite de sexta (01/01), o Irã atacou Israel e bases dos EUA no Golfo neste sábado, e um homem morreu em Dubai atingido por destroços; o petróleo deve subir na reabertura do mercado, no domingo à noite, o que pesa no combustível, mas por enquanto não há falta nem reajuste anunciado no Brasil.",
+      "brasil": "O Inmet mantém aviso amarelo de tempestade neste sábado (02/01) e já emitiu aviso igual para o domingo (03/01) no Vale do Paraíba, no Litoral Norte e na capital, com até 50 mm por dia, ventos de 40 a 60 km/h e granizo. O aviso vermelho de onda de calor, de grande perigo, não aparece mais na lista de avisos em vigor do Inmet neste sábado, mas a página do aviso ainda indica fim às 23h59 deste sábado; o monitor não achou anúncio de cancelamento. Na sexta (1º), com o calor e a chegada de uma frente fria, a Defesa Civil emitiu 16 alertas no estado, um deles para a região entre Lorena e Cunha, no Vale, por chuva forte, raios, rajadas de vento e granizo. No Vale, Caçapava segue em emergência hídrica por 180 dias depois de dias de falta de água em bairros abastecidos pela Sabesp, e em Taubaté a Justiça mandou a Sabesp normalizar o abastecimento. O Cemaden não tem alerta em vigor no Vale, no Litoral Norte nem na capital, e na capital o CGE prevê máxima de 29 °C e pancadas isoladas à tarde. Pelo InfoDengue da semana 51, nenhuma cidade do Vale está acima do nível 2 de 4 de dengue. Os reservatórios das hidrelétricas do Sudeste estão em 61,2%, e a bandeira da conta de luz segue verde em janeiro. Com a retomada dos ataques ao Irã, o petróleo deve subir quando o mercado reabrir, no domingo à noite; a isenção federal sobre a gasolina vale até 31/01, e não há falta nos postos nem reajuste anunciado pela Petrobras. O Pix funciona normalmente. A Defesa Civil orienta não se abrigar sob árvores nem atravessar ruas alagadas durante temporal, beber água mesmo sem sede e ativar os alertas gratuitos pelo SMS 40199 com o CEP; emergência pelo 199 ou pelos Bombeiros no 193.",
       "guerra": "alta",
       "ciber": "alta"
     }
@@ -855,9 +855,25 @@
         "422"
       ],
       "desde": "2026-02-28",
-      "resumo": "Guerra iniciada em 28/02/2026, que tinha baixado de intensidade em julho e seguia num impasse, com o bloqueio dos EUA aos portos do Irã, ataques iranianos a navios em Ormuz e mísseis dos houthis contra a Arábia Saudita. Na noite de sexta (01/01), a partir das 20h08 de Brasília, EUA e Israel retomaram os grandes ataques ao Irã, os primeiros em mais de três meses, com explosões em Teerã, Mashhad, Isfahan, Bandar Abbas e outras cidades; os EUA dizem ter usado a bomba GBU-43, a mais potente fora das nucleares, numa ilha da Guarda Revolucionária em Ormuz. Segundo a AP, Israel mirou o líder supremo Mojtaba Khamenei, cujo destino não se sabe; a agência iraniana Tasnim diz que Saeed Jalili, representante do líder no conselho de segurança, morreu, sem confirmação independente. Os números de vítimas divergem e ainda são parciais: a agência Fars fala em 2 mortos e 20 feridos em Mashhad, e a TV estatal, na morte de uma criança de 2 anos e 8 feridos em outro ataque. O Irã respondeu com mísseis contra Israel, que suspendeu os voos civis, e Arábia Saudita, Kuwait e Emirados dizem ter interceptado ataques; o Irã ameaça uma guerra sem limite geográfico, e a internet no país está quase toda cortada, segundo a NetBlocks. Autoridades dos EUA dizem que a operação deve durar vários dias, Trump dá entrevista neste sábado às 11h de Brasília, e os democratas, que assumem o Congresso no domingo, prometem votar o fim da guerra na semana que vem.",
+      "resumo": "Guerra iniciada em 28/02/2026, que tinha baixado de intensidade em julho e seguia num impasse, com o bloqueio dos EUA aos portos do Irã, ataques iranianos a navios em Ormuz e mísseis dos houthis contra a Arábia Saudita. Na noite de sexta (01/01), a partir das 20h08 de Brasília, EUA e Israel retomaram os grandes ataques ao Irã, os primeiros em mais de três meses, com explosões em Teerã, Mashhad, Isfahan e outras cidades; os EUA dizem ter usado a bomba GBU-43, a mais potente fora das nucleares, numa ilha iraniana em Ormuz. A TV estatal iraniana Press TV confirmou a morte de Saeed Jalili, representante do líder supremo no conselho de segurança; Trump disse ao New York Times acreditar que o líder supremo Mojtaba Khamenei e o chefe da Guarda Revolucionária também morreram, o que não foi confirmado. Neste sábado (02/01), o Irã disse ter atacado bases dos EUA em quatro países do Golfo, e o Catar condenou ataques iranianos contra seu território e contra Jordânia, Emirados, Bahrein, Arábia Saudita, Omã e Kuwait. Em Dubai, destroços de uma interceptação mataram um homem e feriram duas pessoas, e os Emirados pediram aos moradores que ficassem em casa; Israel também é alvo de mísseis e suspendeu os voos civis. Os números de vítimas no Irã ainda são parciais, a internet no país está quase toda cortada, e os democratas, que assumem o Congresso dos EUA no domingo, prometem votar o fim da guerra.",
       "impacto": "É o conflito que mais pesa no preço do combustível no Brasil. O Brent passou de US$ 88 em 31/12 com os relatos de novo ataque, e um indicador negociado no fim de semana apontava alta de quase 10% no petróleo dos EUA para a reabertura do mercado no domingo à noite, segundo a NBC. Trump ameaçou destruir a energia do Irã se o país atacar o setor de energia da região, e ataques iranianos já danificaram instalações nos Emirados, no Kuwait e na Arábia Saudita neste ano. A isenção federal sobre a gasolina vale até 31/01.",
       "eventos": [
+        {
+          "data": "2027-01-02",
+          "titulo": "Irã ataca bases dos EUA no Golfo; destroços de interceptação matam um homem em Dubai, e o Catar condena ataques contra sete países da região",
+          "url": "https://www.aljazeera.com/news/2027/1/2/alerts-issued-as-iran-attacks-gulf-nations-in-response-to-us-israel-strikes",
+          "fonte": "Al Jazeera",
+          "tipo": "imprensa",
+          "novo": true
+        },
+        {
+          "data": "2027-01-02",
+          "titulo": "TV estatal iraniana confirma a morte de Saeed Jalili nos ataques; o destino do líder supremo Mojtaba Khamenei não foi confirmado",
+          "url": "https://www.aljazeera.com/news/2027/1/2/who-was-saeed-jalili-top-iranian-official-confirmed-dead-in-strikes",
+          "fonte": "Al Jazeera",
+          "tipo": "imprensa",
+          "novo": true
+        },
         {
           "data": "2027-01-02",
           "titulo": "EUA e Israel retomam os grandes ataques ao Irã na noite de 01/01, os primeiros em mais de três meses; Irã responde com mísseis contra Israel, e Arábia Saudita, Kuwait e Emirados dizem ter interceptado ataques",
@@ -1341,9 +1357,17 @@
         "804"
       ],
       "desde": "2022-02-24",
-      "resumo": "Guerra em curso desde 2022, sem avanço nas conversas por um cessar-fogo completo. Os EUA mediaram três tréguas de 48 horas no fim do ano; a de Natal, de 24 a 25/12, em grande parte se manteve, mas logo depois mísseis russos atingiram Kiev e deixaram parte da cidade sem água e sem luz. Nas horas antes da trégua de Ano-Novo, a Rússia voltou a atacar Kiev e a rede de energia, e um ataque de drones ucranianos matou 23 pessoas em Lgov, na região russa de Kursk, segundo o governador local. A trégua de Ano-Novo começou às 18h de Brasília de quarta (30/12), vai até a noite de 1º/01 e em grande parte se mantém, segundo a BBC, mas os dois lados se acusam de violações, e a Ucrânia diz que um drone russo matou um garoto de 16 anos em Kharkiv. Na quinta (31/12), mais 700 prisioneiros foram libertados, completando a maior troca até agora, e Putin e Trump falaram sobre uma nova rodada de negociação em janeiro; a terceira trégua está marcada para 6 e 7/01, no Natal ortodoxo. A companhia de água de Kiev mantém o pedido para que os moradores guardem água para pelo menos três dias, e ao longo de 2026 mísseis russos caíram na Polônia e drones entraram no espaço aéreo da Moldávia e da Romênia.",
+      "resumo": "Guerra em curso desde 2022, sem avanço nas conversas por um cessar-fogo completo. Os EUA mediaram três tréguas de 48 horas no fim do ano; a de Natal em grande parte se manteve, mas logo depois mísseis russos atingiram Kiev e deixaram parte da cidade sem água e sem luz. A trégua de Ano-Novo terminou às 18h01 de Brasília de sexta (01/01); ela parou os grandes ataques de longa distância, mas não os combates na frente, e a Ucrânia diz que violações russas mataram 6 civis, enquanto a Rússia acusa a Ucrânia de mais de 4 mil violações. Minutos depois do fim da trégua, a força aérea ucraniana alertou para um míssil balístico sobre Chernihiv e para bombas guiadas em Sumy, Zaporíjia e Donetsk, sem vítimas informadas. A terceira trégua, do Natal ortodoxo, está marcada de 5 a 7/01, e Putin e Trump falaram sobre uma nova rodada de negociação em janeiro. A companhia de água de Kiev mantém o pedido para que os moradores guardem água para pelo menos três dias, e ao longo de 2026 mísseis russos caíram na Polônia e drones entraram no espaço aéreo da Moldávia e da Romênia.",
       "impacto": "Pressão sobre energia na Europa e risco de incidentes no flanco leste da OTAN.",
       "eventos": [
+        {
+          "data": "2027-01-02",
+          "titulo": "Trégua de Ano-Novo termina na noite de 01/01; Ucrânia relata míssil balístico, drones e bombas guiadas logo depois, sem vítimas informadas",
+          "url": "https://thedefensepost.com/2027/01/01/ukraine-reports-ballistic-missile-drones-as-new-year-truce-with-russia-expires/",
+          "fonte": "The Defense Post",
+          "tipo": "imprensa",
+          "novo": true
+        },
         {
           "data": "2026-12-31",
           "titulo": "Trégua de Ano-Novo em grande parte se mantém, com acusações de violação dos dois lados; drone mata garoto em Kharkiv e mais 700 prisioneiros são trocados",
@@ -1807,9 +1831,17 @@
         "180",
         "646"
       ],
-      "resumo": "No leste da República Democrática do Congo, o Exército combate uma aliança rebelde que inclui o M23, grupo apoiado por Ruanda, que nega. Os rebeldes controlam Goma e Bukavu desde o começo de 2025. Em 20/12, moradores disseram que eles tomaram Sange, a cerca de 35 km de Uvira; o governo local nega. Os acordos de paz mediados pelos EUA e pelo Catar não pararam os combates.",
+      "resumo": "No leste da República Democrática do Congo, o Exército combate uma aliança rebelde apoiada por Ruanda, que nega; desde outubro ela se chama FRN, é liderada pelo ex-presidente Joseph Kabila e inclui o M23. Os rebeldes controlam Goma e Bukavu desde o começo de 2025 e avançaram rumo a Uvira em novembro; mais de 665 mil pessoas fugiram dos combates no Kivu do Sul desde então, segundo a ONU. Em 31/12, governo e rebeldes acertaram uma pausa humanitária de um mês em todas as frentes, a partir das 17h de Brasília daquele dia, com mediação dos EUA e do Catar, para deixar a ajuda chegar; ela pode ser prorrogada. Os acordos de paz anteriores não pararam os combates.",
       "impacto": "Regional: mais de 7 milhões de deslocados e pressão sobre minerais usados em eletrônicos.",
       "eventos": [
+        {
+          "data": "2026-12-31",
+          "titulo": "Governo e rebeldes da FRN acertam pausa humanitária de um mês em todas as frentes do leste",
+          "url": "https://www.thestar.com.my/news/world/2027/01/01/congo-and-rwanda-backed-rebels-announce-one-month-pause-in-fighting-in-east",
+          "fonte": "The Star (Reuters)",
+          "tipo": "imprensa",
+          "novo": true
+        },
         {
           "data": "2026-12-22",
           "titulo": "Rebeldes teriam tomado Sange, perto de Uvira; autoridades negam",
@@ -2252,9 +2284,17 @@
       "paises": [
         "170"
       ],
-      "resumo": "A violência entre o Estado e grupos armados cresceu desde a posse do novo presidente, em agosto. Em 13/12, um ataque com drone explosivo matou seis soldados perto da fronteira com a Venezuela. Em 27/12, outro ataque com drones feriu um militar em El Zulia. O governo faz bombardeios contra os grupos.",
+      "resumo": "A violência entre o Estado e grupos armados cresceu desde a posse do novo presidente, em agosto, que suspendeu as conversas de paz. Em 13/12, um ataque com drone explosivo matou seis soldados perto da fronteira com a Venezuela. Na madrugada de 01/01, um bombardeio do governo matou 31 integrantes de um grupo de narcotráfico num acampamento em La Guajira, no norte do país, o ataque aéreo mais letal do atual governo, segundo o presidente. Horas depois, um carro-bomba explodiu num batalhão em Pamplona, perto da Venezuela, num ataque atribuído pelo Exército ao ELN; o presidente disse que dois civis morreram.",
       "impacto": "Perto do Brasil: a Colômbia faz fronteira com o Amazonas. O monitor não encontrou efeito no lado brasileiro.",
       "eventos": [
+        {
+          "data": "2027-01-01",
+          "titulo": "Bombardeio mata 31 integrantes de grupo armado em La Guajira; carro-bomba atribuído ao ELN mata dois civis em Pamplona",
+          "url": "https://thedefensepost.com/2027/01/01/colombia-says-airstrike-on-armed-group-camp-killed-31/",
+          "fonte": "The Defense Post",
+          "tipo": "imprensa",
+          "novo": true
+        },
         {
           "data": "2026-12-27",
           "titulo": "Ataque com drones explosivos fere militar em El Zulia",
